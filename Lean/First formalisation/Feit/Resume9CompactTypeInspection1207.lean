@@ -1,0 +1,11 @@
+import Feit.ProjectiveMatrixSemilinearR13
+
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms true
+set_option pp.universes true
+noncomputable section
+#check @Feit.ProjectiveMatrixSemilinearR13.matrixSemilinear_apply
+#check @Feit.ProjectiveMatrixSemilinearR13.matrixSemilinear_return
+#check @Feit.ProjectiveMatrixSemilinearR13.matrixSemilinear_of_conjugation
+#check @Feit.ProjectiveMatrixSemilinearR13.exists_projective_return
+#check @Feit.ProjectiveMatrixSemilinearR13.matrixSemilinear

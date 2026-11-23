@@ -1,0 +1,12 @@
+import Feit.AxiomGate
+import Feit.TypeAPairedWordExtR10
+
+noncomputable section
+
+feit_assert_module_axioms Feit.TypeAPairedWordExtR10
+feit_assert_no_direct_conclusion_hypothesis Feit.TypeAPairedWordExtR10.dual_eq_of_matrix
+feit_report_type Feit.TypeAPairedWordExtR10.dual_eq_of_matrix
+feit_assert_no_direct_conclusion_hypothesis Feit.TypeAPairedWordExtR10.ext_matrix
+feit_report_type Feit.TypeAPairedWordExtR10.ext_matrix
+feit_assert_no_direct_conclusion_hypothesis Feit.TypeAPairedWordExtR10.primal_eq_of_matrix
+feit_report_type Feit.TypeAPairedWordExtR10.primal_eq_of_matrix

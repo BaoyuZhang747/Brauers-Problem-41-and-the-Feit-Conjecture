@@ -1,0 +1,9 @@
+import Feit.AxiomGate
+import Feit.TypeAOriginalOrderedSchemeComparisonR10
+
+noncomputable section
+
+feit_assert_module_axioms Feit.TypeAOriginalOrderedSchemeComparisonR10
+feit_assert_no_direct_conclusion_hypothesis Feit.TypeAOriginalOrderedSchemeComparisonR10.comparison
+feit_report_type Feit.TypeAOriginalOrderedSchemeComparisonR10.comparison
+feit_report_type Feit.TypeAOriginalOrderedSchemeComparisonR10.Comparison

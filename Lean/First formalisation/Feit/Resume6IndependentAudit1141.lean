@@ -1,0 +1,8 @@
+import Feit.AxiomGate
+import Feit.FiniteModelCyclicSubgroupR12
+
+noncomputable section
+
+feit_assert_module_axioms Feit.FiniteModelCyclicSubgroupR12
+feit_assert_no_direct_conclusion_hypothesis Feit.FiniteModelCyclicSubgroupR12.selected_power
+feit_report_type Feit.FiniteModelCyclicSubgroupR12.selected_power

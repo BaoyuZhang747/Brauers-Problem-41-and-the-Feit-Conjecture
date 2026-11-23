@@ -1,0 +1,28 @@
+import Feit.AxiomGate
+import Feit.SourceLeviSkewResultProjectionsR10
+
+noncomputable section
+
+feit_assert_module_axioms Feit.SourceLeviSkewResultProjectionsR10
+run_cmd do
+  let declaration := Lean.mkPrivateNameCore `Feit.SourceLeviSkewResultProjectionsR10 `Feit.SourceLeviSkewResultProjectionsR10.unpack
+  unless declaration.toString == "_private.Feit.SourceLeviSkewResultProjectionsR10.0.Feit.SourceLeviSkewResultProjectionsR10.unpack" do
+    throwError "Exact private-name reconstruction mismatch"
+  unless (← Lean.getEnv).contains declaration do
+    throwError "Missing exact private declaration {declaration}"
+  let target := Lean.mkIdent declaration
+  Lean.Elab.Command.elabCommand (← `(feit_assert_no_direct_conclusion_hypothesis $target))
+  Lean.Elab.Command.elabCommand (← `(feit_report_type $target))
+feit_assert_no_direct_conclusion_hypothesis Feit.SourceLeviSkewResultProjectionsR10.power
+feit_report_type Feit.SourceLeviSkewResultProjectionsR10.power
+feit_assert_no_direct_conclusion_hypothesis Feit.SourceLeviSkewResultProjectionsR10.commutation
+feit_report_type Feit.SourceLeviSkewResultProjectionsR10.commutation
+feit_assert_no_direct_conclusion_hypothesis Feit.SourceLeviSkewResultProjectionsR10.fixedEquiv_value
+feit_report_type Feit.SourceLeviSkewResultProjectionsR10.fixedEquiv_value
+feit_assert_no_direct_conclusion_hypothesis Feit.SourceLeviSkewResultProjectionsR10.fixedEquiv_inverse
+feit_report_type Feit.SourceLeviSkewResultProjectionsR10.fixedEquiv_inverse
+feit_assert_no_direct_conclusion_hypothesis Feit.SourceLeviSkewResultProjectionsR10.fixedEquiv_inclusion
+feit_report_type Feit.SourceLeviSkewResultProjectionsR10.fixedEquiv_inclusion
+feit_report_type Feit.SourceLeviSkewResultProjectionsR10.overFiniteLimits
+feit_report_type Feit.SourceLeviSkewResultProjectionsR10.groupFiniteLimits
+feit_report_type Feit.SourceLeviSkewResultProjectionsR10.fixedEquiv

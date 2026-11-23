@@ -1,0 +1,54 @@
+import Feit.HomogeneousLangComparisonContextR9
+import Feit.SpecialLinearConjugateLangContextR9
+
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms true
+set_option pp.universes true
+noncomputable section
+#check @Feit.HomogeneousLangComparisonContextR9.comparison
+#check @Feit.SpecialLinearConjugateLangContextR9.sealedInput
+#check @Feit.HomogeneousLangComparisonContextR9.Input.ic
+#check @Feit.HomogeneousLangComparisonContextR9.Input.phic
+#check @Feit.HomogeneousLangComparisonContextR9.Input.mk
+#check @Feit.HomogeneousLangComparisonContextR9.Input.hic
+#check @Feit.HomogeneousLangComparisonContextR9.Result
+#check @Feit.HomogeneousLangComparisonContextR9.Input.rec
+#check @Feit.HomogeneousLangComparisonContextR9.Input.mk.inj
+#check @Feit.HomogeneousLangComparisonContextR9.Input
+#check @Feit.HomogeneousLangComparisonContextR9.Input.phi
+#check @Feit.HomogeneousLangComparisonContextR9.Input.hF
+#check @Feit.HomogeneousLangComparisonContextR9.Input.Q
+#check @Feit.HomogeneousLangComparisonContextR9.Input.Qc
+#check @Feit.HomogeneousLangComparisonContextR9.Input._sizeOf_1
+#check @Feit.HomogeneousLangComparisonContextR9.Input.jc
+#check @Feit.HomogeneousLangComparisonContextR9.Input.mk.sizeOf_spec
+#check @Feit.HomogeneousLangComparisonContextR9.Input.i
+#check @Feit.HomogeneousLangComparisonContextR9.Input.Wc
+#check @Feit.HomogeneousLangComparisonContextR9.Input.mk.injEq
+#check @Feit.HomogeneousLangComparisonContextR9.Input.a
+#check @Feit.HomogeneousLangComparisonContextR9.Input.Oc
+#check @Feit.HomogeneousLangComparisonContextR9.Input.noConfusion
+#check @Feit.HomogeneousLangComparisonContextR9.Input.R
+#check @Feit.HomogeneousLangComparisonContextR9.Input.recOn
+#check @Feit.HomogeneousLangComparisonContextR9.Input.Rc
+#check @Feit.HomogeneousLangComparisonContextR9.Input.u
+#check @Feit.HomogeneousLangComparisonContextR9.Input.H
+#check @Feit.HomogeneousLangComparisonContextR9.Input.J
+#check @Feit.HomogeneousLangComparisonContextR9.Input.W
+#check @Feit.HomogeneousLangComparisonContextR9.Input.huc
+#check @Feit.HomogeneousLangComparisonContextR9.Input.hO
+#check @Feit.HomogeneousLangComparisonContextR9.Input.hOc
+#check @Feit.HomogeneousLangComparisonContextR9.Input.hu
+#check @Feit.HomogeneousLangComparisonContextR9.Input.qiso
+#check @Feit.HomogeneousLangComparisonContextR9.Input.mk.noConfusion
+#check @Feit.HomogeneousLangComparisonContextR9.Input.casesOn
+#check @Feit.HomogeneousLangComparisonContextR9.Input.G'
+#check @Feit.HomogeneousLangComparisonContextR9.Input.j
+#check @Feit.HomogeneousLangComparisonContextR9.Input.hjc
+#check @Feit.HomogeneousLangComparisonContextR9.Input.mk._flat_ctor
+#check @Feit.HomogeneousLangComparisonContextR9.Input.G
+#check @Feit.HomogeneousLangComparisonContextR9.Input.ctorIdx
+#check @Feit.HomogeneousLangComparisonContextR9.Input._sizeOf_inst
+#check @Feit.HomogeneousLangComparisonContextR9.Input.noConfusionType
+#check @Feit.HomogeneousLangComparisonContextR9.Input.O
+#check @Feit.SpecialLinearConjugateLangContextR9.inputValue

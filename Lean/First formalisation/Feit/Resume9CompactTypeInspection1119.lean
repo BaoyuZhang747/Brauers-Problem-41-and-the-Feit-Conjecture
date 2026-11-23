@@ -1,0 +1,11 @@
+import Feit.TypeADiagonalSLClosedImmersionR12
+
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms true
+set_option pp.universes true
+noncomputable section
+#check @Feit.TypeADiagonalSLClosedImmersionR12.exists_nonnegative_representative
+#check @Feit.TypeADiagonalSLClosedImmersionR12.coordinate_monomial_mem_range
+#check @Feit.TypeADiagonalSLClosedImmersionR12.monomial_mem_range
+#check @Feit.TypeADiagonalSLClosedImmersionR12.diagonalPullback_surjective
+#check @Feit.TypeADiagonalSLClosedImmersionR12.diagonalScheme_isClosedImmersion

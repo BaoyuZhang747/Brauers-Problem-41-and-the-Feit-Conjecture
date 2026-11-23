@@ -1,0 +1,10 @@
+import Feit.AxiomGate
+import Feit.LangCarrierCharacterR11
+
+noncomputable section
+
+feit_assert_module_axioms Feit.LangCarrierCharacterR11
+feit_assert_no_direct_conclusion_hypothesis Feit.LangCarrierCharacterR11.existsUnique_line_units
+feit_report_type Feit.LangCarrierCharacterR11.existsUnique_line_units
+feit_assert_no_direct_conclusion_hypothesis Feit.LangCarrierCharacterR11.existsUnique_line
+feit_report_type Feit.LangCarrierCharacterR11.existsUnique_line

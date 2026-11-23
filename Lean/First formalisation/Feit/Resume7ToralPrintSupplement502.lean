@@ -1,0 +1,11 @@
+import Feit.ClassicalToralDualityEvaluationInterfaceR7
+
+set_option pp.proofs true
+set_option pp.maxSteps 1000000
+set_option pp.universes true
+set_option pp.explicit false
+
+#check @Feit.ClassicalToralDualityEvaluationInterfaceR7.signedCard
+#check @Feit.ClassicalToralDualityEvaluationInterfaceR7.ToralDualityEvaluationInput
+#print Feit.ClassicalToralDualityEvaluationInterfaceR7.signedCard
+#print Feit.ClassicalToralDualityEvaluationInterfaceR7.ToralDualityEvaluationInput

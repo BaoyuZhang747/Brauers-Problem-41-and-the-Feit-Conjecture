@@ -1,0 +1,10 @@
+import Feit.SourceChosenLeviLinearSelectedTupleR11
+
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms true
+set_option pp.universes true
+noncomputable section
+#check @Feit.SourceChosenLeviLinearSelectedTupleR11.raw_selected_tuple
+#check @Feit.SourceChosenLeviLinearSelectedTupleR11.overFiniteLimits
+#check @Feit.SourceChosenLeviLinearSelectedTupleR11.groupFiniteLimits
+#check @Feit.SourceChosenLeviLinearSelectedTupleR11.torusFintype

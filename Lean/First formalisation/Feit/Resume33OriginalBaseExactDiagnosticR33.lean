@@ -1,0 +1,6 @@
+import Feit.OrdinaryFieldOriginalBaseR33
+
+set_option pp.all true
+#print Feit.OrdinaryFieldOriginalBaseR33.base_compatibility
+#print axioms Feit.OrdinaryFieldOriginalBaseR33.base_compatibility
+#check Feit.OrdinaryFieldOriginalBaseR33.base_compatibility

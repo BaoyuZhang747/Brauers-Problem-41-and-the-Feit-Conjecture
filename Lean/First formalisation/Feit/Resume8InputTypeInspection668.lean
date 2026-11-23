@@ -1,0 +1,9 @@
+import Feit.ConcreteSpecialLinearLangInputR8
+
+set_option pp.maxSteps 1000000
+set_option pp.universes true
+noncomputable section
+#check @Feit.ConcreteSpecialLinearLangReducednessR8.Statement
+#check @Feit.ConcreteSpecialLinearLangInputR8.Statement
+#print Feit.ConcreteSpecialLinearLangReducednessR8.Statement
+#print Feit.ConcreteSpecialLinearLangInputR8.Statement

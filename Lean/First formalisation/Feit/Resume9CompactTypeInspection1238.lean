@@ -1,0 +1,13 @@
+import Feit.OriginalParabolicCoefficientMatricesR13
+
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms true
+set_option pp.universes true
+noncomputable section
+#check @Feit.OriginalParabolicCoefficientMatricesR13.upperMatrix_one
+#check @Feit.OriginalParabolicCoefficientMatricesR13.upperMatrix_affords
+#check @Feit.OriginalParabolicCoefficientMatricesR13.upperMatrix_mul
+#check @Feit.OriginalParabolicCoefficientMatricesR13.upperMatrix_centralizer_scalar
+#check @Feit.OriginalParabolicCoefficientMatricesR13.lowerMatrix_mul
+#check @Feit.OriginalParabolicCoefficientMatricesR13.subgroupFintype
+#check @Feit.OriginalParabolicCoefficientMatricesR13.upperMatrix

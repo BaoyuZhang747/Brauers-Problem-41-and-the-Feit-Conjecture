@@ -1,0 +1,10 @@
+import Feit.AxiomGate
+import Feit.CyclicCentreSourceR12
+
+noncomputable section
+
+feit_assert_module_axioms Feit.CyclicCentreSourceR12
+feit_assert_no_direct_conclusion_hypothesis Feit.CyclicCentreSourceR12.center_isCyclic
+feit_report_type Feit.CyclicCentreSourceR12.center_isCyclic
+feit_assert_no_direct_conclusion_hypothesis Feit.CyclicCentreSourceR12.exists_realization
+feit_report_type Feit.CyclicCentreSourceR12.exists_realization

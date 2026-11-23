@@ -1,0 +1,23 @@
+import Feit.InvariantLowerCyclotomicModelR13
+
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms true
+set_option pp.universes true
+noncomputable section
+#check @Feit.InvariantLowerCyclotomicModelR13.coefficientInclusion_coe
+#check @Feit.InvariantLowerCyclotomicModelR13.normal_character
+#check @Feit.InvariantLowerCyclotomicModelR13.normal_absolutely_irreducible
+#check @Feit.InvariantLowerCyclotomicModelR13.projective_one
+#check @Feit.InvariantLowerCyclotomicModelR13.projective_mul
+#check @Feit.InvariantLowerCyclotomicModelR13.projective_normal
+#check @Feit.InvariantLowerCyclotomicModelR13.projective_normal_mul
+#check @Feit.InvariantLowerCyclotomicModelR13.projective_covariance
+#check @Feit.InvariantLowerCyclotomicModelR13.projective_value
+#check @Feit.InvariantLowerCyclotomicModelR13.comparison_projective
+#check @Feit.InvariantLowerCyclotomicModelR13.coverModel
+#check @Feit.InvariantLowerCyclotomicModelR13.normal
+#check @Feit.InvariantLowerCyclotomicModelR13.projective
+#check @Feit.InvariantLowerCyclotomicModelR13.comparison
+#check @Feit.InvariantLowerCyclotomicModelR13.normalComparison
+#check @Feit.InvariantLowerCyclotomicModelR13.coefficientInclusion
+#check @Feit.InvariantLowerCyclotomicModelR13.complexProjective

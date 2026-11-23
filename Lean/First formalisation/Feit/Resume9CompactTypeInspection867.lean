@@ -1,0 +1,8 @@
+import Feit.TypeAOldToralCharacterSurjectivityR9
+
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms true
+set_option pp.universes true
+noncomputable section
+#check @Feit.TypeAOldToralCharacterSurjectivityR9.exists_native_parameter
+#check @Feit.TypeAOldToralCharacterSurjectivityR9.dualCharacter_surjective

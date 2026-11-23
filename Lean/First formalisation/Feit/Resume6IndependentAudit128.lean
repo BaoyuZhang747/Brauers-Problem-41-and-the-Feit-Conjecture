@@ -1,0 +1,14 @@
+import Feit.AxiomGate
+import Feit.FiniteClassicalQuasisimplicityInputR6
+
+noncomputable section
+
+feit_assert_module_axioms Feit.FiniteClassicalQuasisimplicityInputR6
+feit_report_type Feit.FiniteClassicalQuasisimplicityInputR6.LinearQuasisimplicityInput
+feit_report_type Feit.FiniteClassicalQuasisimplicityInputR6.UnitaryQuasisimplicityInput
+set_option pp.explicit true in
+set_option pp.universes true in
+#print Feit.FiniteClassicalQuasisimplicityInputR6.LinearQuasisimplicityInput
+set_option pp.explicit true in
+set_option pp.universes true in
+#print Feit.FiniteClassicalQuasisimplicityInputR6.UnitaryQuasisimplicityInput

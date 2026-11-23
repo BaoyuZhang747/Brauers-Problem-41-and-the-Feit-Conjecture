@@ -1,0 +1,11 @@
+import Feit.AxiomGate
+import Feit.TwoProjectionResultAccessorsR10
+
+noncomputable section
+
+feit_assert_module_axioms Feit.TwoProjectionResultAccessorsR10
+feit_assert_no_direct_conclusion_hypothesis Feit.TwoProjectionResultAccessorsR10.quotient
+feit_report_type Feit.TwoProjectionResultAccessorsR10.quotient
+feit_assert_no_direct_conclusion_hypothesis Feit.TwoProjectionResultAccessorsR10.orbit
+feit_report_type Feit.TwoProjectionResultAccessorsR10.orbit
+feit_report_type Feit.TwoProjectionResultAccessorsR10.iso

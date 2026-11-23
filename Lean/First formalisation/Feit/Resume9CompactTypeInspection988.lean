@@ -1,0 +1,15 @@
+import Feit.SourceChosenLeviSkewLinearRawInverseLawR10
+import Feit.SourceChosenLeviSkewLinearRawInclusionLawR10
+
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms true
+set_option pp.universes true
+noncomputable section
+#check @Feit.SourceChosenLeviSkewLinearRawInverseLawR10.raw_inverse_law
+#check @Feit.SourceChosenLeviSkewLinearRawInclusionLawR10.raw_inclusion_law
+#check @Feit.SourceChosenLeviSkewLinearRawInverseLawR10.groupFiniteLimits
+#check @Feit.SourceChosenLeviSkewLinearRawInverseLawR10.overFiniteLimits
+#check @Feit.SourceChosenLeviSkewLinearRawInverseLawR10.torusFintype
+#check @Feit.SourceChosenLeviSkewLinearRawInclusionLawR10.groupFiniteLimits
+#check @Feit.SourceChosenLeviSkewLinearRawInclusionLawR10.overFiniteLimits
+#check @Feit.SourceChosenLeviSkewLinearRawInclusionLawR10.torusFintype

@@ -1,0 +1,12 @@
+import Feit.AxiomGate
+import Feit.TypeAOldNativeToralR9
+
+noncomputable section
+
+feit_assert_module_axioms Feit.TypeAOldNativeToralR9
+feit_assert_no_direct_conclusion_hypothesis Feit.TypeAOldNativeToralR9.exists_same_parameter
+feit_report_type Feit.TypeAOldNativeToralR9.exists_same_parameter
+feit_assert_no_direct_conclusion_hypothesis Feit.TypeAOldNativeToralR9.mem_series_iff
+feit_report_type Feit.TypeAOldNativeToralR9.mem_series_iff
+feit_report_type Feit.TypeAOldNativeToralR9.Cokernel
+feit_report_type Feit.TypeAOldNativeToralR9.pointEquiv

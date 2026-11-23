@@ -1,0 +1,8 @@
+import Feit.AxiomGate
+import Feit.ScalarMatrixOrderedRootsR14
+
+noncomputable section
+
+feit_assert_module_axioms Feit.ScalarMatrixOrderedRootsR14
+feit_assert_no_direct_conclusion_hypothesis Feit.ScalarMatrixOrderedRootsR14.mem_roots_of_ordered_product_eq_zero
+feit_report_type Feit.ScalarMatrixOrderedRootsR14.mem_roots_of_ordered_product_eq_zero

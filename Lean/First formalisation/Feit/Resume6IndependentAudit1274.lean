@@ -1,0 +1,8 @@
+import Feit.AxiomGate
+import Feit.RadicalAverageTranslationR14
+
+noncomputable section
+
+feit_assert_module_axioms Feit.RadicalAverageTranslationR14
+feit_report_type Feit.RadicalAverageTranslationR14.translate
+feit_report_type Feit.RadicalAverageTranslationR14.theta

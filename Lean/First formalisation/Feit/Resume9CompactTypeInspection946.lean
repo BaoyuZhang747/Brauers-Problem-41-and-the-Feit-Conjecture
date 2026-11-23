@@ -1,0 +1,10 @@
+import Feit.SourceSelectedPairedConstructorR10
+
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms true
+set_option pp.universes true
+noncomputable section
+#check @Feit.SourceSelectedPairedConstructorR10.Linear.exists_selected_paired_datum
+#check @Feit.SourceSelectedPairedConstructorR10.Unitary.exists_selected_paired_datum
+#check @Feit.SourceSelectedPairedConstructorR10.Linear.torusFintype
+#check @Feit.SourceSelectedPairedConstructorR10.Unitary.torusFintype

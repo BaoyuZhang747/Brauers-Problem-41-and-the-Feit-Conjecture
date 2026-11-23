@@ -1,0 +1,43 @@
+import Feit.AxiomGate
+import Feit.ClassicalCompactSupportInterfaceR8
+
+noncomputable section
+
+feit_assert_module_axioms Feit.ClassicalCompactSupportInterfaceR8
+feit_report_type Feit.ClassicalCompactSupportInterfaceR8.Geometry
+feit_report_type Feit.ClassicalCompactSupportInterfaceR8.Geometry.obj
+feit_report_type Feit.ClassicalCompactSupportInterfaceR8.Geometry.locallyOfFiniteType
+feit_report_type Feit.ClassicalCompactSupportInterfaceR8.Geometry.quasiCompact
+feit_report_type Feit.ClassicalCompactSupportInterfaceR8.Geometry.closedDiagonal
+feit_report_type Feit.ClassicalCompactSupportInterfaceR8.CoefficientPrime
+feit_report_type Feit.ClassicalCompactSupportInterfaceR8.PublishedCompactSupport
+feit_report_type Feit.ClassicalCompactSupportInterfaceR8.PublishedCompactSupport.dimension
+feit_report_type Feit.ClassicalCompactSupportInterfaceR8.PublishedCompactSupport.lastDegree
+feit_report_type Feit.ClassicalCompactSupportInterfaceR8.PublishedCompactSupport.automorphismRepresentation
+feit_report_type Feit.ClassicalCompactSupportInterfaceR8.representation
+feit_report_type Feit.ClassicalCompactSupportInterfaceR8.eulerTrace
+feit_report_type Feit.ClassicalCompactSupportInterfaceR8.SupportInput
+feit_report_type Feit.ClassicalCompactSupportInterfaceR8.IsomorphismTransportInput
+feit_report_type Feit.ClassicalCompactSupportInterfaceR8.IntegerTraceInput
+feit_report_type Feit.ClassicalCompactSupportInterfaceR8.CoefficientIndependenceInput
+set_option pp.explicit true in
+set_option pp.universes true in
+#print Feit.ClassicalCompactSupportInterfaceR8.CoefficientPrime
+set_option pp.explicit true in
+set_option pp.universes true in
+#print Feit.ClassicalCompactSupportInterfaceR8.representation
+set_option pp.explicit true in
+set_option pp.universes true in
+#print Feit.ClassicalCompactSupportInterfaceR8.eulerTrace
+set_option pp.explicit true in
+set_option pp.universes true in
+#print Feit.ClassicalCompactSupportInterfaceR8.SupportInput
+set_option pp.explicit true in
+set_option pp.universes true in
+#print Feit.ClassicalCompactSupportInterfaceR8.IsomorphismTransportInput
+set_option pp.explicit true in
+set_option pp.universes true in
+#print Feit.ClassicalCompactSupportInterfaceR8.IntegerTraceInput
+set_option pp.explicit true in
+set_option pp.universes true in
+#print Feit.ClassicalCompactSupportInterfaceR8.CoefficientIndependenceInput

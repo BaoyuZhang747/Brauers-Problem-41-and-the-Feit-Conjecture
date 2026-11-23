@@ -1,0 +1,23 @@
+import Feit.TypeALatticeProjectiveFixedR8
+import Feit.TypeALatticeProjectiveRepresentativesR9
+
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms true
+set_option pp.universes true
+noncomputable section
+#check @Feit.TypeALatticeProjectiveFixedR8.torusWord_eq_action
+#check @Feit.TypeALatticeProjectiveFixedR8.projectivePoint_fixed
+#check @Feit.TypeALatticeProjectiveFixedR8.fixedPointHom_value
+#check @Feit.TypeALatticeProjectiveRepresentativesR9.denominator_ne_zero
+#check @Feit.TypeALatticeProjectiveRepresentativesR9.signedRoot_psi
+#check @Feit.TypeALatticeProjectiveRepresentativesR9.positiveRoot_psi
+#check @Feit.TypeALatticeProjectiveRepresentativesR9.signedRoot_positive
+#check @Feit.TypeALatticeProjectiveRepresentativesR9.parameter_power_base
+#check @Feit.TypeALatticeProjectiveRepresentativesR9.torusPoint_parameter
+#check @Feit.TypeALatticeProjectiveRepresentativesR9.torusPoint_representative
+#check @Feit.TypeALatticeProjectiveRepresentativesR9.projectivePoint_representative
+#check @Feit.TypeALatticeProjectiveRepresentativesR9.torusPoint_positive_representative
+#check @Feit.TypeALatticeProjectiveRepresentativesR9.projectivePoint_positive_representative
+#check @Feit.TypeALatticeProjectiveFixedR8.fixedPointHom
+#check @Feit.TypeALatticeProjectiveRepresentativesR9.signedRoot
+#check @Feit.TypeALatticeProjectiveRepresentativesR9.positiveRoot

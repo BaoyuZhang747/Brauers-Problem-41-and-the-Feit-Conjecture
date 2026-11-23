@@ -1,0 +1,21 @@
+import Feit.UniversalCentralQuotientAutomorphismsR12
+
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms true
+set_option pp.universes true
+noncomputable section
+#check @Feit.UniversalCentralQuotientAutomorphismsR12.mem_kernelStabilizer_iff
+#check @Feit.UniversalCentralQuotientAutomorphismsR12.quotientProjection_surjective
+#check @Feit.UniversalCentralQuotientAutomorphismsR12.quotientProjection_kernel
+#check @Feit.UniversalCentralQuotientAutomorphismsR12.automorphismHom_projection
+#check @Feit.UniversalCentralQuotientAutomorphismsR12.automorphismHom_injective
+#check @Feit.UniversalCentralQuotientAutomorphismsR12.lift_automorphismHom
+#check @Feit.UniversalCentralQuotientAutomorphismsR12.automorphismHom_mem
+#check @Feit.UniversalCentralQuotientAutomorphismsR12.descendedHom_projection
+#check @Feit.UniversalCentralQuotientAutomorphismsR12.automorphismHom_descendedAut
+#check @Feit.UniversalCentralQuotientAutomorphismsR12.center_eq_image
+#check @Feit.UniversalCentralQuotientAutomorphismsR12.kernelStabilizer
+#check @Feit.UniversalCentralQuotientAutomorphismsR12.automorphismHom
+#check @Feit.UniversalCentralQuotientAutomorphismsR12.descendedHom
+#check @Feit.UniversalCentralQuotientAutomorphismsR12.descendedAut
+#check @Feit.UniversalCentralQuotientAutomorphismsR12.automorphismEquiv

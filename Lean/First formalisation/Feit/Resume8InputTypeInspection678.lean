@@ -1,0 +1,7 @@
+import Feit.ClassicalConcreteToralNaturalityR8
+
+set_option pp.maxSteps 1000000
+set_option pp.universes true
+noncomputable section
+#check @Feit.ClassicalConcreteToralNaturalityR8.ToralColumnNaturalityInput
+#print Feit.ClassicalConcreteToralNaturalityR8.ToralColumnNaturalityInput

@@ -1,0 +1,8 @@
+import Feit.AxiomGate
+import Feit.InvariantLowerCoefficientReturnR13
+
+noncomputable section
+
+feit_assert_module_axioms Feit.InvariantLowerCoefficientReturnR13
+feit_assert_no_direct_conclusion_hypothesis Feit.InvariantLowerCoefficientReturnR13.exists_operator_return
+feit_report_type Feit.InvariantLowerCoefficientReturnR13.exists_operator_return

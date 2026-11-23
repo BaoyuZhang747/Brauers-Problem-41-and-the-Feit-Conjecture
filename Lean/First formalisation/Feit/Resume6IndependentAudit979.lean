@@ -1,0 +1,8 @@
+import Feit.AxiomGate
+import Feit.TypeANativeTorusCoordinatesR10
+
+noncomputable section
+
+feit_assert_module_axioms Feit.TypeANativeTorusCoordinatesR10
+feit_assert_no_direct_conclusion_hypothesis Feit.TypeANativeTorusCoordinatesR10.primal_coordinates_step
+feit_report_type Feit.TypeANativeTorusCoordinatesR10.primal_coordinates_step

@@ -1,0 +1,28 @@
+import Feit.AxiomGate
+import Feit.GeneralLinearDiagonalCentralizerR12
+
+noncomputable section
+
+feit_assert_module_axioms Feit.GeneralLinearDiagonalCentralizerR12
+run_cmd do
+  let declaration := Lean.mkPrivateNameCore `Feit.GeneralLinearDiagonalCentralizerR12 `Feit.GeneralLinearDiagonalCentralizerR12.diagonal_point
+  unless declaration.toString == "_private.Feit.GeneralLinearDiagonalCentralizerR12.0.Feit.GeneralLinearDiagonalCentralizerR12.diagonal_point" do
+    throwError "Exact private-name reconstruction mismatch"
+  unless (← Lean.getEnv).contains declaration do
+    throwError "Missing exact private declaration {declaration}"
+  let target := Lean.mkIdent declaration
+  Lean.Elab.Command.elabCommand (← `(feit_assert_no_direct_conclusion_hypothesis $target))
+  Lean.Elab.Command.elabCommand (← `(feit_report_type $target))
+feit_assert_no_direct_conclusion_hypothesis Feit.GeneralLinearDiagonalCentralizerR12.overEmbedding_fac
+feit_report_type Feit.GeneralLinearDiagonalCentralizerR12.overEmbedding_fac
+feit_assert_no_direct_conclusion_hypothesis Feit.GeneralLinearDiagonalCentralizerR12.overEmbedding_isMonHom
+feit_report_type Feit.GeneralLinearDiagonalCentralizerR12.overEmbedding_isMonHom
+feit_assert_no_direct_conclusion_hypothesis Feit.GeneralLinearDiagonalCentralizerR12.embedding_fac
+feit_report_type Feit.GeneralLinearDiagonalCentralizerR12.embedding_fac
+feit_assert_no_direct_conclusion_hypothesis Feit.GeneralLinearDiagonalCentralizerR12.embedding_isClosedImmersion
+feit_report_type Feit.GeneralLinearDiagonalCentralizerR12.embedding_isClosedImmersion
+feit_assert_no_direct_conclusion_hypothesis Feit.GeneralLinearDiagonalCentralizerR12.scalar_square
+feit_report_type Feit.GeneralLinearDiagonalCentralizerR12.scalar_square
+feit_report_type Feit.GeneralLinearDiagonalCentralizerR12.universalDiagonal
+feit_report_type Feit.GeneralLinearDiagonalCentralizerR12.overEmbedding
+feit_report_type Feit.GeneralLinearDiagonalCentralizerR12.embedding

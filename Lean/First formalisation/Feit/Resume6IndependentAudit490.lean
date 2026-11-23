@@ -1,0 +1,10 @@
+import Feit.AxiomGate
+import Feit.ClassicalBlockDLCovarianceInterfaceR7
+
+noncomputable section
+
+feit_assert_module_axioms Feit.ClassicalBlockDLCovarianceInterfaceR7
+feit_report_type Feit.ClassicalBlockDLCovarianceInterfaceR7.DLAutomorphismCommutationInput
+set_option pp.explicit true in
+set_option pp.universes true in
+#print Feit.ClassicalBlockDLCovarianceInterfaceR7.DLAutomorphismCommutationInput

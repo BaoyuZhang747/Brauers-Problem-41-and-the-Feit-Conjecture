@@ -1,0 +1,8 @@
+import Feit.AxiomGate
+import Feit.CategoryPointLiftSquareR11
+
+noncomputable section
+
+feit_assert_module_axioms Feit.CategoryPointLiftSquareR11
+feit_assert_no_direct_conclusion_hypothesis Feit.CategoryPointLiftSquareR11.lift_square_of_point
+feit_report_type Feit.CategoryPointLiftSquareR11.lift_square_of_point

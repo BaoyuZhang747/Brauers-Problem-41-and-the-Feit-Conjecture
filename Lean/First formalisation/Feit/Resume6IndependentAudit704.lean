@@ -1,0 +1,10 @@
+import Feit.AxiomGate
+import Feit.ReferenceDLCompactSupportInterfaceR8
+
+noncomputable section
+
+feit_assert_module_axioms Feit.ReferenceDLCompactSupportInterfaceR8
+feit_report_type Feit.ReferenceDLCompactSupportInterfaceR8.ReferenceInductionInput
+set_option pp.explicit true in
+set_option pp.universes true in
+#print Feit.ReferenceDLCompactSupportInterfaceR8.ReferenceInductionInput

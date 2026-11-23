@@ -1,0 +1,116 @@
+import Feit.CarterRootAdmissibleCompositionR16
+import Feit.CarterMovingReverseReflectionR15
+import Feit.CarterAdditiveWordValueR15
+
+/-! Actual normalized theta maps give a carrier equivalence for a transporter
+that preserves the signs of the source Gamma. This is an internal geometric
+condition, not a supplied composition or equivalence. Constructing a suitable
+transporter for every Gamma-simple wall remains a separate obligation. -/
+noncomputable section
+open scoped Classical
+namespace Feit.CarterPositiveCarrierEquivalenceR17
+open CarterSplitRootCarrierR14 CarterOriginalBaseFactProposalsR14
+open CarterArbitraryMovingThetaR15 CarterOffGammaRawReverseR15
+open CarterThetaCoefficientReturnR14 RadicalAverageTranslationR14
+
+variable {G I X Y : Type*} [Group G] [Fintype G] [Fintype I]
+  [AddCommGroup X] [Module ℚ X] [AddCommGroup Y] [Module ℚ Y]
+  {P : RootPairing I ℚ X Y} [P.IsCrystallographic] [P.IsReduced]
+  {b : P.Base} {D : BNSubgroups G} (C : RootCoordinates P b D)
+
+theorem exists_equiv {p : ℕ} (hBN : SplitBNAxioms C p)
+    (hroot : RootTransporterCorrespondence C) (hgeo : LeviGeometry C)
+    (longest : SubsystemLongestChoices C)
+    (htwo : FixedBaseTwoConstituents C (standardGeometry C hgeo)
+      (standardLongest C longest))
+    (hunramified : FixedBaseUnramifiedRawReverse C (standardGeometry C hgeo)
+      (standardLongest C longest))
+    (hequal : FixedBaseEqualDegreeRawReverse C (standardGeometry C hgeo)
+      (standardLongest C longest))
+    {F : Type*} [Field F] [Fintype F] (pin : SplitFieldPinning C F)
+    (hproduct : ReducedWordProduct C) (hcomm : OrderedCommutators C)
+    (hG1 : FullToReducedGeometry C) (hG2 : AdditiveRootProduct C)
+    (J K : Finset I) (hJ : J ⊆ b.support) (hK : K ⊆ b.support)
+    (w : D.W) (hw : C.imageSimple w J = K) (a : D.N)
+    (ha : QuotientGroup.mk' (D.B.subgroupOf D.N) a = w) {d : ℕ}
+    (rho : Representation ℂ (C.levi J) (Fin d → ℂ))
+    (hirr : Representation.IsIrreducible rho) (hcusp : Cuspidal C J rho)
+    (z : ℚ) (hz : z ^ 2 = (Fintype.card F : ℚ))
+    (hsign : ∀ i ∈ Gamma C hgeo longest J rho,
+      b.IsPos (C.act w i) ↔ b.IsPos i) :
+    ∃ e : standardInducedSpace C (standardGeometry C hgeo) J hJ rho ≃ₗ[ℂ]
+        standardInducedSpace C (standardGeometry C hgeo) K hK
+          (transportedRho C J K (a : G)
+            (inverse_levi_mem C hBN hroot J K w hw a ha) rho),
+      (∀ f, (e f).val = rationalTheta (K := ℂ) (C.radical b K) (a : G)
+        (z ^ C.coxeter.length w) f.val) ∧
+      (∀ g, (e.symm g).val = rationalTheta (K := ℂ) (C.radical b J) (a : G)⁻¹
+        (z ^ C.coxeter.length w⁻¹) g.val) := by
+  let hn := inverse_levi_mem C hBN hroot J K w hw a ha
+  let tau := transportedRho C J K (a : G) hn rho
+  let CP := standardInducedSpace C (standardGeometry C hgeo) J hJ rho
+  let CQ := standardInducedSpace C (standardGeometry C hgeo) K hK tau
+  let A : Module.End ℂ (G → Fin d → ℂ) := rationalTheta (K := ℂ) (C.radical b K) (a : G) (z ^ C.coxeter.length w)
+  let B : Module.End ℂ (G → Fin d → ℂ) := rationalTheta (K := ℂ) (C.radical b J) (a : G)⁻¹
+    (z ^ C.coxeter.length w⁻¹)
+  have hwi : C.imageSimple w⁻¹ K = J := by
+    rw [← hw]
+    exact CarterLongestConjugationR15.imageSimple_inv C w J
+  have hai : QuotientGroup.mk' (D.B.subgroupOf D.N) a⁻¹ = w⁻¹ := by
+    rw [map_inv, ha]
+  have hi : ∀ l : C.levi J, (MulAut.conj ((a : G)⁻¹)⁻¹) (l : G) ∈ C.levi K := by
+    simpa only [Subgroup.coe_inv] using
+      inverse_levi_mem C hBN hroot K J w⁻¹ hwi a⁻¹ hai
+  have hA (f : CP) : A f.val ∈ CQ := by
+    exact CQ.smul_mem _
+      (full_theta_mem C (standardGeometry C hgeo) J K hJ hK (a : G) hn rho f)
+  have hB (g : CQ) : B g.val ∈ CP := by
+    have hm := full_theta_mem C (standardGeometry C hgeo) K J hK hJ (a : G)⁻¹
+      hi tau g
+    dsimp only [tau] at hm
+    rw [CarterTransportedRhoCompositionR15.transportedRho_inverse] at hm
+    exact CP.smul_mem _ hm
+  let FA : CP →ₗ[ℂ] CQ := LinearMap.codRestrict CQ (A.comp CP.subtype) hA
+  let FB : CQ →ₗ[ℂ] CP := LinearMap.codRestrict CP (B.comp CQ.subtype) hB
+  have hleft (f : CP) : FB (FA f) = f := by
+    apply Subtype.ext
+    change B (A f.val) = f.val
+    have hcomp := CarterRootAdmissibleCompositionR16.theta_comp C hBN hroot hgeo
+      longest htwo hunramified hequal pin hproduct hcomm hG1 hG2
+      J K J hJ hK hJ w⁻¹ w hwi hw a⁻¹ a hai ha rho hirr hcusp f z hz (by
+        intro beta hbeta hp _
+        have hc : C.act w (C.act w⁻¹ beta) = beta :=
+          CarterGalleryRootCertificatesR14.rootAction_inv_cancel P C.rootWeyl w beta
+        have hGamma : C.act w⁻¹ beta ∈ Gamma C hgeo longest J rho := by
+          apply (CarterOriginalWordNormalizationR15.Gamma_lift_iff
+            C hBN hroot hgeo longest J K w hw a ha rho (C.act w⁻¹ beta)).mp
+          rwa [hc]
+        apply (hsign (C.act w⁻¹ beta) hGamma).mp
+        rwa [hc])
+    simpa only [A, B, Subgroup.coe_inv, inv_mul_cancel,
+      C.coxeter.length_one, pow_zero, rationalTheta, Rat.cast_one, one_smul,
+      CarterAdditiveWordValueR15.theta_one C (standardGeometry C hgeo) J hJ rho f]
+      using hcomp
+  have hright_values := CarterMovingReverseReflectionR15.scalar_reverse_equal_card
+    (C.parabolic b J) (C.parabolic b K)
+    (CarterParabolicCardinalityR15.parabolic_card_eq C hBN hroot hproduct
+      (standardGeometry C hgeo) J K hJ hK w hw)
+    (standardInflated C (standardGeometry C hgeo) J hJ rho)
+    (standardInflated C (standardGeometry C hgeo) K hK tau)
+    A B 1 one_ne_zero hA hB (by
+      intro f
+      have hv := congrArg Subtype.val (hleft f)
+      change B (A f.val) = f.val at hv
+      simpa only [one_smul] using hv)
+  have hright (g : CQ) : FA (FB g) = g := by
+    apply Subtype.ext
+    change A (B g.val) = g.val
+    simpa only [one_smul] using hright_values g
+  let e : CP ≃ₗ[ℂ] CQ :=
+    { toLinearMap := FA
+      invFun := FB
+      left_inv := hleft
+      right_inv := hright }
+  exact ⟨e, fun _ => rfl, fun _ => rfl⟩
+
+end Feit.CarterPositiveCarrierEquivalenceR17

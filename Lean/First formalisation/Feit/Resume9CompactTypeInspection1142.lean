@@ -1,0 +1,9 @@
+import Feit.FaithfulCyclicCharacterExtensionR12
+
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms true
+set_option pp.universes true
+noncomputable section
+#check @Feit.FaithfulCyclicCharacterExtensionR12.coprime_lift
+#check @Feit.FaithfulCyclicCharacterExtensionR12.exists_faithful_extension
+#check @Feit.FaithfulCyclicCharacterExtensionR12.faithful_field

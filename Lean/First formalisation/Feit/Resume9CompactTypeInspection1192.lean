@@ -1,0 +1,14 @@
+import Feit.RadicalSumAutomorphismCovarianceR12
+
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms true
+set_option pp.universes true
+noncomputable section
+#check @Feit.RadicalSumAutomorphismCovarianceR12.transport_apply
+#check @Feit.RadicalSumAutomorphismCovarianceR12.transport_conj_apply
+#check @Feit.RadicalSumAutomorphismCovarianceR12.transport_radical
+#check @Feit.RadicalSumAutomorphismCovarianceR12.transport_radical_of_map_eq
+#check @Feit.RadicalSumAutomorphismCovarianceR12.transport_normalized_radical
+#check @Feit.RadicalSumAutomorphismCovarianceR12.family_covariance
+#check @Feit.RadicalSumAutomorphismCovarianceR12.subgroupFintype
+#check @Feit.RadicalSumAutomorphismCovarianceR12.transport

@@ -1,0 +1,88 @@
+import Feit.AxiomGate
+import Feit.B3UnitaryOriginalGeometryR50
+import Feit.B3UnitaryOriginalDeflationR50
+import Feit.B3UnitaryOriginalAmbientDualityR50
+import Feit.B3UnitaryOriginalNonsquareR50
+import Feit.B3UnitaryOriginalLangFieldR50
+import Feit.B3UnitaryOriginalLangCharacterR50
+import Feit.B3UnitaryOriginalSemidirectCoverR50
+
+/-! New-only seven-module unitary original-connection audit:38 selected values,29 limited direct controls; nine structural definitions. All seven actual parents first. This does not establish whole GU3 source applicability. Seven20k type reports may elide deep terms. No inherited proof replay. -/
+open Lean Meta Elab Command
+set_option Elab.async false
+set_option pp.maxSteps 20000
+set_option pp.deepTerms false
+run_cmd do
+  for declaration in #[`Feit.B3UnitaryOriginalGeometryR50.fourth_root_frobenius_one, `Feit.B3UnitaryOriginalGeometryR50.original_unitary_parameter_geometry, `Feit.B3UnitaryOriginalDeflationR50.original_positive_deflation, `Feit.B3UnitaryOriginalDeflationR50.original_action_transport, `Feit.B3UnitaryOriginalAmbientDualityR50.wholeEquiv, `Feit.B3UnitaryOriginalAmbientDualityR50.ambientDuality, `Feit.B3UnitaryOriginalAmbientDualityR50.ambientDuality_left, `Feit.B3UnitaryOriginalAmbientDualityR50.ambientDuality_right, `Feit.B3UnitaryOriginalAmbientDualityR50.normal_map, `Feit.B3UnitaryOriginalAmbientDualityR50.quotient_fixed, `Feit.B3UnitaryOriginalAmbientDualityR50.duality_on_normal, `Feit.B3UnitaryOriginalAmbientDualityR50.original_odd_quotient, `Feit.B3UnitaryOriginalNonsquareR50.original_odd_extension_nonsquare, `Feit.B3UnitaryOriginalNonsquareR50.exists_original_nonsquare, `Feit.B3UnitaryOriginalNonsquareR50.original_scaling_not_in_kernel, `Feit.B3UnitaryOriginalNonsquareR50.hyperbolicScaling, `Feit.B3UnitaryOriginalNonsquareR50.original_actor_commutes, `Feit.B3UnitaryOriginalSemidirectCoverR50.original_descended_field, `Feit.B3UnitaryOriginalSemidirectCoverR50.fieldMap, `Feit.B3UnitaryOriginalSemidirectCoverR50.fieldMap_generator, `Feit.B3UnitaryOriginalSemidirectCoverR50.cover, `Feit.B3UnitaryOriginalSemidirectCoverR50.cover_normal, `Feit.B3UnitaryOriginalSemidirectCoverR50.cover_generator, `Feit.B3UnitaryOriginalSemidirectCoverR50.original_normal_generator, `Feit.B3UnitaryOriginalSemidirectCoverR50.original_generator_conjugation, `Feit.B3UnitaryOriginalLangFieldR50.corrected, `Feit.B3UnitaryOriginalLangFieldR50.corrected_apply, `Feit.B3UnitaryOriginalLangFieldR50.corrected_pow, `Feit.B3UnitaryOriginalLangFieldR50.original_transport_square, `Feit.B3UnitaryOriginalLangFieldR50.original_corrected_period, `Feit.B3UnitaryOriginalLangFieldR50.original_fixed_transport, `Feit.B3UnitaryOriginalLangCharacterR50.correction_rational, `Feit.B3UnitaryOriginalLangCharacterR50.twistedGroup, `Feit.B3UnitaryOriginalLangCharacterR50.correctionElement, `Feit.B3UnitaryOriginalLangCharacterR50.correctedOnFixed, `Feit.B3UnitaryOriginalLangCharacterR50.correctedOnFixed_apply, `Feit.B3UnitaryOriginalLangCharacterR50.original_character_covariance, `Feit.B3UnitaryOriginalLangCharacterR50.original_character_power] do
+    let info ← getConstInfo declaration
+    let some value := info.value? (allowOpaque := true)
+      | throwError "Missing selected value {declaration}"
+    let dependencies ← Lean.collectAxioms declaration
+    logInfo m!"FEIT_STRUCTURAL {declaration} typeSorry={info.type.hasSorry} typeSynthetic={info.type.hasSyntheticSorry} valueSorry={value.hasSorry} valueSynthetic={value.hasSyntheticSorry}"
+    logInfo m!"FEIT_EXPORTED_AXIOMS {declaration}: {dependencies}"
+    unless !info.type.hasSorry && !info.type.hasSyntheticSorry && !value.hasSorry && !value.hasSyntheticSorry do
+      throwError "Selected serialized expression contains a placeholder: {declaration}"
+
+
+feit_assert_module_axioms Feit.B3UnitaryOriginalGeometryR50
+feit_assert_module_axioms Feit.B3UnitaryOriginalDeflationR50
+feit_assert_module_axioms Feit.B3UnitaryOriginalAmbientDualityR50
+feit_assert_module_axioms Feit.B3UnitaryOriginalNonsquareR50
+feit_assert_module_axioms Feit.B3UnitaryOriginalLangFieldR50
+feit_assert_module_axioms Feit.B3UnitaryOriginalLangCharacterR50
+feit_assert_module_axioms Feit.B3UnitaryOriginalSemidirectCoverR50
+feit_assert_no_direct_conclusion_hypothesis Feit.B3UnitaryOriginalGeometryR50.fourth_root_frobenius_one
+feit_assert_no_direct_conclusion_hypothesis Feit.B3UnitaryOriginalGeometryR50.original_unitary_parameter_geometry
+feit_assert_no_direct_conclusion_hypothesis Feit.B3UnitaryOriginalDeflationR50.original_positive_deflation
+feit_assert_no_direct_conclusion_hypothesis Feit.B3UnitaryOriginalDeflationR50.original_action_transport
+feit_assert_no_direct_conclusion_hypothesis Feit.B3UnitaryOriginalAmbientDualityR50.ambientDuality_left
+feit_assert_no_direct_conclusion_hypothesis Feit.B3UnitaryOriginalAmbientDualityR50.ambientDuality_right
+feit_assert_no_direct_conclusion_hypothesis Feit.B3UnitaryOriginalAmbientDualityR50.normal_map
+feit_assert_no_direct_conclusion_hypothesis Feit.B3UnitaryOriginalAmbientDualityR50.quotient_fixed
+feit_assert_no_direct_conclusion_hypothesis Feit.B3UnitaryOriginalAmbientDualityR50.duality_on_normal
+feit_assert_no_direct_conclusion_hypothesis Feit.B3UnitaryOriginalAmbientDualityR50.original_odd_quotient
+
+feit_assert_no_direct_conclusion_hypothesis Feit.B3UnitaryOriginalNonsquareR50.original_odd_extension_nonsquare
+feit_assert_no_direct_conclusion_hypothesis Feit.B3UnitaryOriginalNonsquareR50.exists_original_nonsquare
+feit_assert_no_direct_conclusion_hypothesis Feit.B3UnitaryOriginalNonsquareR50.original_scaling_not_in_kernel
+feit_assert_no_direct_conclusion_hypothesis Feit.B3UnitaryOriginalNonsquareR50.original_actor_commutes
+
+feit_assert_no_direct_conclusion_hypothesis Feit.B3UnitaryOriginalSemidirectCoverR50.original_descended_field
+feit_assert_no_direct_conclusion_hypothesis Feit.B3UnitaryOriginalSemidirectCoverR50.fieldMap_generator
+feit_assert_no_direct_conclusion_hypothesis Feit.B3UnitaryOriginalSemidirectCoverR50.cover_normal
+feit_assert_no_direct_conclusion_hypothesis Feit.B3UnitaryOriginalSemidirectCoverR50.cover_generator
+feit_assert_no_direct_conclusion_hypothesis Feit.B3UnitaryOriginalSemidirectCoverR50.original_normal_generator
+feit_assert_no_direct_conclusion_hypothesis Feit.B3UnitaryOriginalSemidirectCoverR50.original_generator_conjugation
+
+feit_report_type Feit.B3UnitaryOriginalSemidirectCoverR50.original_generator_conjugation
+feit_assert_no_direct_conclusion_hypothesis Feit.B3UnitaryOriginalLangFieldR50.corrected_apply
+feit_assert_no_direct_conclusion_hypothesis Feit.B3UnitaryOriginalLangFieldR50.corrected_pow
+feit_assert_no_direct_conclusion_hypothesis Feit.B3UnitaryOriginalLangFieldR50.original_transport_square
+feit_assert_no_direct_conclusion_hypothesis Feit.B3UnitaryOriginalLangFieldR50.original_corrected_period
+feit_assert_no_direct_conclusion_hypothesis Feit.B3UnitaryOriginalLangFieldR50.original_fixed_transport
+
+feit_assert_no_direct_conclusion_hypothesis Feit.B3UnitaryOriginalLangCharacterR50.correction_rational
+feit_assert_no_direct_conclusion_hypothesis Feit.B3UnitaryOriginalLangCharacterR50.correctedOnFixed_apply
+feit_assert_no_direct_conclusion_hypothesis Feit.B3UnitaryOriginalLangCharacterR50.original_character_covariance
+feit_assert_no_direct_conclusion_hypothesis Feit.B3UnitaryOriginalLangCharacterR50.original_character_power
+
+feit_report_type Feit.B3UnitaryOriginalLangCharacterR50.original_character_power
+feit_report_type Feit.B3UnitaryOriginalLangFieldR50.original_corrected_period
+feit_report_type Feit.B3UnitaryOriginalNonsquareR50.original_actor_commutes
+feit_report_type Feit.B3UnitaryOriginalGeometryR50.original_unitary_parameter_geometry
+feit_report_type Feit.B3UnitaryOriginalDeflationR50.original_positive_deflation
+feit_report_type Feit.B3UnitaryOriginalAmbientDualityR50.duality_on_normal
+run_cmd do
+  let environment ← getEnv
+  for moduleName in #[`Feit.B3UnitaryOriginalGeometryR50, `Feit.B3UnitaryOriginalDeflationR50, `Feit.B3UnitaryOriginalAmbientDualityR50, `Feit.B3UnitaryOriginalNonsquareR50, `Feit.B3UnitaryOriginalSemidirectCoverR50, `Feit.B3UnitaryOriginalLangFieldR50, `Feit.B3UnitaryOriginalLangCharacterR50] do
+    let some moduleIndex := environment.getModuleIdx? moduleName
+      | throwError "Missing inventory module {moduleName}"
+    let some moduleData := environment.header.moduleData[moduleIndex.toNat]?
+      | throwError "Missing inventory data {moduleName}"
+    for declaration in moduleData.constNames do
+      let info ← getConstInfo declaration
+      let kind := match info with
+        | .thmInfo _ => "theorem"
+        | .axiomInfo _ => "axiom"
+        | _ => "type"
+      logInfo m!"FEIT_INVENTORY {moduleName} {declaration} {kind}"

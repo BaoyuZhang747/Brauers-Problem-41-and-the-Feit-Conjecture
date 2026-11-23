@@ -1,0 +1,10 @@
+import Feit.AxiomGate
+import Feit.ConstantSkewLangReducednessInputR8
+
+noncomputable section
+
+feit_assert_module_axioms Feit.ConstantSkewLangReducednessInputR8
+feit_report_type Feit.ConstantSkewLangReducednessInputR8.Statement
+set_option pp.explicit true in
+set_option pp.universes true in
+#print Feit.ConstantSkewLangReducednessInputR8.Statement

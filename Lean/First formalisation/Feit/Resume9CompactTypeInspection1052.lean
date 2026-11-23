@@ -1,0 +1,16 @@
+import Feit.ExponentialSequenceAlgebraR11
+
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms true
+set_option pp.universes true
+noncomputable section
+#check @Feit.ExponentialSequenceAlgebraR11.powerCharacter_injective
+#check @Feit.ExponentialSequenceAlgebraR11.shiftedPowers_linearIndependent
+#check @Feit.ExponentialSequenceAlgebraR11.evaluate_injective
+#check @Feit.ExponentialSequenceAlgebraR11.evaluate_shift
+#check @Feit.ExponentialSequenceAlgebraR11.eq_zero_of_tail
+#check @Feit.ExponentialSequenceAlgebraR11.quotient_zero_at_zero_of_tail
+#check @Feit.ExponentialSequenceAlgebraR11.finite_range_quotient_constant
+#check @Feit.ExponentialSequenceAlgebraR11.powerCharacter
+#check @Feit.ExponentialSequenceAlgebraR11.shiftedPowers
+#check @Feit.ExponentialSequenceAlgebraR11.evaluate

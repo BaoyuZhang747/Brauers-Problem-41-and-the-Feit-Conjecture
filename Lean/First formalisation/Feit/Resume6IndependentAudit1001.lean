@@ -1,0 +1,9 @@
+import Feit.AxiomGate
+import Feit.TypeAOrderedRadicalCentralizersR10
+
+noncomputable section
+
+feit_assert_module_axioms Feit.TypeAOrderedRadicalCentralizersR10
+feit_assert_no_direct_conclusion_hypothesis Feit.TypeAOrderedRadicalCentralizersR10.two_centralizer_inclusions
+feit_report_type Feit.TypeAOrderedRadicalCentralizersR10.two_centralizer_inclusions
+feit_report_type Feit.TypeAOrderedRadicalCentralizersR10.varyingWeights

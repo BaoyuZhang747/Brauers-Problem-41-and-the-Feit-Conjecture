@@ -1,0 +1,18 @@
+import Feit.AxiomGate
+import Feit.E6InvolutionHeckeFixedRangesR43
+
+set_option Elab.async false
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms false
+
+/-! Audit only the new E6 commutant/range connection. No prior proof replay. -/
+feit_assert_module_axioms Feit.E6InvolutionHeckeFixedRangesR43
+feit_assert_no_direct_conclusion_hypothesis Feit.E6InvolutionHeckeFixedRangesR43.all_fixed
+feit_assert_no_direct_conclusion_hypothesis Feit.E6InvolutionHeckeFixedRangesR43.commutes
+feit_assert_no_direct_conclusion_hypothesis Feit.E6InvolutionHeckeFixedRangesR43.primitive_extension_irreducible
+feit_report_type Feit.E6InvolutionHeckeFixedRangesR43.all_fixed
+feit_report_type Feit.E6InvolutionHeckeFixedRangesR43.commutes
+feit_report_type Feit.E6InvolutionHeckeFixedRangesR43.extension
+feit_report_type Feit.E6InvolutionHeckeFixedRangesR43.extension_inl
+feit_report_type Feit.E6InvolutionHeckeFixedRangesR43.extension_generator_apply
+feit_report_type Feit.E6InvolutionHeckeFixedRangesR43.primitive_extension_irreducible

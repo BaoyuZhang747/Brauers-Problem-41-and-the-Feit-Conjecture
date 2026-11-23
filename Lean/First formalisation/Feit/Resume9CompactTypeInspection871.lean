@@ -1,0 +1,8 @@
+import Feit.TypeAFrameWrapResidualR9
+
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms true
+set_option pp.universes true
+noncomputable section
+#check @Feit.TypeAFrameWrapResidualR9.norm_frame
+#check @Feit.TypeAFrameWrapResidualR9.wrap_residual

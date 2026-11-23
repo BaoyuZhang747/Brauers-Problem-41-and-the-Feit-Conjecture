@@ -1,0 +1,15 @@
+import Feit.AxiomGate
+import Feit.FiniteWeylPowersR11
+
+noncomputable section
+
+feit_assert_module_axioms Feit.FiniteWeylPowersR11
+feit_assert_no_direct_conclusion_hypothesis Feit.FiniteWeylPowersR11.norm_on_progression
+feit_report_type Feit.FiniteWeylPowersR11.norm_on_progression
+feit_assert_no_direct_conclusion_hypothesis Feit.FiniteWeylPowersR11.operator_power
+feit_report_type Feit.FiniteWeylPowersR11.operator_power
+feit_assert_no_direct_conclusion_hypothesis Feit.FiniteWeylPowersR11.finite_weyl_powers
+feit_report_type Feit.FiniteWeylPowersR11.finite_weyl_powers
+feit_report_type Feit.FiniteWeylPowersR11.Extension
+feit_report_type Feit.FiniteWeylPowersR11.generator
+feit_report_type Feit.FiniteWeylPowersR11.element

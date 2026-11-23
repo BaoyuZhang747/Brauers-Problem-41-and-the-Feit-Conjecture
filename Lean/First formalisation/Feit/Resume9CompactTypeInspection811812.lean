@@ -1,0 +1,22 @@
+import Feit.TypeAOldPrimalTorusCoordinatesR9
+import Feit.RationalLatticeSourceNaturalityR9
+import Feit.RationalLatticePeriodIndependenceR9
+
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms true
+set_option pp.universes true
+noncomputable section
+#check @Feit.TypeAOldPrimalTorusCoordinatesR9.exists_coordinates
+#check @Feit.TypeAOldPrimalTorusCoordinatesR9.coordinates_value
+#check @Feit.TypeAOldPrimalTorusCoordinatesR9.coordinates_product
+#check @Feit.TypeAOldPrimalTorusCoordinatesR9.coordinates
+#check @Feit.RationalLatticeSourceNaturalityR9.pow_natural
+#check @Feit.RationalLatticeSourceNaturalityR9.numerator_natural
+#check @Feit.RationalLatticeSourceNaturalityR9.cokernelMap_mk
+#check @Feit.RationalLatticeSourceNaturalityR9.points_natural
+#check @Feit.RationalLatticeSourceNaturalityR9.points_comp
+#check @Feit.RationalLatticePeriodIndependenceR9.differenceEquiv_eq
+#check @Feit.RationalLatticePeriodIndependenceR9.quotientPair_eq
+#check @Feit.RationalLatticePeriodIndependenceR9.complexPair_eq
+#check @Feit.RationalLatticePeriodIndependenceR9.points_eq
+#check @Feit.RationalLatticeSourceNaturalityR9.cokernelMap

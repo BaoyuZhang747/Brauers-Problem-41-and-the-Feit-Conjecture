@@ -1,0 +1,23 @@
+import Feit.SkewLeviFiberCoverRestrictionR9
+import Feit.SkewLeviSignedVirtualProjectiveR9
+
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms true
+set_option pp.universes true
+noncomputable section
+#check @Feit.SkewLeviFiberCoverRestrictionR9.normal_sup_lower
+#check @Feit.SkewLeviFiberCoverRestrictionR9.first_coordinate_mem
+#check @Feit.SkewLeviFiberCoverRestrictionR9.equivalence_fst
+#check @Feit.SkewLeviFiberCoverRestrictionR9.equivalence_snd
+#check @Feit.SkewLeviFiberCoverRestrictionR9.normal_product
+#check @Feit.SkewLeviFiberCoverRestrictionR9.centralizer_le_lower
+#check @Feit.SkewLeviFiberCoverRestrictionR9.diagonal
+#check @Feit.SkewLeviFiberCoverRestrictionR9.cover
+#check @Feit.SkewLeviFiberCoverRestrictionR9.normal
+#check @Feit.SkewLeviFiberCoverRestrictionR9.lower
+#check @Feit.SkewLeviFiberCoverRestrictionR9.normalEquiv
+#check @Feit.SkewLeviFiberCoverRestrictionR9.lowerIntersectionEquiv
+#check @Feit.SkewLeviFiberCoverRestrictionR9.equivalence
+#check @Feit.SkewLeviFiberCoverRestrictionR9.centralizerToOriginal
+#check @Feit.SkewLeviSignedVirtualProjectiveR9.product_pairing_one
+#check @Feit.SkewLeviSignedVirtualProjectiveR9.exists_finite_central_cover

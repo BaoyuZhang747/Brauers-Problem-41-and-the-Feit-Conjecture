@@ -1,0 +1,10 @@
+import Feit.AxiomGate
+import Feit.FiniteCharacterSeparationR9
+
+noncomputable section
+
+feit_assert_module_axioms Feit.FiniteCharacterSeparationR9
+feit_assert_no_direct_conclusion_hypothesis Feit.FiniteCharacterSeparationR9.subgroup_eq_top
+feit_report_type Feit.FiniteCharacterSeparationR9.subgroup_eq_top
+feit_assert_no_direct_conclusion_hypothesis Feit.FiniteCharacterSeparationR9.surjective_of_separates
+feit_report_type Feit.FiniteCharacterSeparationR9.surjective_of_separates

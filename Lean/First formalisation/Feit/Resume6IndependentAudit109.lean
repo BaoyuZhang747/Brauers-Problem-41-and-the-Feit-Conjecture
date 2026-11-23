@@ -1,0 +1,24 @@
+import Feit.AxiomGate
+import Feit.FiniteSchurOmegaInputR6
+
+noncomputable section
+
+feit_assert_module_axioms Feit.FiniteSchurOmegaInputR6
+feit_assert_no_direct_conclusion_hypothesis Feit.FiniteSchurOmegaInputR6.schurTranspose_degree_zero
+feit_report_type Feit.FiniteSchurOmegaInputR6.schurTranspose_degree_zero
+feit_assert_no_direct_conclusion_hypothesis Feit.FiniteSchurOmegaInputR6.powerEvaluation_degree_zero
+feit_report_type Feit.FiniteSchurOmegaInputR6.powerEvaluation_degree_zero
+feit_assert_no_direct_conclusion_hypothesis Feit.FiniteSchurOmegaInputR6.omega_degree_zero
+feit_report_type Feit.FiniteSchurOmegaInputR6.omega_degree_zero
+feit_report_type Feit.FiniteSchurOmegaInputR6.powerEvaluation
+feit_report_type Feit.FiniteSchurOmegaInputR6.signedPowerEvaluation
+feit_report_type Feit.FiniteSchurOmegaInputR6.PowerSumOmegaInput
+set_option pp.explicit true in
+set_option pp.universes true in
+#print Feit.FiniteSchurOmegaInputR6.powerEvaluation
+set_option pp.explicit true in
+set_option pp.universes true in
+#print Feit.FiniteSchurOmegaInputR6.signedPowerEvaluation
+set_option pp.explicit true in
+set_option pp.universes true in
+#print Feit.FiniteSchurOmegaInputR6.PowerSumOmegaInput

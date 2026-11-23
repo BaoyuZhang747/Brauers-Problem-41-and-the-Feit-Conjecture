@@ -1,0 +1,8 @@
+import Feit.TypeASelectedRawRadicalCentralizersR10
+
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms true
+set_option pp.universes true
+noncomputable section
+#check @Feit.TypeASelectedRawRadicalCentralizersR10.full_product_centralizer
+#check @Feit.TypeASelectedRawRadicalCentralizersR10.two_centralizer_inclusions

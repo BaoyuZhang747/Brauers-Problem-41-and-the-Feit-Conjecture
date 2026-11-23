@@ -1,0 +1,8 @@
+import Feit.AxiomGate
+import Feit.CarterRootCardinalityR14
+
+noncomputable section
+
+feit_assert_module_axioms Feit.CarterRootCardinalityR14
+feit_report_type Feit.CarterSplitRootCarrierR14.rootFactorProduct
+feit_report_type Feit.CarterSplitRootCarrierR14.inversionFactorMap

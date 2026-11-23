@@ -1,0 +1,10 @@
+import Feit.OriginalParabolicCoefficientModelR13
+
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms true
+set_option pp.universes true
+noncomputable section
+#check @Feit.OriginalParabolicCoefficientModelR13.lower_covariance
+#check @Feit.OriginalParabolicCoefficientModelR13.operator_inflate_covariance
+#check @Feit.OriginalParabolicCoefficientModelR13.semilinear_inflate_commutes
+#check @Feit.OriginalParabolicCoefficientModelR13.leviRepresentation

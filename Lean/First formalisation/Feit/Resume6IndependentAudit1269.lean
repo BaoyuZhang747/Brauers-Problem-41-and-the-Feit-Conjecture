@@ -1,0 +1,8 @@
+import Feit.AxiomGate
+import Feit.SplitChosenInterchangeSimilarityR14
+
+noncomputable section
+
+feit_assert_module_axioms Feit.SplitChosenInterchangeSimilarityR14
+feit_assert_no_direct_conclusion_hypothesis Feit.SplitChosenInterchangeSimilarityR14.interchange_fixed
+feit_report_type Feit.SplitChosenInterchangeSimilarityR14.interchange_fixed

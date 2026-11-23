@@ -1,0 +1,8 @@
+import Feit.GroupSchemeRationalNormalizationR12
+
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms true
+set_option pp.universes true
+noncomputable section
+#check @Feit.GroupSchemeRationalNormalizationR12.correction_fixed
+#check @Feit.GroupSchemeRationalNormalizationR12.same_rational_conjugator

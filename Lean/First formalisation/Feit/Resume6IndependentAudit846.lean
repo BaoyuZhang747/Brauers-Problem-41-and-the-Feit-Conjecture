@@ -1,0 +1,28 @@
+import Feit.AxiomGate
+import Feit.SourceMixedOriginalIntersectionProperR9
+
+noncomputable section
+
+feit_assert_module_axioms Feit.SourceMixedOriginalIntersectionProperR9
+run_cmd do
+  let declaration := Lean.mkPrivateNameCore `Feit.SourceMixedOriginalIntersectionProperR9 `Feit.SourceMixedOriginalIntersectionProperR9.intersection_lt_of_square
+  unless declaration.toString == "_private.Feit.SourceMixedOriginalIntersectionProperR9.0.Feit.SourceMixedOriginalIntersectionProperR9.intersection_lt_of_square" do
+    throwError "Exact private-name reconstruction mismatch"
+  unless (← Lean.getEnv).contains declaration do
+    throwError "Missing exact private declaration {declaration}"
+  let target := Lean.mkIdent declaration
+  Lean.Elab.Command.elabCommand (← `(feit_assert_no_direct_conclusion_hypothesis $target))
+  Lean.Elab.Command.elabCommand (← `(feit_report_type $target))
+feit_assert_no_direct_conclusion_hypothesis Feit.SourceMixedOriginalIntersectionProperR9.Linear.intersection_lt
+feit_report_type Feit.SourceMixedOriginalIntersectionProperR9.Linear.intersection_lt
+feit_assert_no_direct_conclusion_hypothesis Feit.SourceMixedOriginalIntersectionProperR9.Unitary.intersection_lt
+feit_report_type Feit.SourceMixedOriginalIntersectionProperR9.Unitary.intersection_lt
+feit_report_type Feit.SourceMixedOriginalIntersectionProperR9.Linear.overFiniteLimits
+feit_report_type Feit.SourceMixedOriginalIntersectionProperR9.Linear.groupFiniteLimits
+feit_report_type Feit.SourceMixedOriginalIntersectionProperR9.Linear.torusFintype
+feit_report_type Feit.SourceMixedOriginalIntersectionProperR9.Linear.specialNormal
+feit_report_type Feit.SourceMixedOriginalIntersectionProperR9.Unitary.overFiniteLimits
+feit_report_type Feit.SourceMixedOriginalIntersectionProperR9.Unitary.groupFiniteLimits
+feit_report_type Feit.SourceMixedOriginalIntersectionProperR9.Unitary.torusFintype
+feit_report_type Feit.SourceMixedOriginalIntersectionProperR9.Unitary.finiteSpecial
+feit_report_type Feit.SourceMixedOriginalIntersectionProperR9.Unitary.specialNormal

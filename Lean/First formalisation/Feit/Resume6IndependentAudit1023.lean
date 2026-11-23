@@ -1,0 +1,11 @@
+import Feit.AxiomGate
+import Feit.TypeAProductPolynomialPointsR11
+
+noncomputable section
+
+feit_assert_module_axioms Feit.TypeAProductPolynomialPointsR11
+feit_assert_no_direct_conclusion_hypothesis Feit.TypeAProductPolynomialPointsR11.point
+feit_report_type Feit.TypeAProductPolynomialPointsR11.point
+feit_assert_no_direct_conclusion_hypothesis Feit.TypeAProductPolynomialPointsR11.iterate_point
+feit_report_type Feit.TypeAProductPolynomialPointsR11.iterate_point
+feit_report_type Feit.TypeAProductPolynomialPointsR11.matrixTuple

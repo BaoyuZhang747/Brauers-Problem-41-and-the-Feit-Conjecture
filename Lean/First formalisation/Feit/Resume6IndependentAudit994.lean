@@ -1,0 +1,12 @@
+import Feit.AxiomGate
+import Feit.SourceMixedCorrectedWrapR10
+
+noncomputable section
+
+feit_assert_module_axioms Feit.SourceMixedCorrectedWrapR10
+feit_assert_no_direct_conclusion_hypothesis Feit.SourceMixedCorrectedWrapR10.Linear.wrap_morphism
+feit_report_type Feit.SourceMixedCorrectedWrapR10.Linear.wrap_morphism
+feit_assert_no_direct_conclusion_hypothesis Feit.SourceMixedCorrectedWrapR10.Unitary.wrap_morphism
+feit_report_type Feit.SourceMixedCorrectedWrapR10.Unitary.wrap_morphism
+feit_report_type Feit.SourceMixedCorrectedWrapR10.Linear.torusFintype
+feit_report_type Feit.SourceMixedCorrectedWrapR10.Unitary.torusFintype

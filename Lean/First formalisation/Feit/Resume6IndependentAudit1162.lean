@@ -1,0 +1,8 @@
+import Feit.AxiomGate
+import Feit.OrdinaryAbelianPacketTotalR13
+
+noncomputable section
+
+feit_assert_module_axioms Feit.OrdinaryAbelianPacketTotalR13
+feit_assert_no_direct_conclusion_hypothesis Feit.OrdinaryAbelianPacketTotalR13.total_eq_card
+feit_report_type Feit.OrdinaryAbelianPacketTotalR13.total_eq_card

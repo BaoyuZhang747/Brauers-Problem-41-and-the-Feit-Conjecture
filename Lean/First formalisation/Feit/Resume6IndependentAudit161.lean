@@ -1,0 +1,8 @@
+import Feit.AxiomGate
+import Feit.SourceUniformLinearBetaValueR6
+
+noncomputable section
+
+feit_assert_module_axioms Feit.SourceUniformLinearBetaValueR6
+feit_assert_no_direct_conclusion_hypothesis Feit.SourceUniformLinearBetaValueR6.original_beta_value
+feit_report_type Feit.SourceUniformLinearBetaValueR6.original_beta_value

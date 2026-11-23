@@ -1,0 +1,21 @@
+import Feit.SourceMixedCanonicalCommonCoverR9
+
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms true
+set_option pp.universes true
+noncomputable section
+#check @Feit.SourceMixedCanonicalCommonCoverR9.Linear.fixedAction_diagonal
+#check @Feit.SourceMixedCanonicalCommonCoverR9.Linear.fixedAction_normal_on_lift
+#check @Feit.SourceMixedCanonicalCommonCoverR9.Linear.original_finite_common_cover
+#check @Feit.SourceMixedCanonicalCommonCoverR9.Unitary.fixedAction_diagonal
+#check @Feit.SourceMixedCanonicalCommonCoverR9.Unitary.fixedAction_normal_on_lift
+#check @Feit.SourceMixedCanonicalCommonCoverR9.Unitary.original_finite_common_cover
+#check @Feit.SourceMixedCanonicalCommonCoverR9.Linear.overFiniteLimits
+#check @Feit.SourceMixedCanonicalCommonCoverR9.Linear.groupFiniteLimits
+#check @Feit.SourceMixedCanonicalCommonCoverR9.Linear.torusFintype
+#check @Feit.SourceMixedCanonicalCommonCoverR9.Linear.specialNormal
+#check @Feit.SourceMixedCanonicalCommonCoverR9.Unitary.overFiniteLimits
+#check @Feit.SourceMixedCanonicalCommonCoverR9.Unitary.groupFiniteLimits
+#check @Feit.SourceMixedCanonicalCommonCoverR9.Unitary.torusFintype
+#check @Feit.SourceMixedCanonicalCommonCoverR9.Unitary.finiteSpecial
+#check @Feit.SourceMixedCanonicalCommonCoverR9.Unitary.specialNormal

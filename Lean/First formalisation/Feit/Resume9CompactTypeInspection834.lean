@@ -1,0 +1,16 @@
+import Feit.SpecialLinearConjugateLangInputsR9
+
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms true
+set_option pp.universes true
+noncomputable section
+#check @Feit.SpecialLinearConjugateLangInputsR9.sourceInclusion_eq
+#check @Feit.SpecialLinearConjugateLangInputsR9.targetInclusion_eq
+#check @Feit.SpecialLinearConjugateLangInputsR9.sourceSquare
+#check @Feit.SpecialLinearConjugateLangInputsR9.conjugateSquare
+#check @Feit.SpecialLinearConjugateLangInputsR9.frobeniusSquare
+#check @Feit.SpecialLinearConjugateLangInputsR9.ambientIso
+#check @Feit.SpecialLinearConjugateLangInputsR9.sourceWord
+#check @Feit.SpecialLinearConjugateLangInputsR9.targetWord
+#check @Feit.SpecialLinearConjugateLangInputsR9.subgroupWord
+#check @Feit.SpecialLinearConjugateLangInputsR9.quotientComparison

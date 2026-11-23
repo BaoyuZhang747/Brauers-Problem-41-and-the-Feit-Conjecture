@@ -1,0 +1,21 @@
+import Feit.ConstantVaryingBDRCorrespondenceR10
+
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms true
+set_option pp.universes true
+noncomputable section
+#check @Feit.ConstantVaryingBDRCorrespondenceR10.deletion_square
+#check @Feit.ConstantVaryingBDRCorrespondenceR10.overFiniteLimits
+#check @Feit.ConstantVaryingBDRCorrespondenceR10.groupFiniteLimits
+#check @Feit.ConstantVaryingBDRCorrespondenceR10.firstIntersection
+#check @Feit.ConstantVaryingBDRCorrespondenceR10.secondIntersection
+#check @Feit.ConstantVaryingBDRCorrespondenceR10.firstOrbit
+#check @Feit.ConstantVaryingBDRCorrespondenceR10.secondOrbit
+#check @Feit.ConstantVaryingBDRCorrespondenceR10.paths
+#check @Feit.ConstantVaryingBDRCorrespondenceR10.boundary
+#check @Feit.ConstantVaryingBDRCorrespondenceR10.twoEdgeLocus
+#check @Feit.ConstantVaryingBDRCorrespondenceR10.twoEdgeToQuotient
+#check @Feit.ConstantVaryingBDRCorrespondenceR10.constantToQuotient
+#check @Feit.ConstantVaryingBDRCorrespondenceR10.deletionLocus
+#check @Feit.ConstantVaryingBDRCorrespondenceR10.deletionToTwoEdge
+#check @Feit.ConstantVaryingBDRCorrespondenceR10.forgetMiddle

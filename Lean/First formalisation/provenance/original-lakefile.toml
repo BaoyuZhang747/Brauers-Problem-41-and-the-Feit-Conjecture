@@ -1,0 +1,14 @@
+name = "FeitLean"
+version = "0.1.0"
+defaultTargets = ["Feit"]
+
+[leanOptions]
+relaxedAutoImplicit = false
+
+[[require]]
+name = "mathlib"
+path = "../../work/benchmark/ModularRep-Lean/.lake/packages/mathlib"
+
+[[lean_lib]]
+name = "Feit"
+moreLeanArgs = ["--trust=0", "--threads=1"]

@@ -1,0 +1,36 @@
+import Feit.AffineFiniteProductInjectionR8
+import Feit.SourceLinearPrimePowerSchemeR8
+import Feit.SourceUnitaryPrimePowerSchemeR8
+
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms true
+set_option pp.universes true
+noncomputable section
+#check @Feit.AffineFiniteProductInjectionR8.binaryIso_natural
+#check @Feit.AffineFiniteProductInjectionR8.binary_injective
+#check @Feit.AffineFiniteProductInjectionR8.finite_injective
+#check @Feit.AffineFiniteProductInjectionR8.specProductIso_projection
+#check @Feit.AffineFiniteProductInjectionR8.specProductIso_natural
+#check @Feit.AffineFiniteProductInjectionR8.specProduct_appTop_injective
+#check @Feit.AffineFiniteProductInjectionR8.injectiveCoordinates
+#check @Feit.AffineFiniteProductInjectionR8.injectiveCoordinates_multiplicative
+#check @Feit.AffineFiniteProductInjectionR8.injectiveCoordinates_respectsIso
+#check @Feit.AffineFiniteProductInjectionR8.binaryIso
+#check @Feit.AffineFiniteProductInjectionR8.specMonoidal
+#check @Feit.AffineFiniteProductInjectionR8.specProductIso
+#check @Feit.SourceLinearPrimePowerSchemeR8.power_mem
+#check @Feit.SourceLinearPrimePowerSchemeR8.sigmaElement_val
+#check @Feit.SourceLinearPrimePowerSchemeR8.sigma_action
+#check @Feit.SourceLinearPrimePowerSchemeR8.power_eq_F_sigma
+#check @Feit.SourceLinearPrimePowerSchemeR8.strict_sigma_square
+#check @Feit.SourceLinearPrimePowerSchemeR8.psi_commutes_F
+#check @Feit.SourceUnitaryPrimePowerSchemeR8.power_mem
+#check @Feit.SourceUnitaryPrimePowerSchemeR8.sigmaElement_val
+#check @Feit.SourceUnitaryPrimePowerSchemeR8.sigma_action
+#check @Feit.SourceUnitaryPrimePowerSchemeR8.power_eq_F_sigma
+#check @Feit.SourceUnitaryPrimePowerSchemeR8.strict_sigma_square
+#check @Feit.SourceUnitaryPrimePowerSchemeR8.psi_commutes_F
+#check @Feit.SourceLinearPrimePowerSchemeR8.torusFintype
+#check @Feit.SourceLinearPrimePowerSchemeR8.sigmaElement
+#check @Feit.SourceUnitaryPrimePowerSchemeR8.torusFintype
+#check @Feit.SourceUnitaryPrimePowerSchemeR8.sigmaElement

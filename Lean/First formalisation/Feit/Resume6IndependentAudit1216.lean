@@ -1,0 +1,10 @@
+import Feit.AxiomGate
+import Feit.CoefficientBasisScalarR13
+
+noncomputable section
+
+feit_assert_module_axioms Feit.CoefficientBasisScalarR13
+feit_assert_no_direct_conclusion_hypothesis Feit.CoefficientBasisScalarR13.matrixUnit_scalar
+feit_report_type Feit.CoefficientBasisScalarR13.matrixUnit_scalar
+feit_assert_no_direct_conclusion_hypothesis Feit.CoefficientBasisScalarR13.unit_return
+feit_report_type Feit.CoefficientBasisScalarR13.unit_return

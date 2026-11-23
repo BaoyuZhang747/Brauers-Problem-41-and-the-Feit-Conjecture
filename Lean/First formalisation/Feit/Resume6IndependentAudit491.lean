@@ -1,0 +1,10 @@
+import Feit.AxiomGate
+import Feit.ClassicalRationalSeriesConjugacyInterfaceR7
+
+noncomputable section
+
+feit_assert_module_axioms Feit.ClassicalRationalSeriesConjugacyInterfaceR7
+feit_report_type Feit.ClassicalRationalSeriesConjugacyInterfaceR7.RationalSeriesConjugacyInput
+set_option pp.explicit true in
+set_option pp.universes true in
+#print Feit.ClassicalRationalSeriesConjugacyInterfaceR7.RationalSeriesConjugacyInput

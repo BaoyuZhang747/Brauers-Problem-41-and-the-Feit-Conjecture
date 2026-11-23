@@ -1,0 +1,11 @@
+import Feit.RationalLatticeSourceInjectivityR9
+
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms true
+set_option pp.universes true
+#check @Feit.RationalLatticeSourceInjectivityR9.integral_divisibility
+#check @Feit.RationalLatticeSourceInjectivityR9.integral_cancel
+#check @Feit.RationalLatticeSourceInjectivityR9.difference_numerator
+#check @Feit.RationalLatticeSourceInjectivityR9.root_zpow_eq_one_iff
+#check @Feit.RationalLatticeSourceInjectivityR9.points_eq_zero
+#check @Feit.RationalLatticeSourceInjectivityR9.points_injective

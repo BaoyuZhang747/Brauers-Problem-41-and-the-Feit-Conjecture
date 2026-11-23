@@ -1,0 +1,8 @@
+import Feit.AxiomGate
+import Feit.CharacterFieldAbsoluteHelperR12
+
+noncomputable section
+
+feit_assert_module_axioms Feit.CharacterFieldAbsoluteHelperR12
+feit_assert_no_direct_conclusion_hypothesis Feit.CharacterFieldMultiplicityR12.coordinate_irreducible_of_irr_character
+feit_report_type Feit.CharacterFieldMultiplicityR12.coordinate_irreducible_of_irr_character

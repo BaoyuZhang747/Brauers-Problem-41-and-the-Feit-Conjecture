@@ -1,0 +1,11 @@
+import Feit.AxiomGate
+import Feit.TypeAOrderedCanonicalSeriesR11
+
+noncomputable section
+
+feit_assert_module_axioms Feit.TypeAOrderedCanonicalSeriesR11
+feit_assert_no_direct_conclusion_hypothesis Feit.TypeAOrderedCanonicalSeriesR11.series_eq
+feit_report_type Feit.TypeAOrderedCanonicalSeriesR11.series_eq
+feit_assert_no_direct_conclusion_hypothesis Feit.TypeAOrderedCanonicalSeriesR11.mem_series_iff
+feit_report_type Feit.TypeAOrderedCanonicalSeriesR11.mem_series_iff
+feit_report_type Feit.TypeAOrderedCanonicalSeriesR11.series

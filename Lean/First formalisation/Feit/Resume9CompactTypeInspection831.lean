@@ -1,0 +1,10 @@
+import Feit.RationalLatticeSourceExhaustionR9
+
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms true
+set_option pp.universes true
+noncomputable section
+#check @Feit.RationalLatticeSourceExhaustionR9.numerator_as_end
+#check @Feit.RationalLatticeSourceExhaustionR9.numerator_difference
+#check @Feit.RationalLatticeSourceExhaustionR9.numerator_zsmul
+#check @Feit.RationalLatticeSourceExhaustionR9.exists_point_of_logarithm

@@ -1,0 +1,9 @@
+import Feit.AxiomGate
+import Feit.MarkedUnitaryMixedHCSourceR6
+
+noncomputable section
+
+feit_assert_module_axioms Feit.MarkedUnitaryMixedHCSourceR6
+feit_assert_no_direct_conclusion_hypothesis Feit.MarkedUnitaryMixedHCSourceR6.quotient_pairing
+feit_report_type Feit.MarkedUnitaryMixedHCSourceR6.quotient_pairing
+feit_report_type Feit.MarkedUnitaryMixedHCSourceR6.finiteAmbient

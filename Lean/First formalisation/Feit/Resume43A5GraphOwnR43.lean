@@ -1,0 +1,14 @@
+import Feit.AxiomGate
+import Feit.TypeA5GraphInnerR43
+
+set_option Elab.async false
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms false
+
+feit_assert_module_axioms Feit.TypeA5GraphInnerR43
+feit_assert_no_direct_conclusion_hypothesis Feit.TypeA5GraphInnerR43.delta_mul_simple
+feit_assert_no_direct_conclusion_hypothesis Feit.TypeA5GraphInnerR43.delta_mul_graph
+feit_assert_no_direct_conclusion_hypothesis Feit.TypeA5GraphInnerR43.graph_delta
+feit_report_type Feit.TypeA5GraphInnerR43.delta_mul_simple
+feit_report_type Feit.TypeA5GraphInnerR43.delta_mul_graph
+feit_report_type Feit.TypeA5GraphInnerR43.graph_delta

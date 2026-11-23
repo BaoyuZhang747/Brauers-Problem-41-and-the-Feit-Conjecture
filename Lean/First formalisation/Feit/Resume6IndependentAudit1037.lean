@@ -1,0 +1,9 @@
+import Feit.AxiomGate
+import Feit.TypeANativeConjugateFixedR10
+
+noncomputable section
+
+feit_assert_module_axioms Feit.TypeANativeConjugateFixedR10
+feit_assert_no_direct_conclusion_hypothesis Feit.TypeANativeConjugateFixedR10.fixedEquiv_coordinate
+feit_report_type Feit.TypeANativeConjugateFixedR10.fixedEquiv_coordinate
+feit_report_type Feit.TypeANativeConjugateFixedR10.fixedEquiv

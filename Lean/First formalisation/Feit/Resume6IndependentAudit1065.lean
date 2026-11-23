@@ -1,0 +1,8 @@
+import Feit.AxiomGate
+import Feit.TypeANativePrimalCoordinatesR11
+
+noncomputable section
+
+feit_assert_module_axioms Feit.TypeANativePrimalCoordinatesR11
+feit_assert_no_direct_conclusion_hypothesis Feit.TypeANativePrimalCoordinatesR11.exists_coordinates
+feit_report_type Feit.TypeANativePrimalCoordinatesR11.exists_coordinates

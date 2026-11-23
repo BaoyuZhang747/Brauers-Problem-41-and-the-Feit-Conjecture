@@ -1,0 +1,15 @@
+import Feit.SourceChosenLeviSkewLinearResultTypeR10
+import Feit.SourceChosenLeviSkewLinearNamedR10
+
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms true
+set_option pp.universes true
+noncomputable section
+#check @Feit.SourceChosenLeviSkewLinearNamedR10.chosen_fixed_group_named
+#check @Feit.SourceChosenLeviSkewLinearResultTypeR10.overFiniteLimits
+#check @Feit.SourceChosenLeviSkewLinearResultTypeR10.groupFiniteLimits
+#check @Feit.SourceChosenLeviSkewLinearResultTypeR10.torusFintype
+#check @Feit.SourceChosenLeviSkewLinearResultTypeR10.Conclusion
+#check @Feit.SourceChosenLeviSkewLinearNamedR10.overFiniteLimits
+#check @Feit.SourceChosenLeviSkewLinearNamedR10.groupFiniteLimits
+#check @Feit.SourceChosenLeviSkewLinearNamedR10.torusFintype

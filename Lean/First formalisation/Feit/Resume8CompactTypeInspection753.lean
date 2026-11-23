@@ -1,0 +1,21 @@
+import Feit.HomogeneousSkewLangTranslationR8
+
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms true
+set_option pp.universes true
+noncomputable section
+#check @Feit.HomogeneousSkewLangTranslationR8.pointTuple_coordinate
+#check @Feit.HomogeneousSkewLangTranslationR8.pointTuple_zero
+#check @Feit.HomogeneousSkewLangTranslationR8.pointTuple_injective
+#check @Feit.HomogeneousSkewLangTranslationR8.pointTuple_fixed_coordinates
+#check @Feit.HomogeneousSkewLangTranslationR8.pointTuple_fixed
+#check @Feit.HomogeneousSkewLangTranslationR8.component_normalizes
+#check @Feit.HomogeneousSkewLangTranslationR8.target_normalizes
+#check @Feit.HomogeneousSkewLangTranslationR8.original_normalizes
+#check @Feit.HomogeneousSkewLangTranslationR8.reduction_equivariant
+#check @Feit.HomogeneousSkewLangTranslationR8.overFiniteLimits
+#check @Feit.HomogeneousSkewLangTranslationR8.groupFiniteLimits
+#check @Feit.HomogeneousSkewLangTranslationR8.pointTuple
+#check @Feit.HomogeneousSkewLangTranslationR8.targetRestriction
+#check @Feit.HomogeneousSkewLangTranslationR8.productAction
+#check @Feit.HomogeneousSkewLangTranslationR8.originalAction

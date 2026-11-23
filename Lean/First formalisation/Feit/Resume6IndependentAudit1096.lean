@@ -1,0 +1,8 @@
+import Feit.AxiomGate
+import Feit.FunctorConjugatePowerR11
+
+noncomputable section
+
+feit_assert_module_axioms Feit.FunctorConjugatePowerR11
+feit_assert_no_direct_conclusion_hypothesis Feit.FunctorConjugatePowerR11.power_certificate
+feit_report_type Feit.FunctorConjugatePowerR11.power_certificate

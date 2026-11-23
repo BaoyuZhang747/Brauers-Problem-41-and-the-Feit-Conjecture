@@ -1,0 +1,9 @@
+import Feit.FiniteModelPointBijectivityR12
+
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms true
+set_option pp.universes true
+noncomputable section
+#check @Feit.FiniteModelPointBijectivityR12.bijective_of_positive_iterate
+#check @Feit.FiniteModelPointBijectivityR12.postcomp_conjugate_bijective
+#check @Feit.FiniteModelPointBijectivityR12.point_bijective

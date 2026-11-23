@@ -1,0 +1,10 @@
+import Feit.CoinducedRadicalFieldEquivalenceR13
+
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms true
+set_option pp.universes true
+noncomputable section
+#check @Feit.CoinducedRadicalFieldEquivalenceR13.normalizedEquiv_apply
+#check @Feit.CoinducedRadicalFieldEquivalenceR13.normalizedEquiv_symm_apply
+#check @Feit.CoinducedRadicalFieldEquivalenceR13.normalizedEquiv
+#check @Feit.CoinducedRadicalFieldEquivalenceR13.subgroupFintype

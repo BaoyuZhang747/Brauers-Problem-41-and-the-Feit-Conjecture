@@ -1,0 +1,8 @@
+import Feit.AxiomGate
+import Feit.HeckePrimeZeroR13
+
+noncomputable section
+
+feit_assert_module_axioms Feit.HeckePrimeZeroR13
+feit_assert_no_direct_conclusion_hypothesis Feit.HeckePrimeZeroR13.typeA_eq_zero_of_prime_specializations
+feit_report_type Feit.HeckePrimeZeroR13.typeA_eq_zero_of_prime_specializations

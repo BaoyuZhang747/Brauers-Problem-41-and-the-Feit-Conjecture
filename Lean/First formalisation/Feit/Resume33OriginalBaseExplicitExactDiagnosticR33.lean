@@ -1,0 +1,9 @@
+import Feit.OrdinaryFieldOriginalBaseExplicitR33
+
+set_option pp.all true
+#print Feit.OrdinaryFieldOriginalBaseExplicitR33.localBaseEmbedding
+#print axioms Feit.OrdinaryFieldOriginalBaseExplicitR33.localBaseEmbedding
+#check Feit.OrdinaryFieldOriginalBaseExplicitR33.localBaseEmbedding
+#print Feit.OrdinaryFieldOriginalBaseExplicitR33.base_compatibility
+#print axioms Feit.OrdinaryFieldOriginalBaseExplicitR33.base_compatibility
+#check Feit.OrdinaryFieldOriginalBaseExplicitR33.base_compatibility

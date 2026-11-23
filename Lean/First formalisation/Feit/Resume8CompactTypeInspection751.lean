@@ -1,0 +1,49 @@
+import Feit.ClosedGroupSchemeFactorR8
+import Feit.SpecialLinearCorrectedWordConjugationR8
+import Feit.SpecialLinearSkewStrictFamilyR8
+
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms true
+set_option pp.universes true
+noncomputable section
+#check @Feit.ClosedGroupSchemeFactorR8.overLift_fac
+#check @Feit.ClosedGroupSchemeFactorR8.lift_fac
+#check @Feit.SpecialLinearCorrectedWordConjugationR8.base_word
+#check @Feit.SpecialLinearCorrectedWordConjugationR8.inner_word
+#check @Feit.SpecialLinearCorrectedWordConjugationR8.corrected_inner
+#check @Feit.SpecialLinearSkewStrictFamilyR8.inclusion_zero
+#check @Feit.SpecialLinearSkewStrictFamilyR8.transition_square
+#check @Feit.SpecialLinearSkewStrictFamilyR8.inclusion_closed
+#check @Feit.SpecialLinearSkewStrictFamilyR8.group_affine
+#check @Feit.SpecialLinearSkewStrictFamilyR8.group_locallyOfFiniteType
+#check @Feit.SpecialLinearSkewStrictFamilyR8.group_quasiCompact
+#check @Feit.SpecialLinearSkewStrictFamilyR8.transition_appTop_injective
+#check @Feit.SpecialLinearSkewStrictFamilyR8.cumulative_appTop_injective
+#check @Feit.SpecialLinearSkewStrictFamilyR8.cumulative_ker
+#check @Feit.SpecialLinearSkewStrictFamilyR8.transition_isDominant
+#check @Feit.SpecialLinearSkewStrictFamilyR8.cumulative_isDominant
+#check @Feit.SpecialLinearSkewStrictFamilyR8.cumulative_square
+#check @Feit.SpecialLinearSkewStrictFamilyR8.image_kernel
+#check @Feit.SpecialLinearSkewStrictWrapR8.corrected_one
+#check @Feit.SpecialLinearSkewStrictWrapR8.target_kernel
+#check @Feit.SpecialLinearSkewStrictWrapR8.terminal_square
+#check @Feit.SpecialLinearSkewStrictWrapR8.terminal_kernel
+#check @Feit.SpecialLinearSkewStrictWrapR8.wrap_square
+#check @Feit.SpecialLinearSkewStrictWrapR8.prime_wrap_square
+#check @Feit.SpecialLinearSkewStrictWrapR8.prime_terminal_kernel
+#check @Feit.ClosedGroupSchemeFactorR8.overLift
+#check @Feit.ClosedGroupSchemeFactorR8.overLift_isMonHom
+#check @Feit.ClosedGroupSchemeFactorR8.lift
+#check @Feit.SpecialLinearCorrectedWordConjugationR8.matrixWord
+#check @Feit.SpecialLinearSkewStrictFamilyR8.weight
+#check @Feit.SpecialLinearSkewStrictFamilyR8.conjugator
+#check @Feit.SpecialLinearSkewStrictFamilyR8.group
+#check @Feit.SpecialLinearSkewStrictFamilyR8.inclusion
+#check @Feit.SpecialLinearSkewStrictFamilyR8.transition
+#check @Feit.SpecialLinearSkewStrictFamilyR8.cumulative
+#check @Feit.SpecialLinearSkewStrictFamilyR8.imageIso
+#check @Feit.SpecialLinearSkewStrictWrapR8.targetGroup
+#check @Feit.SpecialLinearSkewStrictWrapR8.targetInclusion
+#check @Feit.SpecialLinearSkewStrictWrapR8.terminal
+#check @Feit.SpecialLinearSkewStrictWrapR8.wrap
+#check @Feit.SpecialLinearSkewStrictWrapR8.prime_wrap

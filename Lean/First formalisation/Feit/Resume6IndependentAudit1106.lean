@@ -1,0 +1,14 @@
+import Feit.AxiomGate
+import Feit.FiniteModelSteinbergGeneralR11
+
+noncomputable section
+
+feit_assert_module_axioms Feit.FiniteModelSteinbergGeneralR11
+feit_report_type Feit.FiniteModelSteinbergGeneralR11.LangStatement
+feit_report_type Feit.FiniteModelSteinbergGeneralR11.FiniteFixedStatement
+set_option pp.explicit true in
+set_option pp.universes true in
+#print Feit.FiniteModelSteinbergGeneralR11.LangStatement
+set_option pp.explicit true in
+set_option pp.universes true in
+#print Feit.FiniteModelSteinbergGeneralR11.FiniteFixedStatement

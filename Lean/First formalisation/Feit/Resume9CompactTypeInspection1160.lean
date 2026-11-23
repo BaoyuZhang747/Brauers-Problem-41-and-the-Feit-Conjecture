@@ -1,0 +1,13 @@
+import Feit.OrdinaryAbelianCharacterLinesR12
+
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms true
+set_option pp.universes true
+noncomputable section
+#check @Feit.OrdinaryAbelianCharacterLinesR12.line_apply
+#check @Feit.OrdinaryAbelianCharacterLinesR12.characterEquiv_apply
+#check @Feit.OrdinaryAbelianCharacterLinesR12.characterEquiv_symm_apply
+#check @Feit.OrdinaryAbelianCharacterLinesR12.sum_irreducible_characters
+#check @Feit.OrdinaryAbelianCharacterLinesR12.sum_quotient_irr_twist_pairing
+#check @Feit.OrdinaryAbelianCharacterLinesR12.line
+#check @Feit.OrdinaryAbelianCharacterLinesR12.characterEquiv

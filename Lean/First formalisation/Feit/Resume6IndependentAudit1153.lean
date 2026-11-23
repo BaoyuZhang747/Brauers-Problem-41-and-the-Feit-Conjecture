@@ -1,0 +1,8 @@
+import Feit.AxiomGate
+import Feit.CyclotomicIntegralResidueR12
+
+noncomputable section
+
+feit_assert_module_axioms Feit.CyclotomicIntegralResidueR12
+feit_assert_no_direct_conclusion_hypothesis Feit.CyclotomicIntegralResidueR12.exists_prime_residue
+feit_report_type Feit.CyclotomicIntegralResidueR12.exists_prime_residue

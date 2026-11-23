@@ -1,0 +1,8 @@
+import Feit.AxiomGate
+import Feit.CategoryLiftSquareR10
+
+noncomputable section
+
+feit_assert_module_axioms Feit.CategoryLiftSquareR10
+feit_assert_no_direct_conclusion_hypothesis Feit.CategoryLiftSquareR10.lift_square
+feit_report_type Feit.CategoryLiftSquareR10.lift_square

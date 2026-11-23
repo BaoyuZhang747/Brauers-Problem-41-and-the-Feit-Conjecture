@@ -1,0 +1,10 @@
+import Feit.AxiomGate
+import Feit.TypeAFrameWrapResidualR9
+
+noncomputable section
+
+feit_assert_module_axioms Feit.TypeAFrameWrapResidualR9
+feit_assert_no_direct_conclusion_hypothesis Feit.TypeAFrameWrapResidualR9.norm_frame
+feit_report_type Feit.TypeAFrameWrapResidualR9.norm_frame
+feit_assert_no_direct_conclusion_hypothesis Feit.TypeAFrameWrapResidualR9.wrap_residual
+feit_report_type Feit.TypeAFrameWrapResidualR9.wrap_residual

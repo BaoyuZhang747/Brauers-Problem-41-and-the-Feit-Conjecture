@@ -1,0 +1,15 @@
+import Feit.TypeAOrderedRootDatumBridgeR10
+
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms true
+set_option pp.universes true
+noncomputable section
+#check @Feit.TypeAOrderedRootDatumBridgeR10.rootPoint_mem_iff
+#check @Feit.TypeAOrderedRootDatumBridgeR10.nonzero_rootPoint_mem_iff
+#check @Feit.TypeAOrderedRootDatumBridgeR10.projectiveRootPoint_mem
+#check @Feit.TypeAOrderedRootDatumBridgeR10.dual_root_eq_coroot
+#check @Feit.TypeAOrderedRootDatumBridgeR10.dual_root_evaluation
+#check @Feit.TypeAOrderedRootDatumBridgeR10.projectiveRootPoint_character
+#check @Feit.TypeAOrderedRootDatumBridgeR10.orderedRoots
+#check @Feit.TypeAOrderedRootDatumBridgeR10.rootPoint
+#check @Feit.TypeAOrderedRootDatumBridgeR10.projectiveRootPoint

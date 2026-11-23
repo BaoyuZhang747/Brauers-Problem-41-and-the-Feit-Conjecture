@@ -1,0 +1,8 @@
+import Feit.AxiomGate
+import Feit.TypeANormalizedPairedReferenceR10
+
+noncomputable section
+
+feit_assert_module_axioms Feit.TypeANormalizedPairedReferenceR10
+feit_report_type Feit.TypeANormalizedPairedReferenceR10.reference
+feit_report_type Feit.TypeANormalizedPairedReferenceR10.paired

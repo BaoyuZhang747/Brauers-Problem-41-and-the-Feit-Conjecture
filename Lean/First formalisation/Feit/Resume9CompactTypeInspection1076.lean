@@ -1,0 +1,24 @@
+import Feit.TypeAOrderedCanonicalTorusCorrespondenceR11
+
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms true
+set_option pp.universes true
+noncomputable section
+#check @Feit.TypeAOrderedCanonicalTorusCorrespondenceR11.CanonicalCorrespondence.mk.sizeOf_spec
+#check @Feit.TypeAOrderedCanonicalTorusCorrespondenceR11.CanonicalCorrespondence.mk.injEq
+#check @Feit.TypeAOrderedCanonicalTorusCorrespondenceR11.CanonicalCorrespondence.mk.inj
+#check @Feit.TypeAOrderedCanonicalTorusCorrespondenceR11.CanonicalCorrespondence.gm_evaluation
+#check @Feit.TypeAOrderedCanonicalTorusCorrespondenceR11.CanonicalCorrespondence.mk._flat_ctor
+#check @Feit.TypeAOrderedCanonicalTorusCorrespondenceR11.CanonicalCorrespondence._sizeOf_1
+#check @Feit.TypeAOrderedCanonicalTorusCorrespondenceR11.CanonicalCorrespondence.rec
+#check @Feit.TypeAOrderedCanonicalTorusCorrespondenceR11.CanonicalCorrespondence.noConfusion
+#check @Feit.TypeAOrderedCanonicalTorusCorrespondenceR11.CanonicalCorrespondence.casesOn
+#check @Feit.TypeAOrderedCanonicalTorusCorrespondenceR11.CanonicalCorrespondence.ctorIdx
+#check @Feit.TypeAOrderedCanonicalTorusCorrespondenceR11.CanonicalCorrespondence._sizeOf_inst
+#check @Feit.TypeAOrderedCanonicalTorusCorrespondenceR11.CanonicalCorrespondence.noConfusionType
+#check @Feit.TypeAOrderedCanonicalTorusCorrespondenceR11.CanonicalCorrespondence.mk
+#check @Feit.TypeAOrderedCanonicalTorusCorrespondenceR11.CanonicalCorrespondence.toCharacters
+#check @Feit.TypeAOrderedCanonicalTorusCorrespondenceR11.dualCharacter
+#check @Feit.TypeAOrderedCanonicalTorusCorrespondenceR11.CanonicalCorrespondence.mk.noConfusion
+#check @Feit.TypeAOrderedCanonicalTorusCorrespondenceR11.CanonicalCorrespondence
+#check @Feit.TypeAOrderedCanonicalTorusCorrespondenceR11.CanonicalCorrespondence.recOn

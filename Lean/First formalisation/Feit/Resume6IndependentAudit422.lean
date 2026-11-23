@@ -1,0 +1,18 @@
+import Feit.AxiomGate
+import Feit.AlgebraicClosureMatrixSubspaceDescentStatementR7
+
+noncomputable section
+
+feit_assert_module_axioms Feit.AlgebraicClosureMatrixSubspaceDescentStatementR7
+feit_report_type Feit.AlgebraicClosureMatrixSubspaceDescentStatementR7.coefficientFrobenius
+feit_report_type Feit.AlgebraicClosureMatrixSubspaceDescentStatementR7.rationalMatrices
+feit_report_type Feit.AlgebraicClosureMatrixSubspaceDescentStatementR7.Statement
+set_option pp.explicit true in
+set_option pp.universes true in
+#print Feit.AlgebraicClosureMatrixSubspaceDescentStatementR7.coefficientFrobenius
+set_option pp.explicit true in
+set_option pp.universes true in
+#print Feit.AlgebraicClosureMatrixSubspaceDescentStatementR7.rationalMatrices
+set_option pp.explicit true in
+set_option pp.universes true in
+#print Feit.AlgebraicClosureMatrixSubspaceDescentStatementR7.Statement

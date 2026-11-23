@@ -1,0 +1,385 @@
+SECTION 14 — NUMBERED PAPER STATEMENTS TO LEAN
+2026-11-14 | V2 portable-locator correction | No new proof or typesetting run
+
+Read-only documentation mapping, dated 2026-11-14. No proof replay, new Lean theorem,
+manuscript rewrite, TeX build or new mathematical acceptance.
+
+Section 14 is authoritative in the saved v3 aux. Theorem numbers and equation numbers are
+separate counters: ext:eq:conductors (14.4), for example, is not a second Theorem 14.4.
+
+A mapped formal construction is not a claim of literal equality with every
+hypothesis/conclusion of the printed general lemma. Mapping-kind and qualification fields
+distinguish direct endpoints, definitions and consumed specializations.
+
+Conjecture E remains conditional on the one explicit faithful nonlinear residual replacement
+and the intended simple-section OSSS/ESS. Current R4 overrides historical input counts and
+explains the still-bundled eta-invariance application.
+
+CW numbered main conclusions are unconditional under their mathematical hypotheses.
+Independent assurance layers and any fresh rebuild status belong to the verifier records,
+not this index. The task is Lean-only; no Lean/Rocq parity claim.
+
+PATH KEY
+Paper paths below are relative to manuscripts/tree_v3/.
+CW filenames resolve under formalisation/conductor-width/Feit/.
+For every E module, use formalisation/conjecture-e/CLOSURE-MAP.json: look up its
+Feit.<filename-without-.lean> module key and follow the stored path. Shared CW/E
+sources live in the CW tree; E-only sources live under formalisation/conjecture-e/Feit.
+There is no formalisation/FeitLean/Feit directory in the delivered layout.
+All full qualified names, hashes and retained acceptance locators are in the
+adjacent SECTION14-THEOREM-LEAN-INDEX-V2.json. R1-R8 are defined at the end.
+
+14.1 DEFINITION — Cyclotomic matched-pair data
+  Paper: parts/conjecture_e_reduction.tex:36 | ext:def:matched
+  Match: definition/model
+  Lean: Feit.CyclotomicMatchedPairData
+        CyclotomicMatchedPairs.lean:130
+  Qualification: A formal data structure for actual groups, characters, coefficient actions
+  and common returns. This is a model of the definition, not an existence theorem.
+  Existing records: R4, R5.
+
+14.2 DEFINITION — Enhanced source condition (ESS)
+  Paper: parts/conjecture_e_reduction.tex:71 | ext:def:ess
+  Match: definition/model
+  Lean: Feit.ConjectureE.OccurrenceEnhanced
+        ConjectureESource.lean:25
+  Lean: Feit.ConjectureE.EnhancedOnCover
+        ConjectureESource.lean:110
+  Lean: Feit.ConjectureE.HasESS
+        ConjectureESource.lean:119
+  Qualification: The source property is imposed on the actual perfect central covers. No
+  assertion that every simple group satisfies ESS.
+  Existing records: R4, R5.
+
+14.3 DEFINITION — Odd-spectral source condition (OSSS), and ESS implies OSSS
+  Paper: parts/conjecture_e_reduction.tex:97 | ext:def:osss
+  Match: definition and proved implication
+  Lean: Feit.ConjectureE.SpectralMultiplicity
+        ConjectureESource.lean:33
+  Lean: Feit.ConjectureE.HasOSSS
+        ConjectureESource.lean:123
+  Lean: Feit.ConjectureE.HasESS.toOSSS
+        ConjectureESource.lean:126
+  Qualification: Actual multiplicity representations and evaluation maps; the ESS-to-OSSS
+  bridge retains the same simple group and covers.
+  Existing records: R4, R5.
+
+14.4 THEOREM — Reduction to OSSS (or ESS) on nonabelian simple sections
+  Paper: parts/conjecture_e_reduction.tex:129 | ext:thm:reduction
+  Match: current conditional public theorem
+  Lean: Feit.ConjectureE.reduction_with_one_input
+        EUncondOneReduction.lean:23
+  Lean: Feit.ConjectureE.reduction_of_ess_with_one_input
+        EUncondOneReduction.lean:32
+  Qualification: The conclusion is CyclicConstituent for the ORIGINAL character at its
+  actual character conductor. Inputs still include FaithfulNonlinearResidualReplacement and
+  OSSS/ESS on the actual nonabelian finite simple sections. The eta-invariance application
+  at manuscript lines 713-715 is bundled in that replacement input; see the strict literal
+  qualification below.
+  Existing records: R4, R6, R3.
+
+14.5 LEMMA — Spectral transfer through a positive tensor occurrence
+  Paper: parts/conjecture_e_reduction.tex:160 | ext:lem:spectral
+  Match: constructed consumed specialization
+  Lean: Feit.ConjectureE.spectralTransfer
+        ConjectureESpectral.lean:81
+  Lean: Feit.ConjectureE.rationalOrbit
+        ConjectureERationalOrbit.lean:14
+  Lean: Feit.ConjectureE.oddOrderProduct_unconditional
+        EUncondOddCyclic.lean:108
+  Lean: Feit.ConjectureE.CyclicWitness.cyclicConstituent
+        ConjectureECyclic.lean:27
+  Qualification: The transfer uses an actual injective tensor intertwiner, rational odd
+  spectrum, conductor divisibility and a lower cyclic witness. Rational-orbit and odd-
+  product inputs are supplied by accepted proofs. These are the representation-form
+  ingredients used by the reduction.
+  Existing records: R3, R4, R5.
+
+14.6 LEMMA — Rational odd spectrum for the tensor-place wreath construction
+  Paper: parts/conjecture_e_reduction.tex:200 | ext:lem:wreath-spectral
+  Match: constructed consumed specialization
+  Lean: Feit.ConjectureE.Wreath.fixedOnTwoElements
+        ConjectureEWreath.lean:65
+  Lean: Feit.ConjectureE.Wreath.rationalCharacter
+        ConjectureEWreathRational.lean:84
+  Lean: Feit.ConjectureE.rationalOdd_of_fixedOnTwoElements
+        ConjectureETwoPart.lean:84
+  Qualification: The actual tensor-place wreath representation retains the base
+  spectral/rational hypotheses. Fixed vectors on 2-elements and rationality give the
+  consumed odd-spectrum conclusion. These component theorems are not advertised as one
+  literal theorem reproducing every printed clause.
+  Existing records: R3, R5.
+
+14.7 LEMMA — Matched overgroup correspondence and positive tensor occurrence
+  Paper: parts/conjecture_e_reduction.tex:227 | ext:lem:overgroup
+  Match: constructed consumed specialization
+  Lean: Feit.ConjectureE.overgroup_positive
+        ConjectureEOvergroupPositive.lean:29
+  Qualification: For the actual matched data and compatible quotient action, constructs a
+  proper lower subgroup, the required field compositum and an injective multiplicity-tensor
+  embedding for the same chosen character. This wrapper has a BrauerRealisationInput
+  parameter, supplied in the current reduction. The broader printed correspondence/return
+  clauses are spread across its imported constructions.
+  Existing records: R3, R4, R5.
+
+14.8 LEMMA — Normal-base extension and positivity for the same induced pair
+  Paper: parts/conjecture_e_reduction.tex:341 | ext:lem:normal-base
+  Match: constructed consumed specialization
+  Lean: Feit.ConjectureE.normal_positive_pair
+        ConjectureENormalPositive.lean:36
+  Lean: Feit.ConjectureE.normal_positive_at_induced_pair
+        ConjectureENormalApplication.lean:31
+  Lean: Feit.ConjectureE.normalBasePositivity
+        ConjectureEPositiveAssembly.lean:16
+  Qualification: The first helper has an explicit inertia-level positive-cone hypothesis.
+  The application and assembly supply it from the actual overgroup embedding, transport the
+  same pair and quotient multiplier, and return the required positive cone.
+  Matched/inducing-pair structure remains actual input; it is not a hidden new existence
+  result.
+  Existing records: R3, R4, R5.
+
+14.9 LEMMA — Transfer from a simple-cover source to perfect components
+  Paper: parts/conjecture_e_reduction.tex:436 | ext:lem:components
+  Match: constructed consumed specialization
+  Lean: Feit.ConjectureE.exists_enhancedPair_of_center_quotient
+        ConjectureEComponent.lean:12
+  Lean: Feit.ConjectureE.componentTransfer
+        ConjectureEComponent.lean:35
+  Qualification: Uses the actual center quotient as a power of a nonabelian simple group, a
+  transitive component action, invariant character with faithful central character,
+  nilpotent outer action and OSSS on the specified universal cover. Constructs the matched
+  pair and spectral multiplicity on the original perfect group; the source hypothesis is
+  retained.
+  Existing records: R4, R5.
+
+14.10 LEMMA — Canonical-character transfer in the fully ramified section
+  Paper: parts/conjecture_e_reduction.tex:554 | ext:lem:isaacs
+  Match: constructed consumed specialization
+  Lean: Feit.EUncondCanonicalFinal.canonicalNormSqData
+        EUncondCanonicalFinal.lean:52
+  Lean: Feit.EUncondCanonicalFinal.canonicalInput
+        EUncondCanonicalFinal.lean:64
+  Lean: Feit.ConjectureE.fullyRamifiedTransfer
+        ConjectureEIsaacs.lean:73
+  Qualification: Constructs the canonical package for the actual SolubleChiefSection and its
+  degree-square equality, including same-actor product/support/field and the needed sign
+  consequence. This is an alternative construction of the specialization consumed by the
+  reduction, not all historical Isaacs/BKNT canonical-character theory. The final provider
+  has no canonical-existence input.
+  Existing records: R3, R7, R4.
+
+14.11 LEMMA — The nonnilpotent soluble-residual-quotient induction branch
+  Paper: parts/conjecture_e_reduction.tex:590 | ext:lem:soluble-quotient
+  Match: constructed consumed specialization
+  Lean: Feit.EUncondChiefSoluble.bkntStepOneGeometry
+        EUncondChiefSoluble.lean:47
+  Lean: Feit.EUncondRestriction.bknt45Restriction
+        EUncondRestriction.lean:166
+  Lean: Feit.ConjectureE.solubleBranch_from_BKNT
+        ConjectureEPublishedSoluble.lean:35
+  Lean: Feit.ConjectureE.solubleQuotient_of_bknt_stepOne
+        ConjectureEIsaacs.lean:121
+  Qualification: The former geometry, restriction and canonical inputs to
+  solubleBranch_from_BKNT are now supplied by actual proofs (canonicalInput in 14.10). The
+  transfer retains the proper-subgroup induction hypothesis, primitive/nonlinear original
+  character and nonnilpotent residual quotient. This is distinct from the remaining
+  nonlinear replacement case.
+  Existing records: R3, R4, R5.
+
+14.12 THEOREM — Universal conductor/field-width bounds and primitive sharpness
+  Paper: parts/conductor_width.tex:47 | cw:th:A
+  Match: direct public conclusion(s), with stated route limits
+  Lean: Feit.ConductorWidthTrace.universal_upper_bounds
+        ConductorWidthTraceUniversal.lean:20
+  Lean: Feit.ConductorWidthUnitary.primitive_sharpness
+        ConductorWidthMain.lean:76
+  Qualification: Actual character widths satisfy wc <= w <= floor(log2(t+1)); field width is
+  bounded by the actual Galois generator rank. Sharp faithful primitive examples are
+  constructed. No unitary-existence or code-realization hypothesis remains in these public
+  endpoints.
+  Existing records: R1, R2.
+
+14.13 THEOREM — Primitive realization of a full-support binary code
+  Paper: parts/conductor_width.tex:80 | cw:th:B
+  Match: direct public conclusion(s), with stated route limits
+  Lean: Feit.ConductorWidthUnitary.primitive_code_construction
+        ConductorWidthMain.lean:23
+  Qualification: Retains the printed code/prime hypotheses (distinct primes congruent to 7
+  modulo 12, with the stated possible prime 3). Constructs the actual faithful primitive
+  irreducible character, exact values/fields and widths; it is not merely an abstract code
+  bound.
+  Existing records: R1, R2.
+
+14.14 LEMMA — One character value contains each cyclic subfield
+  Paper: parts/conductor_width.tex:115 | cw:lem:trace
+  Match: direct public conclusion(s), with stated route limits
+  Lean: Feit.ConductorWidthTrace.exists_value_containing_cyclic_subfield
+        ConductorWidthTraceCyclic.lean:17
+  Qualification: The cyclic subfield is a subfield of the actual character field. The
+  endpoint is about an actual original character value, not only a surrogate trace.
+  Existing records: R1, R2.
+
+14.15 LEMMA — The unitary local character and outer involution
+  Paper: parts/conductor_width.tex:178 | cw:lem:unitary
+  Match: direct public conclusion(s), with stated route limits
+  Lean: Feit.ConductorWidthUnitary.unitary_lemma
+        ConductorWidthUnitaryLemma.lean:30
+  Qualification: The same required local conclusion is proved using an explicit
+  Heisenberg/Weil construction. Identification with the printed unipotent label (2,1), hook-
+  table classification and the exact subgroup-index claim q^3+1 are not separately
+  certified.
+  Existing records: R1, R2.
+
+14.16 LEMMA — Primitivity of tensor products and normal extensions
+  Paper: parts/conductor_width.tex:221 | cw:lem:primitive
+  Match: direct public conclusion(s), with stated route limits
+  Lean: Feit.ConductorWidth.faithful_primitive_tensor
+        ConductorWidthPrimitiveLemma.lean:15
+  Lean: Feit.ConductorWidth.primitive_tensor_extension
+        ConductorWidthPrimitiveLemma.lean:29
+  Lean: Feit.ConductorWidth.faithful_primitive_tensor_extension
+        ConductorWidthPrimitiveLemma.lean:44
+  Qualification: Actual representations and literal induction/primitivity; retains the
+  nonisomorphic simple-factor hypotheses. Faithfulness of the extension uses the printed
+  centralizer condition. The three endpoints separate tensor, extension and faithful-
+  extension claims.
+  Existing records: R1, R2.
+
+14.17 EXAMPLE — Three-prime example: 3, 7, 67
+  Paper: parts/conductor_width.tex:320 | NO PAPER LABEL
+  Match: direct public conclusion(s), with stated route limits
+  Lean: Feit.ConductorWidth.Examples.three_character_properties
+        ConductorWidthExamplesMain.lean:25
+  Lean: Feit.ConductorWidth.Examples.three_character_value_fields
+        ConductorWidthExamplesFields.lean:36
+  Lean: Feit.ConductorWidth.Examples.three_quadratic_conductors
+        ConductorWidthExamplesQuadratic.lean:102
+  Lean: Feit.ConductorWidth.Examples.three_pairwise_lcm
+        ConductorWidthExamplesCode.lean:160
+  Qualification: Literal numerical construction, widths, value fields Q(sqrt(21)),
+  Q(sqrt(201)), Q(sqrt(469)), their conductors and pairwise lcm calculation. This example
+  has no paper label.
+  Existing records: R1, R2.
+
+14.18 EXAMPLE — Seven-prime binary-code example
+  Paper: parts/conductor_width.tex:333 | NO PAPER LABEL
+  Match: direct public conclusion(s), with stated route limits
+  Lean: Feit.ConductorWidth.Examples.seven_character_properties
+        ConductorWidthExamplesMain.lean:44
+  Lean: Feit.ConductorWidth.Examples.seven_dependent_support
+        ConductorWidthExamplesMain.lean:63
+  Lean: Feit.ConductorWidth.Examples.seven_nonzero_support
+        ConductorWidthExamplesCode.lean:163
+  Lean: Feit.ConductorWidth.Examples.seven_independent_misses
+        ConductorWidthExamplesCode.lean:166
+  Lean: Feit.ConductorWidth.Examples.seven_basis_covers
+        ConductorWidthExamplesCode.lean:174
+  Qualification: Literal primes 3, 7, 19, 31, 43, 67, 79 and the stated support/independence
+  calculations, not a merely schematic example. This example has no paper label.
+  Existing records: R1, R2.
+
+14.19 LEMMA — Primary subgroup avoidance
+  Paper: parts/conductor_width.tex:371 | cw:lem:primary-avoidance
+  Match: direct public conclusion(s), with stated route limits
+  Lean: Feit.ConductorWidth.primary_avoidance
+        ConductorWidthAvoidance.lean:14
+  Qualification: Actual finite abelian group and nontrivial subgroups under the stated
+  primewise count conditions. This finite result supplies the later rigidity proof.
+  Existing records: R1, R2.
+
+14.20 THEOREM — Threshold rigidity at t = 2^k - 1
+  Paper: parts/conductor_width.tex:395 | cw:th:threshold-rigidity
+  Match: direct public conclusion(s), with stated route limits
+  Lean: Feit.ConductorWidthTrace.threshold_rigidity
+        ConductorWidthThreshold.lean:17
+  Lean: Feit.ConductorWidthTrace.cyclic_threshold_field_criterion
+        ConductorWidthThresholdField.lean:13
+  Qualification: For k >= 2, proves the actual trace-width iff and cyclic-field criterion at
+  the threshold. The binary configuration is constructed. No full general Bose-Burton
+  theorem is asserted as a separate result.
+  Existing records: R1, R2.
+
+14.21 COROLLARY — Threshold missed sets and the odd-conductor consequence
+  Paper: parts/conductor_width.tex:470 | NO PAPER LABEL
+  Match: direct public conclusion(s), with stated route limits
+  Lean: Feit.ConductorWidthTrace.threshold_missedFullPrimePowers_range
+        ConductorWidthThresholdMissed.lean:97
+  Lean: Feit.ConductorWidthTrace.odd_threshold_conclusions
+        ConductorWidthOddFinal.lean:53
+  Qualification: UNLABELED corollary after the threshold theorem. Under its width/threshold
+  assumptions, gives the exact missed-full-prime-power range; for odd conductor,
+  squarefreeness, the full binary Galois group and value degrees at most two. Trace
+  hyperplanes are supported by the Hyperplanes companion; no identical hyperplane-range
+  assertion is made for cyclic-restriction stabilizers.
+  Existing records: R1, R2.
+
+14.22 PROPOSITION — Metabelian supersolvable monomial realization
+  Paper: parts/conductor_width.tex:520 | cw:th:metabelian
+  Match: direct public conclusion(s), with stated route limits
+  Lean: Feit.ConductorWidth.Monomial.metabelian_realization
+        ConductorWidthMetabelian.lean:19
+  Qualification: Actual faithful irreducible monomial character with the stated fields and
+  all width minima for the supplied full-support code and distinct odd primes. This
+  construction is not claimed primitive.
+  Existing records: R1, R2.
+
+UNNUMBERED COMPANIONS AND EXCLUSIONS
+
+Generic simplex support used in sharpness
+  Feit.ConductorWidth.Code.simplex_image_support_card | ConductorWidthDPAlignSimplex.lean:72
+  Feit.ConductorWidth.Code.simplex_image_finrank | ConductorWidthDPAlignSimplex.lean:85
+  Feit.ConductorWidth.DPAlignAudit.literal_simplex_support_card | ConductorWidthDPAlignAudit.lean:11
+Actual support of D.map simplexMap has size 2^k - 2^(k-j), including dimension zero. R1
+lists 44 inherited roots; R8 and the later selected-root record add five generic simplex
+endpoints, for 49. Do not mistake the inherited 44-root list for the complete later
+selection.
+
+Represented-code/graph and comparison deductions
+R1 and R2 also map code dual annihilators, graph cut/coloring characters and repeated
+coordinates, minimum prime counts, the same-squarefree-field width-one example and original
+Thiel matrix-model comparison. The matroid wording means the represented-code dictionary;
+there is no theorem over arbitrary Mathlib Matroid objects. Graphs use SimpleGraph plus
+coordinate repetition, not a separate multigraph API.
+
+Contextual citations and proof-route exclusions
+Historical order-960 examples, general Ferguson-Turull/Herbig/Herbig-Hung families and
+Co2/CTblLib observations are not certified extra endpoints. New reference-asset availability
+is governed by references/CURRENT-READ-FIRST.txt; it does not itself adjudicate mathematical
+or attribution claims.
+
+STRICT LITERAL REFERENCE-INPUT QUALIFICATION
+Frozen conjecture_e_reduction.tex:713-715 derives replacement eta-invariance
+from quotient field-action compatibility and original invariance. Accepted
+EUncondReplacementResidual.lean:22 instead includes IsInvariant Z eta in the
+assumed CyclicLatticeReplacementAt output. No literal cited-field-action adapter
+proving that implication is claimed. This is a certification boundary, not a
+counterexample to the manuscript or accepted conditional theorem. The bounded
+reference-conditional adapter and the much larger optional unconditional theory
+are distinct future tasks. R4 is the current precise account.
+
+EXISTING RECORD KEY
+
+R1  alignment/prior-cw/CW-ALIGNMENT.json
+    SHA256 50cb4504f4b88d3326cdceda7e5f00b43a2218db2e3ad8fa5d5f10273fff4e45
+R2  alignment/prior-cw/ESSENTIAL-DEDUCTIONS.txt
+    SHA256 224f76eb2777e16a1aef7ce443401dd29ee3f5e0f7a21b2b15193584a9f1c122
+R3  evidence/conjecture-e/records/alignment/E-LEAN-DEDUCTION-COVERAGE-02.txt
+    SHA256 9a7d8528eb9bf02ce6921641551427f1b02551e162f04fec888969e3b77e8245
+R4  handoff/conjecture-e/E-CONDITIONAL-SCOPE-20261114.txt
+    SHA256 404917d42b8ed0ac306d2540afd978f1a5ce7e7eb3b189dcb506d23c760927cc
+R5  handoff/conjecture-e/E-SOURCE-CATALOG.json
+    SHA256 feeea110e4de0d616ae0fc06b064633b620fee6b64cbe777edc2c369059a0d4e
+R6  evidence/conjecture-e/records/positive/one-reduction-manifest.json
+    SHA256 e40ad6eca708cb09252c1a2af16e3b1ec91ec26e0d08009d6a5365929e8a54d6
+R7  evidence/conjecture-e/records/odd/canonical-final-accepted-manifest.json
+    SHA256 918ad169aee665385a438b4d52df56b5b1ab2228850708c1c77e61ae2c074582
+R8  alignment/prior-cw/STAGE-RESULT.json
+    SHA256 86034f13fe446f1d952399634d49eb398a99f413d8cb0dc5db3ea66b17709ece
+
+Numbering: saved v3 feit.aux SHA256 b87c9cd627c2826eae88e3c7abbb7d9fd4c628a0b1d222f01775201acae00a04
+The unlabeled examples 14.17/14.18 and corollary 14.21 use the shared theorem
+counter/source order; no invented labels have been added to the manuscript.
+Own native callbacks: 0. Existing manuscript and prior catalogs remain unchanged.
+
+V2 changes only the portable source/record locators; mathematical mapping is unchanged.
+The first index and catalog are retained under alignment/history/theorem-index-v1/.

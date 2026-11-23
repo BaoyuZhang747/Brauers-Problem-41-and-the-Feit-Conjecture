@@ -1,0 +1,10 @@
+import Feit.AxiomGate
+import Feit.SourceLeviSkewUpperAssemblyR10
+
+noncomputable section
+
+feit_assert_module_axioms Feit.SourceLeviSkewUpperAssemblyR10
+feit_assert_no_direct_conclusion_hypothesis Feit.SourceLeviSkewUpperAssemblyR10.assemble_with_upper
+feit_report_type Feit.SourceLeviSkewUpperAssemblyR10.assemble_with_upper
+feit_report_type Feit.SourceLeviSkewUpperAssemblyR10.overFiniteLimits
+feit_report_type Feit.SourceLeviSkewUpperAssemblyR10.groupFiniteLimits

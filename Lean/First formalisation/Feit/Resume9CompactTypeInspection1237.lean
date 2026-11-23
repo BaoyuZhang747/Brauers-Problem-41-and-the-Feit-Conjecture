@@ -1,0 +1,10 @@
+import Feit.OriginalParabolicCoefficientTraceR13
+
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms true
+set_option pp.universes true
+noncomputable section
+#check @Feit.OriginalParabolicCoefficientTraceR13.coind_character
+#check @Feit.OriginalParabolicCoefficientTraceR13.matrix_affords
+#check @Feit.OriginalParabolicCoefficientTraceR13.matrix_normal_trace
+#check @Feit.OriginalParabolicCoefficientTraceR13.subgroupFintype

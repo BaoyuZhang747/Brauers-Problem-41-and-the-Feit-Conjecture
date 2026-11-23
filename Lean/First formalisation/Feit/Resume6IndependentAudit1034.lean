@@ -1,0 +1,10 @@
+import Feit.AxiomGate
+import Feit.TypeAOrderedSpecialReturnR11
+
+noncomputable section
+
+feit_assert_module_axioms Feit.TypeAOrderedSpecialReturnR11
+feit_assert_no_direct_conclusion_hypothesis Feit.TypeAOrderedSpecialReturnR11.zero_point
+feit_report_type Feit.TypeAOrderedSpecialReturnR11.zero_point
+feit_report_type Feit.TypeAOrderedSpecialReturnR11.predecessor
+feit_report_type Feit.TypeAOrderedSpecialReturnR11.word

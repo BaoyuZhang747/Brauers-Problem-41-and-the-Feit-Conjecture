@@ -1,0 +1,14 @@
+import Feit.AxiomGate
+import Feit.ClassicalToralDualityEvaluationInterfaceR7
+
+noncomputable section
+
+feit_assert_module_axioms Feit.ClassicalToralDualityEvaluationInterfaceR7
+feit_report_type Feit.ClassicalToralDualityEvaluationInterfaceR7.signedCard
+feit_report_type Feit.ClassicalToralDualityEvaluationInterfaceR7.ToralDualityEvaluationInput
+set_option pp.explicit true in
+set_option pp.universes true in
+#print Feit.ClassicalToralDualityEvaluationInterfaceR7.signedCard
+set_option pp.explicit true in
+set_option pp.universes true in
+#print Feit.ClassicalToralDualityEvaluationInterfaceR7.ToralDualityEvaluationInput

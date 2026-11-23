@@ -1,0 +1,10 @@
+import Feit.CharacterFieldSimpleTypeR12
+
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms true
+set_option pp.universes true
+noncomputable section
+#check @Feit.CharacterFieldSimpleTypeR12.scaled_pairing
+#check @Feit.CharacterFieldSimpleTypeR12.simple_equiv_of_nonzero_multiplicities
+#check @Feit.CharacterFieldSimpleTypeR12.multiplicity_eq_of_equiv
+#check @Feit.CharacterFieldSimpleTypeR12.simple_multiplicity_zero_or_eq

@@ -1,0 +1,49 @@
+import Feit.SourcePublishedUnequalProfileConclusionsR8
+import Feit.SpecialLinearPrimeWordRelationsR8
+import Feit.SpecialLinearPrimePowerDefectR8
+import Feit.StandardRegularPrimeFrobeniusR8
+import Feit.CategoricalSkewRotationR8
+import Feit.SourcePublishedStaircaseResidualConclusionsR8
+
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms true
+set_option pp.universes true
+noncomputable section
+#check @Feit.SourcePublishedUnequalProfileConclusionsR8.Linear.unequal_profile_conclusion
+#check @Feit.SourcePublishedUnequalProfileConclusionsR8.Unitary.unequal_profile_conclusion
+#check @Feit.SpecialLinearPrimeWordRelationsR8.word_product
+#check @Feit.SpecialLinearPrimeWordRelationsR8.word_commutes
+#check @Feit.SpecialLinearPrimeWordRelationsR8.word_power
+#check @Feit.SpecialLinearPrimeWordRelationsR8.base_word
+#check @Feit.SpecialLinearPrimeWordRelationsR8.inner_word
+#check @Feit.SpecialLinearPrimeWordRelationsR8.corrected_power
+#check @Feit.SpecialLinearPrimeWordRelationsR8.corrected_commutes_F
+#check @Feit.SpecialLinearPrimePowerDefectR8.graphPart_toEnd
+#check @Feit.SpecialLinearPrimePowerDefectR8.sigma_graph
+#check @Feit.SpecialLinearPrimePowerDefectR8.power_eq_F_sigma
+#check @Feit.StandardRegularPrimeFrobeniusR8.Linear.commutes_F
+#check @Feit.StandardRegularPrimeFrobeniusR8.Unitary.commutes_F
+#check @Feit.SpecialLinearPrimePowerDefectR8.graphPart
+#check @Feit.SpecialLinearPrimePowerDefectR8.sigma
+#check @Feit.CategoricalSkewRotationR8.forward_cast
+#check @Feit.CategoricalSkewRotationR8.forward_last
+#check @Feit.CategoricalSkewRotationR8.backward_zero
+#check @Feit.CategoricalSkewRotationR8.backward_succ
+#check @Feit.CategoricalSkewRotationR8.power_zero
+#check @Feit.CategoricalSkewRotationR8.full_power_zero
+#check @Feit.CategoricalSkewRotationR8.full_power
+#check @Feit.CategoricalSkewRotationR8.skew_factor
+#check @Feit.CategoricalSkewRotationR8.diagonal_commutes
+#check @Feit.CategoricalSkewRotationR8.commutes_skew
+#check @Feit.CategoricalSkewRotationR8.forward_cast_assoc
+#check @Feit.CategoricalSkewRotationR8.forward_last_assoc
+#check @Feit.CategoricalSkewRotationR8.backward_zero_assoc
+#check @Feit.CategoricalSkewRotationR8.backward_succ_assoc
+#check @Feit.CategoricalSkewRotationR8.forward
+#check @Feit.CategoricalSkewRotationR8.backward
+#check @Feit.CategoricalSkewRotationR8.rotation
+#check @Feit.SourcePublishedStaircaseResidualConclusionsR8.Linear.alternatives
+#check @Feit.SourcePublishedStaircaseResidualConclusionsR8.Unitary.alternatives
+#check @Feit.SourcePublishedStaircaseResidualConclusionsR8.Linear.torusFintype
+#check @Feit.SourcePublishedStaircaseResidualConclusionsR8.Unitary.torusFintype
+#check @Feit.SourcePublishedStaircaseResidualConclusionsR8.Unitary.finiteSU

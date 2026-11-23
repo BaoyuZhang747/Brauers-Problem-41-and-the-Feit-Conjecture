@@ -1,0 +1,9 @@
+import Feit.AxiomGate
+import Feit.TypeAOrderedPairedConstructorR10
+
+noncomputable section
+
+feit_assert_module_axioms Feit.TypeAOrderedPairedConstructorR10
+feit_assert_no_direct_conclusion_hypothesis Feit.TypeAOrderedPairedConstructorR10.arrow_fibres
+feit_report_type Feit.TypeAOrderedPairedConstructorR10.arrow_fibres
+feit_report_type Feit.TypeAOrderedPairedConstructorR10.datum

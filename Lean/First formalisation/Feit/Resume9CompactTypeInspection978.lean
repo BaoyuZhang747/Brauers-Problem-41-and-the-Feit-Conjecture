@@ -1,0 +1,15 @@
+import Feit.SourceChosenLeviSkewLinearEquivEqualityR10
+import Feit.SourceChosenLeviSkewLinearRawValueLawR10
+
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms true
+set_option pp.universes true
+noncomputable section
+#check @Feit.SourceChosenLeviSkewLinearEquivEqualityR10.fixedEquiv_eq
+#check @Feit.SourceChosenLeviSkewLinearRawValueLawR10.raw_value_law
+#check @Feit.SourceChosenLeviSkewLinearEquivEqualityR10.overFiniteLimits
+#check @Feit.SourceChosenLeviSkewLinearEquivEqualityR10.groupFiniteLimits
+#check @Feit.SourceChosenLeviSkewLinearEquivEqualityR10.torusFintype
+#check @Feit.SourceChosenLeviSkewLinearRawValueLawR10.overFiniteLimits
+#check @Feit.SourceChosenLeviSkewLinearRawValueLawR10.groupFiniteLimits
+#check @Feit.SourceChosenLeviSkewLinearRawValueLawR10.torusFintype

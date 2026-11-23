@@ -1,0 +1,10 @@
+import Feit.AxiomGate
+import Feit.CoinducedRadicalScalarR12
+
+noncomputable section
+
+feit_assert_module_axioms Feit.CoinducedRadicalScalarR12
+feit_assert_no_direct_conclusion_hypothesis Feit.CoinducedRadicalScalarR12.finrank_coind
+feit_report_type Feit.CoinducedRadicalScalarR12.finrank_coind
+feit_assert_no_direct_conclusion_hypothesis Feit.CoinducedRadicalScalarR12.reverse_comp
+feit_report_type Feit.CoinducedRadicalScalarR12.reverse_comp

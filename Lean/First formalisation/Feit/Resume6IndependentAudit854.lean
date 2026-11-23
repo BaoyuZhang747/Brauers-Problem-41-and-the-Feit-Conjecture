@@ -1,0 +1,11 @@
+import Feit.AxiomGate
+import Feit.TypeAOldFieldDegreeR9
+
+noncomputable section
+
+feit_assert_module_axioms Feit.TypeAOldFieldDegreeR9
+feit_assert_no_direct_conclusion_hypothesis Feit.TypeAOldFieldDegreeR9.exists_positive_degree
+feit_report_type Feit.TypeAOldFieldDegreeR9.exists_positive_degree
+feit_assert_no_direct_conclusion_hypothesis Feit.TypeAOldFieldDegreeR9.degree_card
+feit_report_type Feit.TypeAOldFieldDegreeR9.degree_card
+feit_report_type Feit.TypeAOldFieldDegreeR9.degree

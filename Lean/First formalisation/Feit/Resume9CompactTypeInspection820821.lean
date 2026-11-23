@@ -1,0 +1,11 @@
+import Feit.SkewLeviGeneratedCoverEndpointR9
+import Feit.SkewLeviOriginalContractionTransportR9
+
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms true
+set_option pp.universes true
+noncomputable section
+#check @Feit.SkewLeviGeneratedCoverEndpointR9.exists_finite_central_cover
+#check @Feit.SkewLeviOriginalContractionTransportR9.normal_product
+#check @Feit.SkewLeviOriginalContractionTransportR9.signed_contraction
+#check @Feit.SkewLeviOriginalContractionTransportR9.lowerEquiv

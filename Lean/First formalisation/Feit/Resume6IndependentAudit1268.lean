@@ -1,0 +1,10 @@
+import Feit.AxiomGate
+import Feit.TypeA4RationalSupportFixedR14
+
+noncomputable section
+
+feit_assert_module_axioms Feit.TypeA4RationalSupportFixedR14
+feit_assert_no_direct_conclusion_hypothesis Feit.TypeA4RationalSupportFixedR14.component_fixed
+feit_report_type Feit.TypeA4RationalSupportFixedR14.component_fixed
+feit_assert_no_direct_conclusion_hypothesis Feit.TypeA4RationalSupportFixedR14.tensor_fixed
+feit_report_type Feit.TypeA4RationalSupportFixedR14.tensor_fixed

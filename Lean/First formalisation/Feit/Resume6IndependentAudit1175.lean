@@ -1,0 +1,8 @@
+import Feit.AxiomGate
+import Feit.VirtualFieldModelR12
+
+noncomputable section
+
+feit_assert_module_axioms Feit.VirtualFieldModelR12
+feit_assert_no_direct_conclusion_hypothesis Feit.VirtualFieldModelR12.exists_extension
+feit_report_type Feit.VirtualFieldModelR12.exists_extension

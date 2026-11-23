@@ -1,0 +1,10 @@
+import Feit.AxiomGate
+import Feit.FiniteExponentialR11
+
+noncomputable section
+
+feit_assert_module_axioms Feit.FiniteExponentialR11
+feit_assert_no_direct_conclusion_hypothesis Feit.FiniteExponentialR11.finite_collection
+feit_report_type Feit.FiniteExponentialR11.finite_collection
+feit_report_type Feit.FiniteExponentialR11.exponential
+feit_report_type Feit.FiniteExponentialR11.quotientSequence

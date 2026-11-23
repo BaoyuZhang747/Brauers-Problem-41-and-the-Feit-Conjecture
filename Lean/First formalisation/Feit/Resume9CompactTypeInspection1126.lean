@@ -1,0 +1,12 @@
+import Feit.TypeALowerConjugateDiagonalSLR12
+
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms true
+set_option pp.universes true
+noncomputable section
+#check @Feit.TypeALowerConjugateDiagonalSLR12.lowerAut_square
+#check @Feit.TypeALowerConjugateDiagonalSLR12.lowerDiagonal_isClosedImmersion
+#check @Feit.TypeALowerConjugateDiagonalSLR12.lowerDiagonal_inclusion
+#check @Feit.TypeALowerConjugateDiagonalSLR12.lowerDiagonal_point_toGL
+#check @Feit.TypeALowerConjugateDiagonalSLR12.lowerAut
+#check @Feit.TypeALowerConjugateDiagonalSLR12.lowerDiagonal

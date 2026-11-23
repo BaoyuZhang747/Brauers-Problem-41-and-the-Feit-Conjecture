@@ -1,0 +1,23 @@
+import Feit.AxiomGate
+import Feit.OverPullbacksR8
+
+noncomputable section
+
+feit_assert_module_axioms Feit.OverPullbacksR8
+feit_assert_no_direct_conclusion_hypothesis Feit.OverPullbacksR8.condition
+feit_report_type Feit.OverPullbacksR8.condition
+feit_assert_no_direct_conclusion_hypothesis Feit.OverPullbacksR8.comparison_first
+feit_report_type Feit.OverPullbacksR8.comparison_first
+feit_assert_no_direct_conclusion_hypothesis Feit.OverPullbacksR8.comparison_second
+feit_report_type Feit.OverPullbacksR8.comparison_second
+feit_report_type Feit.OverPullbacksR8.object
+feit_report_type Feit.OverPullbacksR8.first
+feit_report_type Feit.OverPullbacksR8.second
+feit_report_type Feit.OverPullbacksR8.cone
+feit_report_type Feit.OverPullbacksR8.lift
+feit_report_type Feit.OverPullbacksR8.coneIsLimit
+feit_report_type Feit.OverPullbacksR8.hasPullback
+feit_report_type Feit.OverPullbacksR8.forgetPreserves
+feit_report_type Feit.OverPullbacksR8.hasPullbacks
+feit_report_type Feit.OverPullbacksR8.hasMappedPullback
+feit_report_type Feit.OverPullbacksR8.comparison

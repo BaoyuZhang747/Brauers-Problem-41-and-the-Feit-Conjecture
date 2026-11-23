@@ -1,0 +1,5102 @@
+[
+  {
+    "file": "Feit/ActualJordanModelUniquenessR3.lean",
+    "bytes": 2957,
+    "sha256": "3b2d51a323953d984e10690cfbd7613aeab397e6c83313a9e283fd5aa8c6b276"
+  },
+  {
+    "file": "Feit/ActualPartitionModelR3.lean",
+    "bytes": 5995,
+    "sha256": "32cdec10d19efdd7c5765cf2aff2c5a92dd9ba2732c6a0cb6ce812789293871c"
+  },
+  {
+    "file": "Feit/ActualSourceScalarLabelsR5.lean",
+    "bytes": 7592,
+    "sha256": "6f768b1b36faa632358ccf592a6c8d4e261fef3c4d1faea917e8834c3fb9e08c"
+  },
+  {
+    "file": "Feit/AlgClosedScalarLangR3.lean",
+    "bytes": 4002,
+    "sha256": "829b70de2fef44583bcdd55d5078e1d6b3eff4b8de8b438493b3037b49295e97"
+  },
+  {
+    "file": "Feit/AlgebraicFiniteFieldUnitsR5.lean",
+    "bytes": 3679,
+    "sha256": "d796654e8eb9d45a21e1cc7f8bb6d62e279d2d01da3cee496df9a9693f64a4db"
+  },
+  {
+    "file": "Feit/AllCharacteristicCayleyR2.lean",
+    "bytes": 5821,
+    "sha256": "f95c2f880c497b8b51819568baf65da33614a741fb6a2f18ea96fe1a4c5f37d7"
+  },
+  {
+    "file": "Feit/AssociatedProjective.lean",
+    "bytes": 7695,
+    "sha256": "3ab7c47b69452e2851431a78827ac5b8e430395211a8a184b79ddf50da2d5583"
+  },
+  {
+    "file": "Feit/AssociatedProjectivePair.lean",
+    "bytes": 3493,
+    "sha256": "05d72d515fe2bd9e6f53ec7449cb98cae0ae86fe628bfee9aa92569be70f3b01"
+  },
+  {
+    "file": "Feit/BinaryTensorDecomposition.lean",
+    "bytes": 6366,
+    "sha256": "11555c2872ea3b8843126dbfea01638ddc6e01cfdd2adb7c9d62973307e58b15"
+  },
+  {
+    "file": "Feit/BKNTGaloisTriple.lean",
+    "bytes": 5767,
+    "sha256": "03d8f24063ab12d1caedb5b86899dacf5b7a1e33e4e30d3ab99d4c85fca9b9e2"
+  },
+  {
+    "file": "Feit/BKNTInductiveCondition.lean",
+    "bytes": 7494,
+    "sha256": "5ce1772960e050acb69b06ce43044cc9146b44675ed8de56f82b097f1be5745b"
+  },
+  {
+    "file": "Feit/BKNTPrimitiveInputs.lean",
+    "bytes": 6586,
+    "sha256": "0412a9746328e700aacfc3e3fc16880efe6ceaec169697316b21e94c34a1e267"
+  },
+  {
+    "file": "Feit/BlockProjectorCommutantR6.lean",
+    "bytes": 2513,
+    "sha256": "bffa5da5e8dcc0cc608a7c39633f90333b3e10fbeb406fddbcd475711658d8df"
+  },
+  {
+    "file": "Feit/BoundedMatrixPrimaryConjugacyR3.lean",
+    "bytes": 3039,
+    "sha256": "5aa3dc7610e47a0941e11cbd21e005093708d17b41b114f43809b25546988c5e"
+  },
+  {
+    "file": "Feit/BoundedMatrixPrimaryDataR3.lean",
+    "bytes": 5300,
+    "sha256": "7d647d06ecf5b6cf0e78a50c2765d33f51e8c3ffdcb9c729417b1b1eef401dd3"
+  },
+  {
+    "file": "Feit/BoundedOrbitFixedPointSumR3.lean",
+    "bytes": 4548,
+    "sha256": "a2dbdb9478ae83d818a5a00a40f5098a93a46a14ff85fdd3dc00462653b98797"
+  },
+  {
+    "file": "Feit/BoundedPermutationOrbitsR3.lean",
+    "bytes": 4517,
+    "sha256": "74c08912f710f8dc4b107b1bf8f6b0134a464812b643639987894d11ae31453d"
+  },
+  {
+    "file": "Feit/BrauerRealisation.lean",
+    "bytes": 3429,
+    "sha256": "3d444241e5977d4f0d57668adfa897b45af69eb95fac9ace8a8c5337a3ec3411"
+  },
+  {
+    "file": "Feit/CayleyConjugationR2.lean",
+    "bytes": 2213,
+    "sha256": "d26678325be065a6b5cd61d7e122e7254a5eef5dc818f349abdde8c799c957d9"
+  },
+  {
+    "file": "Feit/CayleyIdealLeadingTermR2.lean",
+    "bytes": 2790,
+    "sha256": "3799456a26cd90f67943a56399302ec8c2362efa79377b46722b3b30f98f70c4"
+  },
+  {
+    "file": "Feit/CayleyInverseTransportR2.lean",
+    "bytes": 2115,
+    "sha256": "2c0447708b94da61d87e62346d9a34f70ef712a08043ce987a6827c5aa3ba100"
+  },
+  {
+    "file": "Feit/CayleyPolynomialDenominatorsR2.lean",
+    "bytes": 3233,
+    "sha256": "b19680668cecc2b607e3edfea743943df744441883f99f0c0af395a9a2faa825"
+  },
+  {
+    "file": "Feit/CenteredBlockScalarCentralizerR3.lean",
+    "bytes": 3576,
+    "sha256": "036fea5ec38ae30d3f82bbee047ecf3a89e8d5ae2b75855ba07c290781d2de45"
+  },
+  {
+    "file": "Feit/CenteredCentralizerDeterminantR3.lean",
+    "bytes": 3018,
+    "sha256": "31d358ff5187e0cd44c4593847ec917967c5d8e00edb95e2f6d4b32e88df7b9f"
+  },
+  {
+    "file": "Feit/CenteredDatumFrobeniusR3.lean",
+    "bytes": 1334,
+    "sha256": "689bf0f8e854d691aa773a0b5394099e5b418932932dfed2a881fa1e5f7d3498"
+  },
+  {
+    "file": "Feit/CenteredDegreeRecoveryR2.lean",
+    "bytes": 1936,
+    "sha256": "c09de9088cf14ee0d15283d4746c6cc5bf819b548fd3d4a74b90002b90a3943f"
+  },
+  {
+    "file": "Feit/CenteredDegreeZeroCentralizerR2.lean",
+    "bytes": 3687,
+    "sha256": "a819757105c5527a89d235de85a5ba585757739a2e13dcb32fb9de66aa70447e"
+  },
+  {
+    "file": "Feit/CenteredGradeDimensionR2.lean",
+    "bytes": 4697,
+    "sha256": "c7f8db7e35164a8d9d4ebf065447ddd36c43ef71fc0e8193bc7ba578a2044b80"
+  },
+  {
+    "file": "Feit/CenteredGraphConjugacyR3.lean",
+    "bytes": 5194,
+    "sha256": "8000f904719f95b939c2d465f46c72d3dc21352ea0b94f101d7790e4ccff6859"
+  },
+  {
+    "file": "Feit/CenteredHermitianFormCorrectionR3.lean",
+    "bytes": 5714,
+    "sha256": "03d0d4b887128cacde330924432e91e7b13f1f5f89a75e28e9cbc7abd3b97889"
+  },
+  {
+    "file": "Feit/CenteredHermitianStandardIsometryR3.lean",
+    "bytes": 5445,
+    "sha256": "88616571753d82a4db89a75370cf012c228dff55bc7c1e546b49f893091b3295"
+  },
+  {
+    "file": "Feit/CenteredInvertibleCentralizerR3.lean",
+    "bytes": 4034,
+    "sha256": "b1714107f543d56d552810dc763cefe115addafcb29e9d2a09bbc158145a862f"
+  },
+  {
+    "file": "Feit/CenteredJordanCommutatorFormR2.lean",
+    "bytes": 3073,
+    "sha256": "7e0dce78f67d2565cb1abe2cb2933e9941d533bd2651a743a860485ac94c4306"
+  },
+  {
+    "file": "Feit/CenteredJordanPowerKernelR3.lean",
+    "bytes": 3349,
+    "sha256": "14538244a16cd4746e3177ff28269b7b79571784fbf7b2c569eee361ac623c7e"
+  },
+  {
+    "file": "Feit/CenteredJordanStringsR2.lean",
+    "bytes": 3944,
+    "sha256": "e9bdd7bb69dccaf6e147f74a73594ae48eeba7d0f4023f8c03c08249c1c7a1a4"
+  },
+  {
+    "file": "Feit/CenteredJordanSumR2.lean",
+    "bytes": 4886,
+    "sha256": "17a16faa0bf2d0581e750848538f3ab9d4de2a0e7fb5a58f1e69b7a4362e59fb"
+  },
+  {
+    "file": "Feit/CenteredLinearCoefficientCharactersR3.lean",
+    "bytes": 5465,
+    "sha256": "196a02970a3d8561403d7075ae5ff82f36254fbdd9868ff2337bf7aa03486a12"
+  },
+  {
+    "file": "Feit/CenteredLinearEmbeddedPairR3.lean",
+    "bytes": 5809,
+    "sha256": "d55f88e522f9b1d72ccafbe1e41c758b5d6133321241251b5a1e1d475e8b617d"
+  },
+  {
+    "file": "Feit/CenteredLinearGraphCharactersR3.lean",
+    "bytes": 6737,
+    "sha256": "55c60d5380b1c9eceab093692b483f721eba3ba1e5551f139433ae00611ce365"
+  },
+  {
+    "file": "Feit/CenteredLinearGraphDatumR3.lean",
+    "bytes": 4117,
+    "sha256": "82901f4f6868614363853b0d6aa4d00c5d8eb290efe3abc3616536d5ac66ef90"
+  },
+  {
+    "file": "Feit/CenteredLinearGraphFiltrationR3.lean",
+    "bytes": 6504,
+    "sha256": "e574fe65dee8c87ca2b493172581b911dbe62bf89cee2668ece94d0098f2da1f"
+  },
+  {
+    "file": "Feit/CenteredLinearPairStabilizerR3.lean",
+    "bytes": 7043,
+    "sha256": "54c3c332203b0bcd0c9e30f3aa53ffc326bcedb3e323058b3fd882e210f6c995"
+  },
+  {
+    "file": "Feit/CenteredReversalBlocksR3.lean",
+    "bytes": 5789,
+    "sha256": "482949022d01503f78c55a5c17a75e6e14a97b7398e399eda78ace3718dff4c4"
+  },
+  {
+    "file": "Feit/CenteredScalarCoefficientMapR3.lean",
+    "bytes": 1774,
+    "sha256": "78009048e48f2e043bf3558786a6632127e50a439563d57dbb826eb1d39fcfea"
+  },
+  {
+    "file": "Feit/CenteredScalarTorusFrobeniusR3.lean",
+    "bytes": 3043,
+    "sha256": "54c414dab5f42e49871ae9b05ecc941485f04931e7b06c1307971486250f4065"
+  },
+  {
+    "file": "Feit/CenteredScalarTorusLangR3.lean",
+    "bytes": 4683,
+    "sha256": "9618cbdae3be19b17c60091b98db02423508b4ff2bad784966e468dcf801c8aa"
+  },
+  {
+    "file": "Feit/CenteredShiftNonzeroR2.lean",
+    "bytes": 1134,
+    "sha256": "31f4f5fffbb19461d5fc3b2fb1926f9f269bbdf5ae8b4a30ad9aab427abbfec0"
+  },
+  {
+    "file": "Feit/CenteredSignedDatumFrobeniusR3.lean",
+    "bytes": 8634,
+    "sha256": "3c0ffdd11cc1acf83b7f26e86f3fe8141babe0e4bc156ea6abe1c8bb3028e094"
+  },
+  {
+    "file": "Feit/CenteredSkewGradeProjectionR3.lean",
+    "bytes": 8653,
+    "sha256": "ce7bd32d2b55d476332dfade95eb21aa47dc6decfa5a1bc239b5c54d540b1ef8"
+  },
+  {
+    "file": "Feit/CenteredSpecialLinearGraphR3.lean",
+    "bytes": 4845,
+    "sha256": "520a45f1b6ca8b9671aedab2118f4d25b71ce20575dfd772564034c988ddfcb1"
+  },
+  {
+    "file": "Feit/CenteredStandardFieldCorrectionR3.lean",
+    "bytes": 6657,
+    "sha256": "a368243705a6ec7e4473cb33e31054f1bdc8e77d958d0e75d963703080f99369"
+  },
+  {
+    "file": "Feit/CenteredStandardSemilinearLiftR3.lean",
+    "bytes": 5229,
+    "sha256": "d6e2def7de4802ad64ab7c666b7c5add113f82e906376091214415926b2ce6a8"
+  },
+  {
+    "file": "Feit/CenteredStandardSpecialUnitaryR3.lean",
+    "bytes": 5983,
+    "sha256": "2a0c54c6eef9e119a696625c3ec467fce53d247206adc7078836340758865de7"
+  },
+  {
+    "file": "Feit/CenteredStandardUnitaryGroupR3.lean",
+    "bytes": 3229,
+    "sha256": "6c5faca69806ff25b8c893e1609f6cd39beda8c2f088e682ff92095aaaa0e2a5"
+  },
+  {
+    "file": "Feit/CenteredStandardUnitaryPairR3.lean",
+    "bytes": 3119,
+    "sha256": "fbe1cb543e4a1ed7fa669906b48ef65b020b88e45dbe9954cba98af551a893a3"
+  },
+  {
+    "file": "Feit/CenteredStandardUnitarySupplementR3.lean",
+    "bytes": 6204,
+    "sha256": "e727f60030662ea31e1c966c7ef08fb8dfbd07b49a638ff211e32678e37269e2"
+  },
+  {
+    "file": "Feit/CenteredStringHermitianR2.lean",
+    "bytes": 8886,
+    "sha256": "c206277476cbd6cfc84ac329dea2bad192f08080e4b86c0e3fd42f9a62dd61ee"
+  },
+  {
+    "file": "Feit/CenteredUnipotentCharacterValuesR2.lean",
+    "bytes": 3312,
+    "sha256": "416cfa9c6d5a39faea97ce1ffa23ab4b3ab01a01c5a4bbb2321bc44745c7000e"
+  },
+  {
+    "file": "Feit/CenteredUnipotentHeisenbergR2.lean",
+    "bytes": 7514,
+    "sha256": "b549a3c2d2db1796232e18ac675cf5ff8b21009a6a648a711e0ad5ed820502d8"
+  },
+  {
+    "file": "Feit/CenteredUnitaryAmbientDeterminantR3.lean",
+    "bytes": 3253,
+    "sha256": "cf98043174ef510498939a16a972028822104d69decb14c31fc993bcb240d51c"
+  },
+  {
+    "file": "Feit/CenteredUnitaryBlockScalarsR3.lean",
+    "bytes": 3803,
+    "sha256": "65cb249778886bdd7a3f0eb990ad55c84119ddc5bb58887dae8d857e233fe615"
+  },
+  {
+    "file": "Feit/CenteredUnitaryCayleyR2.lean",
+    "bytes": 7622,
+    "sha256": "264f840d7bd1c8139260b39f0cdbeb67bb624343ac2c06351e53c200611a59cf"
+  },
+  {
+    "file": "Feit/CenteredUnitaryCoefficientGroupsR3.lean",
+    "bytes": 6671,
+    "sha256": "c3cb0ff3a4b7d080a65ce88916dec807bbc6a414f9e0da1cbb11a45e49ebd17d"
+  },
+  {
+    "file": "Feit/CenteredUnitaryCoefficientTraceR3.lean",
+    "bytes": 9917,
+    "sha256": "18c22e574e317932217d5f1ef51be4ba6519349581b68639a509aab1e9c90b17"
+  },
+  {
+    "file": "Feit/CenteredUnitaryCorrectedCharactersR3.lean",
+    "bytes": 6797,
+    "sha256": "d3fbd3b4956fe0a4e3dbe5cd088aca79faf190e2dcc350839fa7ece7dbc747bb"
+  },
+  {
+    "file": "Feit/CenteredUnitaryCorrectedGroupsR3.lean",
+    "bytes": 7121,
+    "sha256": "c82c5004332983c671b88f89f7f19639818384773d54438344e8bc326f81bb6c"
+  },
+  {
+    "file": "Feit/CenteredUnitaryDatumCorrectionR3.lean",
+    "bytes": 5467,
+    "sha256": "6fb0eb484818af6fb2a11db0f20de8efe4f1e35463645de348fea5c59f1b1ae2"
+  },
+  {
+    "file": "Feit/CenteredUnitaryDegreeFieldR3.lean",
+    "bytes": 2987,
+    "sha256": "f911a61be83892d5cbd5d627a2a160c44a1e3a420e74f32fe3db3e1cb6376d3c"
+  },
+  {
+    "file": "Feit/CenteredUnitaryDeterminantR3.lean",
+    "bytes": 4050,
+    "sha256": "8f292c7914dbaa07646f71a1cec76e3187e20abd087cebaea051a9230cb1cee8"
+  },
+  {
+    "file": "Feit/CenteredUnitaryFilteredCayleyR2.lean",
+    "bytes": 5947,
+    "sha256": "51d511e240bac63330e3cc3f1ac51c6a2406beb4f933a060d8d18edfff24439f"
+  },
+  {
+    "file": "Feit/CenteredUnitaryFiltrationR2.lean",
+    "bytes": 3993,
+    "sha256": "8d8068ddd28252fc318a79e51ac494573cfc9abe814629d74d77aa09a6d8565a"
+  },
+  {
+    "file": "Feit/CenteredUnitaryFiniteCountsR3.lean",
+    "bytes": 3830,
+    "sha256": "d91957920db30ecfcb5d625fc3a552e98a7d40351742d9a63707a0b59f59d181"
+  },
+  {
+    "file": "Feit/CenteredUnitaryFixedPointsR3.lean",
+    "bytes": 6770,
+    "sha256": "095a0e4a752ffaae76bc434f3b092496f609e5d9f0bec3fa62ca3cbda730877f"
+  },
+  {
+    "file": "Feit/CenteredUnitaryFrobeniusTransportR3.lean",
+    "bytes": 9150,
+    "sha256": "e60efbfe534c66afa151f3aeead368b5ffdf9ef3c697aca8b3812ff919d6461e"
+  },
+  {
+    "file": "Feit/CenteredUnitaryGradeCardinalityR3.lean",
+    "bytes": 2797,
+    "sha256": "1d65bcc0bcbbbbdbd714c4b10fe90fc3f119cf0cf3c79bca8caa632a9c6e5021"
+  },
+  {
+    "file": "Feit/CenteredUnitaryHeisenbergR3.lean",
+    "bytes": 3509,
+    "sha256": "e62f4497e165742c4c9ac23f614f4e822ffc0c1a8a1442485889cf3de30051a4"
+  },
+  {
+    "file": "Feit/CenteredUnitaryLeadingProjectionR3.lean",
+    "bytes": 3259,
+    "sha256": "115aa0394a84d4ca7374ea7fa0327db4d0ef5fd9384c1eea7a721ef66d974dea"
+  },
+  {
+    "file": "Feit/CenteredUnitaryLeadingQuotientR3.lean",
+    "bytes": 8237,
+    "sha256": "94adf9a80b4f67fd8bcd331591816c85319194d2585641a690e61925507b6f59"
+  },
+  {
+    "file": "Feit/CenteredUnitaryNoncentralR3.lean",
+    "bytes": 6114,
+    "sha256": "8abc31a53fde0670e8d3e6a9b70c16eb955e089e1953c80c07fd9c0fce9b8f6c"
+  },
+  {
+    "file": "Feit/CenteredUnitaryScalarCentralizerR3.lean",
+    "bytes": 5810,
+    "sha256": "8a2ceab6af51ad433353b47846ea2c7d319f088ed1ef4f5cd550bd1b0491b1ed"
+  },
+  {
+    "file": "Feit/CenteredUnitaryScalarGroupsR3.lean",
+    "bytes": 7857,
+    "sha256": "e73d74fa0c7214a070db4afd5b35291715df315dac845e437cf2a8288be04444"
+  },
+  {
+    "file": "Feit/CenteredUnitaryScalarPairsR3.lean",
+    "bytes": 5649,
+    "sha256": "59bcc3e4d13250f285c9eb842a06aa77bdc0a8f4aa769ba534139ae67d742c01"
+  },
+  {
+    "file": "Feit/CenteredUnitarySemilinearPairsR3.lean",
+    "bytes": 8378,
+    "sha256": "b8805c32bd83c5c2a9dd72db49184de6910ec9238b071b9b07803f0db072d2a4"
+  },
+  {
+    "file": "Feit/CenteredUnitarySemilinearSupplementR3.lean",
+    "bytes": 4749,
+    "sha256": "a97d017e724cc2d0e8181900efdcb7ccafff3c220b2727c2a5362d30fadc7db9"
+  },
+  {
+    "file": "Feit/CenteredUnitaryThetaRadicalR3.lean",
+    "bytes": 10793,
+    "sha256": "62979890e6e4113d1e77c9d6003ea460d03305ea90c3f5bedd3b289ff5dd9dcf"
+  },
+  {
+    "file": "Feit/CenteredUnitaryTraceCharacterR3.lean",
+    "bytes": 2519,
+    "sha256": "f55947d499b601ee06758e919fe92e411b24ab5f53fe6905d99c87a13e8c71c4"
+  },
+  {
+    "file": "Feit/CenteredUnitaryTraceFormR2.lean",
+    "bytes": 8097,
+    "sha256": "f4df6c5b6bf47631b24c425273ae02eb314c583ffe3a7d0400e2ab6082b68b21"
+  },
+  {
+    "file": "Feit/CenteredUnitaryTraceHomR2.lean",
+    "bytes": 7351,
+    "sha256": "ef2459998295896c50a9b2250f1e24fa1f1cf7d29594002adb7dca7437523f84"
+  },
+  {
+    "file": "Feit/CenteredUnitaryTraceSurjectivityR2.lean",
+    "bytes": 3575,
+    "sha256": "2d28b279ed7ac99ce91ef5eccfbda8cb76f19e8bf511b5e379da9af52b5dfd70"
+  },
+  {
+    "file": "Feit/CenteredUnitaryTransvectionsR3.lean",
+    "bytes": 6832,
+    "sha256": "5f9b482914c1322b2bfc6c2b6290ca1d8d3d89fe0eaa97599d93529b9383faa3"
+  },
+  {
+    "file": "Feit/CenteredUnitaryUnipotentGenerationR3.lean",
+    "bytes": 4912,
+    "sha256": "9d93ccc52a4757a9bb50fcfbcfb1d4a08d2057d830164844851963b5f94dc950"
+  },
+  {
+    "file": "Feit/CenterQuotientAutomorphisms.lean",
+    "bytes": 3004,
+    "sha256": "f44dadc695ac736432252636c835e839d09ce0df016eafab98f3fc669b137f7e"
+  },
+  {
+    "file": "Feit/CentralCharacter.lean",
+    "bytes": 11268,
+    "sha256": "13dad53ca33b8ffbc2f40cf290b48a02af999e6d8c2d8172818da70726354426"
+  },
+  {
+    "file": "Feit/CentralCocycleExtension.lean",
+    "bytes": 7724,
+    "sha256": "b59727a03db040c8e2c008e8cca1b934124bd9a46b27e3a45fbdf936f2d89ea6"
+  },
+  {
+    "file": "Feit/CentralizerScalar.lean",
+    "bytes": 3837,
+    "sha256": "a668655846b86c088a86905a0e338df4be2e5f09d6334394059a9009cc431582"
+  },
+  {
+    "file": "Feit/CentralProductRestriction.lean",
+    "bytes": 4970,
+    "sha256": "0f57441276870123f3e9da423a85cfa264ffc81e900afb152c868d98430c0599"
+  },
+  {
+    "file": "Feit/CentralSimplePSubgroupNormalizerR2.lean",
+    "bytes": 3410,
+    "sha256": "5db5a93996cff0547582667de03a20e14725a400223dfc1154cf8e101be88d6d"
+  },
+  {
+    "file": "Feit/CharacterEquivalence.lean",
+    "bytes": 2980,
+    "sha256": "a3cde76d287cbe304e8b28fa64dca2a9fbc28352fd3417c15c99a4e2144f60f0"
+  },
+  {
+    "file": "Feit/CharacterExtensionRestriction.lean",
+    "bytes": 5302,
+    "sha256": "cfa7368cb8ca9ba0213473dd4c699a063238b05615a56e233ecc6d85c0a5f208"
+  },
+  {
+    "file": "Feit/CharacterField.lean",
+    "bytes": 2528,
+    "sha256": "5f1e298acd97409cb8d26b6ed5d09a2b27d090018c307272a907f1d54399f9ad"
+  },
+  {
+    "file": "Feit/CharacterHom.lean",
+    "bytes": 2991,
+    "sha256": "f768599f2c02bb76a0f9a7aacac3691b8f80e0abed8e02e65c9a30e49e65834b"
+  },
+  {
+    "file": "Feit/CharacteristicBasisNormalizationR3.lean",
+    "bytes": 4268,
+    "sha256": "d125aaaa84ad5e380b911132d0a72d6fbbdeca7296d2659135f1baaa744b18c4"
+  },
+  {
+    "file": "Feit/CharacterPairSupplementR3.lean",
+    "bytes": 1513,
+    "sha256": "00405bd17288101de367ae90517e74170c3d3c37490fa862c046ab3ffbb593ca"
+  },
+  {
+    "file": "Feit/CharacterQuotient.lean",
+    "bytes": 6021,
+    "sha256": "bea7db0da606389abfb7f6613b44acbe76cd64d8fe784de176cb85f8eed55840"
+  },
+  {
+    "file": "Feit/CharacterTransport.lean",
+    "bytes": 3411,
+    "sha256": "51bf0088560b25a7b319d380f19adf1d4a7d837856e558577b3ee5cb65789a9e"
+  },
+  {
+    "file": "Feit/CharacterTypes.lean",
+    "bytes": 9966,
+    "sha256": "af36d6502ced4a069a762ccde20fbe62d21502185cf652f57f9a6ba1397b8452"
+  },
+  {
+    "file": "Feit/ChiefFactorRealization.lean",
+    "bytes": 4329,
+    "sha256": "94bd4afa6bc7ddf4bd0852eaf9b517d91a8fc17fe02f7ce36a044301d8c90899"
+  },
+  {
+    "file": "Feit/ChiefFactorSource.lean",
+    "bytes": 4901,
+    "sha256": "9f00d6425b06d81f94da1f0a16dad47ce241dca9f59334042de5b8fa46eb1595"
+  },
+  {
+    "file": "Feit/ChiefFactorStructure.lean",
+    "bytes": 6156,
+    "sha256": "917a082e1cb05004825a9d1b1397dcc35569d9f0a42e03677487fba5d46851dd"
+  },
+  {
+    "file": "Feit/ChiefQuotientAction.lean",
+    "bytes": 5345,
+    "sha256": "5d677a0d1bda6cfe89ebac17e215cc014af84d92b74e9f64cb2b37dac0e23c4f"
+  },
+  {
+    "file": "Feit/CliffordCoboundaryExtension.lean",
+    "bytes": 2360,
+    "sha256": "5260949f54fd448f34a97a4f4f721c2fc19574c8ae28313890ad95bebe6bad0c"
+  },
+  {
+    "file": "Feit/CliffordEvaluation.lean",
+    "bytes": 4269,
+    "sha256": "a593e0d8a422346089a83d9e2712ef44f898dfcef7173da9ebb89816e001e4b3"
+  },
+  {
+    "file": "Feit/CliffordHom.lean",
+    "bytes": 8792,
+    "sha256": "9866c4efda1a3365c94484ac92ce8f1b8d1c3bff6a4342a3471b2f356880cca4"
+  },
+  {
+    "file": "Feit/CliffordHomScalarExtension.lean",
+    "bytes": 5038,
+    "sha256": "a8e241f0fb13055cd31610ca9ac9b801e6198307c076e0f5c79c1a0df14531a8"
+  },
+  {
+    "file": "Feit/CliffordHomUnits.lean",
+    "bytes": 3594,
+    "sha256": "3ec345af750436c127fb5334a54412d389b99497594d4cea970dad636824a098"
+  },
+  {
+    "file": "Feit/CliffordIrreducibility.lean",
+    "bytes": 5934,
+    "sha256": "50aa830cd3129969c99d84c9d4babf3394d30539fb1145b046c88cc01661a8fd"
+  },
+  {
+    "file": "Feit/CliffordIsotypic.lean",
+    "bytes": 5319,
+    "sha256": "a5557c8b47e5371867032e41a3945be41408c7bd0366020c15c322fbfa7d26b9"
+  },
+  {
+    "file": "Feit/CliffordScalarExtension.lean",
+    "bytes": 6452,
+    "sha256": "8ca189cc3dc6e4d8b7c2062c1cec5f6564fff2cfb570155f847e36194cd75e37"
+  },
+  {
+    "file": "Feit/CoefficientCharacterEquivalence.lean",
+    "bytes": 3085,
+    "sha256": "72ae4a6baf0a26269de243c3a06693e3d4fa928f4fbcdc3e5ff55f3a1067fe1d"
+  },
+  {
+    "file": "Feit/CoinductionExtensionUniqueness.lean",
+    "bytes": 4944,
+    "sha256": "38f4dcec1b137a1e4b099975bbe40828a00c17365c88a040c2a3eef31971242b"
+  },
+  {
+    "file": "Feit/CoinductionSupport.lean",
+    "bytes": 3710,
+    "sha256": "982c17b05a1c03d05977981d8c6ff642540b91c1d5c250d409bd4a231110859d"
+  },
+  {
+    "file": "Feit/CommonLift.lean",
+    "bytes": 10081,
+    "sha256": "db9a14301c98066be27021238e90321e16bfecfc8062e079172efda950c95434"
+  },
+  {
+    "file": "Feit/CommonLiftKernel.lean",
+    "bytes": 2067,
+    "sha256": "5f472eee40bae98a8cd1a241b25fd60d026f8fc25558b0b10ff62e215f80a4a2"
+  },
+  {
+    "file": "Feit/ComplementFixedOddExtension.lean",
+    "bytes": 3782,
+    "sha256": "621eb99c665dc639abae71d9a6151926931dc569a0139248b87601f50bd28203"
+  },
+  {
+    "file": "Feit/ComplementQuotientLines.lean",
+    "bytes": 2619,
+    "sha256": "f4dceb5dd0eb952aeb0d2bc5045ede90cbbee14303b4d6d7d6df50330902cb08"
+  },
+  {
+    "file": "Feit/ComplementSimpleClassInertia.lean",
+    "bytes": 2679,
+    "sha256": "82ce3469506ad201bd0e0f8b91b42d4e3c7247bf12990ed84827679fc1f52049"
+  },
+  {
+    "file": "Feit/ComplexCharacterConjugation.lean",
+    "bytes": 4534,
+    "sha256": "9f3692ef34f5810b4561c4758d42330970286638407a45218b976e77ad7102a6"
+  },
+  {
+    "file": "Feit/ComponentCharacterStabilizer.lean",
+    "bytes": 5550,
+    "sha256": "142a95ec22e3c2093d9b3adaa9143a52f5c0092317842346f26485bb8164b045"
+  },
+  {
+    "file": "Feit/ComponentCover.lean",
+    "bytes": 14724,
+    "sha256": "3f4205617cd7d1ef4eeaed38b6e240049e3accd604460b449fca371a594d8d0a"
+  },
+  {
+    "file": "Feit/ComponentOuterSource.lean",
+    "bytes": 2828,
+    "sha256": "700c0302658758e23866ed68471fc4bfcf45058ffef985e1c5cd4a4e6b5350dd"
+  },
+  {
+    "file": "Feit/ComponentProducts.lean",
+    "bytes": 6409,
+    "sha256": "f6984473887d14bab04aa6cc168291f36df7d744269b413653ae9abb4e40c243"
+  },
+  {
+    "file": "Feit/ComponentQuotientDescent.lean",
+    "bytes": 10934,
+    "sha256": "ed808d518ee7177a56016717deaca3738ec487695f779147079aad1a744ba6ff"
+  },
+  {
+    "file": "Feit/ComponentSourceCondition.lean",
+    "bytes": 6801,
+    "sha256": "1d354e90d7a7e1a8d2a141bb969125d15a563e07ba74d3d907c078beff3d4b1d"
+  },
+  {
+    "file": "Feit/ComponentStabilizerImage.lean",
+    "bytes": 3732,
+    "sha256": "695df39cceea32ed876328c56be454c3f3b98da82ecc6376b9fad518d82cdc7d"
+  },
+  {
+    "file": "Feit/ComponentTensorNormalization.lean",
+    "bytes": 5590,
+    "sha256": "d450d89b8a4b6c4c86533bba3b0ddd53d02106a8073a9087d26f12ffff26655a"
+  },
+  {
+    "file": "Feit/ComponentWreathEmbedding.lean",
+    "bytes": 5123,
+    "sha256": "43aff889ef64b7ad9331c27b2bd80e050e6a6bf27e531cc70a9437a5665e46d6"
+  },
+  {
+    "file": "Feit/ComponentWreathInner.lean",
+    "bytes": 3456,
+    "sha256": "fe4cc08c81a156ba025e8fb56cece483fad503c22be17af83d450717fe9c23ec"
+  },
+  {
+    "file": "Feit/CompositionMultiplicity.lean",
+    "bytes": 12794,
+    "sha256": "d1009d6001f48be8ae39b7f6a2b9e109fa2b22e51e8c9cfac492848020bb7a1d"
+  },
+  {
+    "file": "Feit/CompositionMultiplicityExact.lean",
+    "bytes": 2844,
+    "sha256": "4f27cf28057b6cf63514e7a71d57c40afe7a90fcd62e4dd0ed1aea16b9d07174"
+  },
+  {
+    "file": "Feit/Conductor.lean",
+    "bytes": 11824,
+    "sha256": "3d8aa9add6555a9f9f82fe00d67efea4dc2c97e183ef8712850664afceb08b23"
+  },
+  {
+    "file": "Feit/ConductorWidthAction.lean",
+    "bytes": 3464,
+    "sha256": "0033c9c4b8d05f00491ccee3a8256627143753298299bad77ead770852e21181"
+  },
+  {
+    "file": "Feit/ConductorWidthActionOrbit.lean",
+    "bytes": 1580,
+    "sha256": "8e8fff03b331d3954f4cdce77d3f99e427193af466dbbbdfa171ca9d9b7bff20"
+  },
+  {
+    "file": "Feit/ConductorWidthAveraging.lean",
+    "bytes": 4321,
+    "sha256": "164d3839501103a97bbf4b4730f9dd063a7439d893e86a5c912e7d2ce11dc55f"
+  },
+  {
+    "file": "Feit/ConductorWidthAveragingLinear.lean",
+    "bytes": 1824,
+    "sha256": "8d893b4a3c6ef741de66026156407bdb8667a772b3ff08b39a05c153aaaa8643"
+  },
+  {
+    "file": "Feit/ConductorWidthAveragingPrimary.lean",
+    "bytes": 5808,
+    "sha256": "cb1a13a459a7901b3ff33a02daa22f4c679e676dd33ecc466da0a3085bc1db2c"
+  },
+  {
+    "file": "Feit/ConductorWidthAveragingSubgroups.lean",
+    "bytes": 2893,
+    "sha256": "66e58b50c7a145480302f71607410a63801ce2a8f6d25eaa70718657f7f9ae8d"
+  },
+  {
+    "file": "Feit/ConductorWidthAvoidance.lean",
+    "bytes": 1614,
+    "sha256": "ed277320196efa2e3bf97ed590f7fb3ee2127e456fba0c6f4be04cb8dc3db9d3"
+  },
+  {
+    "file": "Feit/ConductorWidthBasic.lean",
+    "bytes": 4651,
+    "sha256": "138e8e8f1ebb10049591e1412d622960d42f63f8bee2643d45e3efc186ca069f"
+  },
+  {
+    "file": "Feit/ConductorWidthBasis.lean",
+    "bytes": 3359,
+    "sha256": "5f1805dcf2bf687cbbd6dc87ea1c0def8a157e8608784723346b0ff76d299041"
+  },
+  {
+    "file": "Feit/ConductorWidthBinaryDegree.lean",
+    "bytes": 5265,
+    "sha256": "12895b5eff08cdb9ad589ee89c27e2a41c45f35bb23f15103651aac5d274e793"
+  },
+  {
+    "file": "Feit/ConductorWidthBinaryProducts.lean",
+    "bytes": 4390,
+    "sha256": "f1646b809d7dc6c2c1b7f5a211cdf3bd972c86808cdeb3534aa6084f81a8f564"
+  },
+  {
+    "file": "Feit/ConductorWidthBinaryRank.lean",
+    "bytes": 2535,
+    "sha256": "72a27e4c094815b7f892bffbdc453a559a983c9957149c09d4c43369a7065df5"
+  },
+  {
+    "file": "Feit/ConductorWidthCentralComponent.lean",
+    "bytes": 3899,
+    "sha256": "17103edbdbc11ed14f8d7aa833744e4fcc336862e5a1b83664015bf92fdcb60d"
+  },
+  {
+    "file": "Feit/ConductorWidthCentralHom.lean",
+    "bytes": 3750,
+    "sha256": "76ec4e58dbaa407b79b713bb541ee5e2318e5a76d73cbb6c9db1680584483cc5"
+  },
+  {
+    "file": "Feit/ConductorWidthCentralHomTrace.lean",
+    "bytes": 1687,
+    "sha256": "1e07f9e5dcf7f66cf63388500d35d947cea82b6b2c252eb72c260a8c7087a600"
+  },
+  {
+    "file": "Feit/ConductorWidthCentralNorm.lean",
+    "bytes": 1988,
+    "sha256": "f4d523f69112898179d527233e3adfe4388374ca2fd6808a124b1e27912046ff"
+  },
+  {
+    "file": "Feit/ConductorWidthCentralProducts.lean",
+    "bytes": 2104,
+    "sha256": "ef9eb53fcbb059ca5fe2595eabdebbd33f4d299c688e059d24b821dcc669e58e"
+  },
+  {
+    "file": "Feit/ConductorWidthCentralQuadratic.lean",
+    "bytes": 3410,
+    "sha256": "2b4ea24f417184e48207fad20d8393a927079083c0cc89a58773d9b193fcd4ca"
+  },
+  {
+    "file": "Feit/ConductorWidthCentralQuadraticGalois.lean",
+    "bytes": 2894,
+    "sha256": "0dce73ee7d6e57615b29f0e8e127be041b880360779cab37e587efded4e58c54"
+  },
+  {
+    "file": "Feit/ConductorWidthCentralQuadraticUnique.lean",
+    "bytes": 2142,
+    "sha256": "30736c7cbb924a420d9e812ce60b430234a3c81d85e9ebe49bd7e8af855bc432"
+  },
+  {
+    "file": "Feit/ConductorWidthCentralTrace.lean",
+    "bytes": 3340,
+    "sha256": "771243445e7531038247ae8a106f69b6deb85203291f0d99d5f362e6635a23a7"
+  },
+  {
+    "file": "Feit/ConductorWidthCertificate.lean",
+    "bytes": 1780,
+    "sha256": "107ed06c5419c9eba4799d74f798a2944c2b1bc4046bf59ab4324a5d737d7032"
+  },
+  {
+    "file": "Feit/ConductorWidthCode.lean",
+    "bytes": 4593,
+    "sha256": "6f785b19546841e71711c69b99c379fa0dbf316cce012c236eb4c4825243ac78"
+  },
+  {
+    "file": "Feit/ConductorWidthCodeCentralizer.lean",
+    "bytes": 2329,
+    "sha256": "9466b142b97a19debc99053b4d026d79a82eac55b2864515bb179a772b8a2c87"
+  },
+  {
+    "file": "Feit/ConductorWidthCodeCertification.lean",
+    "bytes": 3479,
+    "sha256": "ad6ece04eded66cfe2b9ba15db8db145f73182211812a10634fcfdc641887d50"
+  },
+  {
+    "file": "Feit/ConductorWidthCodeConductors.lean",
+    "bytes": 2429,
+    "sha256": "35245ca6838daafd943bb811a8cb8bd931408817d4f96d1ecd449e7f068b8786"
+  },
+  {
+    "file": "Feit/ConductorWidthCodeDegree.lean",
+    "bytes": 3935,
+    "sha256": "cb0b440aecafbc860e5a170fb03f64630683b26d60fc55a1690a88c55012cedd"
+  },
+  {
+    "file": "Feit/ConductorWidthCodeDual.lean",
+    "bytes": 3886,
+    "sha256": "101597631d6aac2599f46e328fdc6d50837a77aac6718239333ec6f86fdd42f5"
+  },
+  {
+    "file": "Feit/ConductorWidthCodeField.lean",
+    "bytes": 2187,
+    "sha256": "57e75a009397716daac3a4be1b99f5fcedc3bd12f9a4895587dc4e9255f2269b"
+  },
+  {
+    "file": "Feit/ConductorWidthCodeGalois.lean",
+    "bytes": 3002,
+    "sha256": "40ca671a6fafe6adb71e66e77a4ca71a3e3d21bd2692b7bb657d1dbbe96a5cd0"
+  },
+  {
+    "file": "Feit/ConductorWidthCodeOrbit.lean",
+    "bytes": 5178,
+    "sha256": "3a416ebfdac1f629057370b92cd9dd0bb6112ac562835c3d548bcfea33b0439f"
+  },
+  {
+    "file": "Feit/ConductorWidthCodePrimitive.lean",
+    "bytes": 3443,
+    "sha256": "d5ead57a334285ac53f02940a36e3c582e7c1197c48f26e928461e5c889cd4bb"
+  },
+  {
+    "file": "Feit/ConductorWidthCodePrimitiveLocal.lean",
+    "bytes": 1620,
+    "sha256": "e8a99b1220fa577786378b4a05c1b585976a5eada0a8b3723920d906a9ae90c3"
+  },
+  {
+    "file": "Feit/ConductorWidthCodeProduct.lean",
+    "bytes": 4108,
+    "sha256": "5b2355a72d9d4b1b2a20f10ece0f31c75f10f814a90eaf3618be7f7c3786f264"
+  },
+  {
+    "file": "Feit/ConductorWidthCodeRank.lean",
+    "bytes": 1669,
+    "sha256": "d4b9f2474a0bb94433f70e52ba3603bdfd9bcdfa2bc90b9c2078d41aef41a9c4"
+  },
+  {
+    "file": "Feit/ConductorWidthCodeRepeat.lean",
+    "bytes": 2536,
+    "sha256": "b0857386f57310eaf5c915a32b296744f50e46235b466e1b92a51609f9014d62"
+  },
+  {
+    "file": "Feit/ConductorWidthCodeSharp.lean",
+    "bytes": 1468,
+    "sha256": "78d5f6115f2134dce7d3eda717c75b9863651f7ad8327a15ede68fa7009ad9fd"
+  },
+  {
+    "file": "Feit/ConductorWidthCodeSimplex.lean",
+    "bytes": 4201,
+    "sha256": "ee00ca80907a9ef7175cb2e19937011ca792a6a05825b9f93bb74c5ddb7321bb"
+  },
+  {
+    "file": "Feit/ConductorWidthCodeSpectrum.lean",
+    "bytes": 4241,
+    "sha256": "a0a3de66b0c88d0a1519611925649207f63e6554f76c14db03857fcea181bfb2"
+  },
+  {
+    "file": "Feit/ConductorWidthCodeTensor.lean",
+    "bytes": 3769,
+    "sha256": "64ee5e3ddb828f0687955a3ce1fef3b1f73a81657fca6219d0cc85d2a4e62f14"
+  },
+  {
+    "file": "Feit/ConductorWidthCodeThreshold.lean",
+    "bytes": 4922,
+    "sha256": "ecdcb196ac037552cb3814c8bcb81b14e442d81e6b19f815f638a68e4fd26bf9"
+  },
+  {
+    "file": "Feit/ConductorWidthCodeV.lean",
+    "bytes": 3647,
+    "sha256": "4d3c3bf901b0f9828ab488538d858418fbd6771d569c49f0b219145907b6dda6"
+  },
+  {
+    "file": "Feit/ConductorWidthCodeValues.lean",
+    "bytes": 4154,
+    "sha256": "0ca40d78e6b0e0dc2720de177eca28ff36fb7535b339941bf901c791439b2c09"
+  },
+  {
+    "file": "Feit/ConductorWidthCodeWidths.lean",
+    "bytes": 3082,
+    "sha256": "85335f1078432a2699383b8596b89e28947d07277058f62ee40d205ed16c9297"
+  },
+  {
+    "file": "Feit/ConductorWidthCoindTrans.lean",
+    "bytes": 2348,
+    "sha256": "822c4e38f0a16fdeb4787998743cc510bce4d7e9ec655d5345d6b79b393881e2"
+  },
+  {
+    "file": "Feit/ConductorWidthComplete.lean",
+    "bytes": 1037,
+    "sha256": "7d8f25e62f359f12f7fac01afb7a45fdc3d91e6162b38e72c9f60f5d90c7eb58"
+  },
+  {
+    "file": "Feit/ConductorWidthConfiguration.lean",
+    "bytes": 4955,
+    "sha256": "dc76c1580eed600736abe4a3a6901c56ce6dae8beb26d503730fedc2ced1e00f"
+  },
+  {
+    "file": "Feit/ConductorWidthConverse.lean",
+    "bytes": 2976,
+    "sha256": "1db9550d4afe1de894d0db7f60f24ad8e73e38ecaeebe2fffcb39a722843be9c"
+  },
+  {
+    "file": "Feit/ConductorWidthCoprimeLin.lean",
+    "bytes": 5023,
+    "sha256": "47e6af396cb0b565766acbaf3b3f6bbd33567cada14eb69b92cb936516587449"
+  },
+  {
+    "file": "Feit/ConductorWidthCoprimeProduct.lean",
+    "bytes": 4043,
+    "sha256": "d1647a0094fd2904d9f76fc82b2af43be80a1ecc677f7d0b0f196541dd34d60a"
+  },
+  {
+    "file": "Feit/ConductorWidthCyclicAction.lean",
+    "bytes": 4728,
+    "sha256": "59ab16cd7b5ce88863628f488ce4bed46a241dbbb4dca31815c12c1984be991d"
+  },
+  {
+    "file": "Feit/ConductorWidthCyclicFixedField.lean",
+    "bytes": 3749,
+    "sha256": "ae442f719d64980d0f8041e90f7c228a985054bd9070934183d8a148ec35020e"
+  },
+  {
+    "file": "Feit/ConductorWidthCyclicRank.lean",
+    "bytes": 1931,
+    "sha256": "4704f9085b5aa084b5f823737e640afa435a174b1d8dd130c0e9d10be00bb104"
+  },
+  {
+    "file": "Feit/ConductorWidthCyclicRecover.lean",
+    "bytes": 3606,
+    "sha256": "e54c50d4bae6dc7925e341ad3f7336128d5818c88b603cccf67a4c1ad7dd02ad"
+  },
+  {
+    "file": "Feit/ConductorWidthDPAlignAudit.lean",
+    "bytes": 1212,
+    "sha256": "e64a3eb5e47e57d9b288f68f5c439e1de892194f5c0c8eeb107bae67f9663c50"
+  },
+  {
+    "file": "Feit/ConductorWidthDPAlignSimplex.lean",
+    "bytes": 3678,
+    "sha256": "a5b2c37ffcae2fe3b0a3cec510cb86603c5cc19c10338fd6aaeebd9c3553a993"
+  },
+  {
+    "file": "Feit/ConductorWidthExamplesCode.lean",
+    "bytes": 7297,
+    "sha256": "fe1afea74cbafb53bc0a08e530ab91e63735dd09b362382a79d02746db83d59d"
+  },
+  {
+    "file": "Feit/ConductorWidthExamplesFields.lean",
+    "bytes": 2651,
+    "sha256": "c6f18be83b35658d7e9ec0c1ce69e7940b008ca91f4fbe9331815b7332d3a357"
+  },
+  {
+    "file": "Feit/ConductorWidthExamplesMain.lean",
+    "bytes": 3335,
+    "sha256": "3ecf3c853de510fb52bfe4622bd6d76b16a6e9064617384e5164975ef62ab0a9"
+  },
+  {
+    "file": "Feit/ConductorWidthExamplesQuadratic.lean",
+    "bytes": 5838,
+    "sha256": "ce9ca7f7abef18b4e745d5669fcc57c727a7632642188cd4e649d93dbacf7d60"
+  },
+  {
+    "file": "Feit/ConductorWidthFieldBase.lean",
+    "bytes": 1705,
+    "sha256": "da0d3e788a399cb4523b2f2184ff1c8818f13cf0a0fee726a2c3ea731ac37e43"
+  },
+  {
+    "file": "Feit/ConductorWidthFieldExample.lean",
+    "bytes": 1915,
+    "sha256": "c8fd897488ef9fc17b8ca56b5eac7573477e1ff383336596867734e02ccd90cf"
+  },
+  {
+    "file": "Feit/ConductorWidthFieldInduced.lean",
+    "bytes": 5175,
+    "sha256": "4854767bd790961022a26cf0e5f2be261c1345cc565456c7e4c5819ec2d571a4"
+  },
+  {
+    "file": "Feit/ConductorWidthFieldModel.lean",
+    "bytes": 3958,
+    "sha256": "be5ea49349d37852bd7d2ef46e9cf85345d6b9df2749f79aec999634af4fef1b"
+  },
+  {
+    "file": "Feit/ConductorWidthFieldOrbit.lean",
+    "bytes": 4287,
+    "sha256": "d53e08c9bf38d4642068cd0e0855adf2cc07c70181bf054ba2f7afdfcc4be17b"
+  },
+  {
+    "file": "Feit/ConductorWidthFieldPeriod.lean",
+    "bytes": 3427,
+    "sha256": "249a956b836e4d7f0ce9f3a69131b5c24016ce2570ba9cc2f281f6cf52b8e61f"
+  },
+  {
+    "file": "Feit/ConductorWidthFieldRealisation.lean",
+    "bytes": 4374,
+    "sha256": "baea8f58673c264eff938631c8ccb139d647906c6a5da4b366de1d3786a87f73"
+  },
+  {
+    "file": "Feit/ConductorWidthFields.lean",
+    "bytes": 4856,
+    "sha256": "68e8b832ae4a5b738891040192ebac4b100a268fdc95d3cfe82bdd633360b276"
+  },
+  {
+    "file": "Feit/ConductorWidthFieldsCyclic.lean",
+    "bytes": 7201,
+    "sha256": "9b5f93b4e38a86b17681a5349deb6113ba6826e9f71f210317d3b346ddd3ff56"
+  },
+  {
+    "file": "Feit/ConductorWidthFieldsDual.lean",
+    "bytes": 5072,
+    "sha256": "47586dd5bce5c147a72f863b0dc61667cd25438bbbfafd443a3b6fae61d945fe"
+  },
+  {
+    "file": "Feit/ConductorWidthFieldsGeneration.lean",
+    "bytes": 3627,
+    "sha256": "57809cfccb2bbfaca583fe6b2fce7699f0585e00782239cc374bd015125ef51e"
+  },
+  {
+    "file": "Feit/ConductorWidthFieldsImage.lean",
+    "bytes": 5120,
+    "sha256": "d9452b15c3fff405b1efeb7573be4240602ed7761e7c52b117aa91175366f87f"
+  },
+  {
+    "file": "Feit/ConductorWidthFieldSingle.lean",
+    "bytes": 1539,
+    "sha256": "ba4790c0eec4ef6f6bfd4af0b516a79c2e3d26635991ff787c1b3fb0ae470ab0"
+  },
+  {
+    "file": "Feit/ConductorWidthFieldsLocal.lean",
+    "bytes": 4322,
+    "sha256": "730da4d3eb2192f343c88e30020856ff8e2dc5e2e985d1603e70d474489591cf"
+  },
+  {
+    "file": "Feit/ConductorWidthG01.lean",
+    "bytes": 42708,
+    "sha256": "62019392713f0e6d116d3d6ad06473b5963b28be18df9ff1acd264e518b51bf8"
+  },
+  {
+    "file": "Feit/ConductorWidthG02.lean",
+    "bytes": 30526,
+    "sha256": "cd289c75d9279415e13d04e45dcdab87df496d47d5dbdc2d074be08b04fd5852"
+  },
+  {
+    "file": "Feit/ConductorWidthG03.lean",
+    "bytes": 4331,
+    "sha256": "e62f47c7ccb45671484fe71e0e13e7a06ae87d0982621a0f8e613b953c7cf2a6"
+  },
+  {
+    "file": "Feit/ConductorWidthG04.lean",
+    "bytes": 10961,
+    "sha256": "d6c3ffc4e879beff2a2e9d08c9a38ef7148ea85c60628eb37e5e494020335f7c"
+  },
+  {
+    "file": "Feit/ConductorWidthG05.lean",
+    "bytes": 30970,
+    "sha256": "449c4c6c78ff0968f00b905560962b643afaa08f0e2ecf67b63e40cf0c7e03aa"
+  },
+  {
+    "file": "Feit/ConductorWidthG06.lean",
+    "bytes": 535,
+    "sha256": "24859a3f319c2a25fee5ee5c5141106073314b18b2a540439243a2a441e76f8d"
+  },
+  {
+    "file": "Feit/ConductorWidthG07.lean",
+    "bytes": 31302,
+    "sha256": "91942e45ff6291b99faf98aba9840483a203c09eff8061007158dd671ee08130"
+  },
+  {
+    "file": "Feit/ConductorWidthG08.lean",
+    "bytes": 9144,
+    "sha256": "e414910387b8e4ad356359e5f3a7e85f1b3d40cb761ad78aed7d7c263ac7068f"
+  },
+  {
+    "file": "Feit/ConductorWidthG09.lean",
+    "bytes": 47879,
+    "sha256": "e7f09acdeb5f00452d3420398a7b87a7b3601937baa6d707c9b4ccf9bfa5ef99"
+  },
+  {
+    "file": "Feit/ConductorWidthG10.lean",
+    "bytes": 51683,
+    "sha256": "34c5768c4702362e6673309c91c653643e4556e7440d365a08812ab25572fee0"
+  },
+  {
+    "file": "Feit/ConductorWidthG11.lean",
+    "bytes": 20801,
+    "sha256": "d30fa7007b2b8ddc8b2b804723d76a6e95b65156ef06b4ea4fd993332cc23bb9"
+  },
+  {
+    "file": "Feit/ConductorWidthG12.lean",
+    "bytes": 15730,
+    "sha256": "087194434839839f5f12df8a2f64a8b9ed5ee8ca4b498f8a96f5d1a5054dd220"
+  },
+  {
+    "file": "Feit/ConductorWidthG13.lean",
+    "bytes": 9729,
+    "sha256": "0acb2c5aeed7a65b7c920ef0c18dda5cec42b13e7223ae540cc80591ea8551a3"
+  },
+  {
+    "file": "Feit/ConductorWidthG14.lean",
+    "bytes": 35117,
+    "sha256": "d198f5c2d76d6494ab8e980c66324e66bdbf4aee8e14ea590332d396233441fd"
+  },
+  {
+    "file": "Feit/ConductorWidthG15.lean",
+    "bytes": 10434,
+    "sha256": "a5b6738ea6a22b233fd444f034a666515ba99f87bf861f3ff72737ba113f9b30"
+  },
+  {
+    "file": "Feit/ConductorWidthG16.lean",
+    "bytes": 11546,
+    "sha256": "6f0b2959d4dbb56c409456c5153bd7d144edc0beb16689e261e1cb7d01f331ec"
+  },
+  {
+    "file": "Feit/ConductorWidthG17.lean",
+    "bytes": 3829,
+    "sha256": "613ed574211e478dd33c8c208a7d5bfca739003fc9e391abee31ff08e2843e87"
+  },
+  {
+    "file": "Feit/ConductorWidthG18.lean",
+    "bytes": 3090,
+    "sha256": "51ffc24a5b5cc663df3daab760d7011cb9d5fb09e20a51bf01e8b0e04218e40f"
+  },
+  {
+    "file": "Feit/ConductorWidthG19.lean",
+    "bytes": 23655,
+    "sha256": "3b8b150c3cd8c4ff01e3f2edfbf1ed3a7000216039908a1fdd025e2febff9bf4"
+  },
+  {
+    "file": "Feit/ConductorWidthG20.lean",
+    "bytes": 7305,
+    "sha256": "4107698b9ec2c6b6f7e7377dac7ac2f4318eb38a10db64e921ef69fd27b8f8ce"
+  },
+  {
+    "file": "Feit/ConductorWidthG21.lean",
+    "bytes": 38986,
+    "sha256": "fd0aeccea36969cf8fc52d8b94bcd179b3d2950d88430deb99acca2a5c5196a4"
+  },
+  {
+    "file": "Feit/ConductorWidthGalois.lean",
+    "bytes": 3258,
+    "sha256": "6a9f92b434b006c2932b4d6dc22a6339c74ab82e681fbcf01d6ee411b3e82125"
+  },
+  {
+    "file": "Feit/ConductorWidthGaloisExtension.lean",
+    "bytes": 1827,
+    "sha256": "4c0a24b46e43893e156a9250061f240ff1029ad356bb4d3fee9c1686f8ff04c5"
+  },
+  {
+    "file": "Feit/ConductorWidthGaloisIndependence.lean",
+    "bytes": 3221,
+    "sha256": "39cca778058d31c20c28ef345ea448cb2dd4a804af275890765764defc47974c"
+  },
+  {
+    "file": "Feit/ConductorWidthGaussDescent.lean",
+    "bytes": 2155,
+    "sha256": "d7d4b09459529251e68a8af52599e10e837d91331d1b6104fc029448db537eaa"
+  },
+  {
+    "file": "Feit/ConductorWidthGBase.lean",
+    "bytes": 42980,
+    "sha256": "3b389a213779da7dfbeed1401461f5dfe7fc0a8c0adc606ea8be96e57a1c924c"
+  },
+  {
+    "file": "Feit/ConductorWidthGColor.lean",
+    "bytes": 27642,
+    "sha256": "54875f23e32c115dd2b94f0f43722f9e35d90ec8dd8f49538cb0bd3161f7a822"
+  },
+  {
+    "file": "Feit/ConductorWidthGConn.lean",
+    "bytes": 43094,
+    "sha256": "25d4e0ce6039ff5cbbbeea67c2cbab8db88bd4ca9ce26c25031eb07848b29682"
+  },
+  {
+    "file": "Feit/ConductorWidthGraph.lean",
+    "bytes": 1601,
+    "sha256": "fa735e643be038e52504b7987256effd08c855a40e6c283d6070772843776eae"
+  },
+  {
+    "file": "Feit/ConductorWidthGraphCharacter.lean",
+    "bytes": 2981,
+    "sha256": "92cbeedb621017d3563a0de209c826ca9c963463cdd9a2afd8a649b95dc7a218"
+  },
+  {
+    "file": "Feit/ConductorWidthGraphChromatic.lean",
+    "bytes": 1108,
+    "sha256": "0789c9a00d02d0b5586db3c808716fc4c139d60c8baff1ea3eade3a89f91e501"
+  },
+  {
+    "file": "Feit/ConductorWidthGraphCut.lean",
+    "bytes": 1638,
+    "sha256": "cd8502a1f35ffa549f73ce07316ae34258c8ea22e308fa2955dd43f0e4219792"
+  },
+  {
+    "file": "Feit/ConductorWidthGraphDimension.lean",
+    "bytes": 2054,
+    "sha256": "8f93f0603544fca6945d18a5d46729fdca70adddd081c6456a7e51cd9550049b"
+  },
+  {
+    "file": "Feit/ConductorWidthGraphNumbered.lean",
+    "bytes": 1099,
+    "sha256": "d86de52ecc1c157a06d7dd2f8f71cb9cf8ce48e5a0a44425cf420673e26163fe"
+  },
+  {
+    "file": "Feit/ConductorWidthGraphRepeated.lean",
+    "bytes": 1204,
+    "sha256": "1c9fec6cb60d4ea6c1a0bb4827ac5110a1abf65a184abd5d9c5b7424c7102253"
+  },
+  {
+    "file": "Feit/ConductorWidthHeisIndex.lean",
+    "bytes": 3217,
+    "sha256": "a615561f5e3593e3ebab98cd3d2c9821a17e0425cdfabf1bb7d8ad695bc3f390"
+  },
+  {
+    "file": "Feit/ConductorWidthHeisOperators.lean",
+    "bytes": 4918,
+    "sha256": "7fb90537f1ded66a7b3975f27e730f4675d82e26ed5f1d4e9e4fea5072a9240d"
+  },
+  {
+    "file": "Feit/ConductorWidthHeisParity.lean",
+    "bytes": 4204,
+    "sha256": "08e1afaf4f9a5520607fbd1782b7a88144ff8d51662c3af66ddafd867738e8de"
+  },
+  {
+    "file": "Feit/ConductorWidthHeisPerm.lean",
+    "bytes": 1736,
+    "sha256": "dec011a2c58b249615e15ff349d88f4498d6cbfc1cc29bdc5575ca52da419dd2"
+  },
+  {
+    "file": "Feit/ConductorWidthHeisPrimitive.lean",
+    "bytes": 2543,
+    "sha256": "600b4671d6ca2f11863b8a1ba67c0f32439b202bf7fea2ea0b90748e39bdfba7"
+  },
+  {
+    "file": "Feit/ConductorWidthHyperplanes.lean",
+    "bytes": 3121,
+    "sha256": "e2c61c135ed0e61a90ace4f2ea2abd8664d4faac9180b2fcc4f1b460d52615e6"
+  },
+  {
+    "file": "Feit/ConductorWidthInductionImage.lean",
+    "bytes": 1278,
+    "sha256": "ac9a2dd7647b602c02b54de5b8f4cb771cd235e9e7ef04ff79fc2719ff5a7e55"
+  },
+  {
+    "file": "Feit/ConductorWidthInductionStages.lean",
+    "bytes": 1749,
+    "sha256": "3dd8138c46af563f7ac83e843af0a6f006fb7f2298138b703db2803f401f74a2"
+  },
+  {
+    "file": "Feit/ConductorWidthInvLin.lean",
+    "bytes": 3288,
+    "sha256": "f8ffcf835e078aa68d34de6313f970e21ebafba60db85c5e8575e79a3322ee7f"
+  },
+  {
+    "file": "Feit/ConductorWidthInvolutionCharacter.lean",
+    "bytes": 2425,
+    "sha256": "d9b4da30a8aeb1b62f82a6b266f542fc253e4da7f960e13a641044c61d9dc076"
+  },
+  {
+    "file": "Feit/ConductorWidthInvolutionDet.lean",
+    "bytes": 1533,
+    "sha256": "7fbfb0927d91d855533842fa1839250c618b047da2a2c03b4be649b7b00b8acd"
+  },
+  {
+    "file": "Feit/ConductorWidthInvolutionExtension.lean",
+    "bytes": 4131,
+    "sha256": "e63670da0317ce1e4fa3bf34213b9691e89bc6d36fa7747a0878da77ef81fad4"
+  },
+  {
+    "file": "Feit/ConductorWidthInvolutionRestriction.lean",
+    "bytes": 938,
+    "sha256": "4485f08acbe4a4b3ae1ccfbd9ddc4d3b57ced8cd8e0a05f00f316c4494d56e83"
+  },
+  {
+    "file": "Feit/ConductorWidthInvolutions.lean",
+    "bytes": 5212,
+    "sha256": "e7cad68d5f3e1aa0718acef52f66985761e975fba692607db1d57877d1a82763"
+  },
+  {
+    "file": "Feit/ConductorWidthKernel.lean",
+    "bytes": 2132,
+    "sha256": "19a4ebeb5905c8d0a42ce4fe60c75b61608641bb83b6267488b52a1b78b17768"
+  },
+  {
+    "file": "Feit/ConductorWidthLcm.lean",
+    "bytes": 3866,
+    "sha256": "8db9753ddf9430180f6b8236dc23cfec6337ad9442854b2858b6f77fd3f568d9"
+  },
+  {
+    "file": "Feit/ConductorWidthLocalOrder.lean",
+    "bytes": 5851,
+    "sha256": "13361c827debcc3ff8885116373dc311908f98db066a85bfcc7fe146d4bb865e"
+  },
+  {
+    "file": "Feit/ConductorWidthLocalTwo.lean",
+    "bytes": 2561,
+    "sha256": "2a301e1ff87ef55adb5548a194aed802dd3fb3a85102da0d09381796a5d60bdf"
+  },
+  {
+    "file": "Feit/ConductorWidthLocalVectors.lean",
+    "bytes": 6152,
+    "sha256": "b9723a5ad1d1225586bb50a632efe9fd1754d96e90b9bf8274fc36dd39bf8a07"
+  },
+  {
+    "file": "Feit/ConductorWidthMain.lean",
+    "bytes": 5302,
+    "sha256": "f8d6e77aee604cfeebf5b25f5ac65edad345aef782509880ea4cb35e6c344877"
+  },
+  {
+    "file": "Feit/ConductorWidthMetabelian.lean",
+    "bytes": 2187,
+    "sha256": "1913d4f10c2f5098acd31a3aa4c54121a841a0a63539aff4410a368dba7548ee"
+  },
+  {
+    "file": "Feit/ConductorWidthMinimum.lean",
+    "bytes": 762,
+    "sha256": "79ce4ea1ef9003a0c16227dbd77006f290760fa2fd9483b681ad58aa6048dde5"
+  },
+  {
+    "file": "Feit/ConductorWidthMinSharp.lean",
+    "bytes": 1342,
+    "sha256": "7bd5ed91a2d234d8fd2384010f3be768bb841200d0b3373cfcc736be49e0f6af"
+  },
+  {
+    "file": "Feit/ConductorWidthMonomial.lean",
+    "bytes": 5338,
+    "sha256": "1e04bc4f5a2391717cc801a6e1a02e68013bfa1e62305f08435513de72a6e029"
+  },
+  {
+    "file": "Feit/ConductorWidthMonomialApplication.lean",
+    "bytes": 3322,
+    "sha256": "6f6949516b1b78795f189eb29d3d63c1af5f4f536e0ff41e1d32dae27d8e34d4"
+  },
+  {
+    "file": "Feit/ConductorWidthMonomialCharacterField.lean",
+    "bytes": 1567,
+    "sha256": "5afd051f52050f0f93ea4e4c0040f917eb9be0df4a0bafd4e3e84db53b289a90"
+  },
+  {
+    "file": "Feit/ConductorWidthMonomialCoind.lean",
+    "bytes": 7189,
+    "sha256": "adb8182b8b05377654064293940efaa2eed0fb192b157eba52a7ee7038e58069"
+  },
+  {
+    "file": "Feit/ConductorWidthMonomialConductor.lean",
+    "bytes": 4745,
+    "sha256": "238aea40c6d3179f016d9fa9e528ffc71b78dd0a8eea95d0379857e4974eb685"
+  },
+  {
+    "file": "Feit/ConductorWidthMonomialCRT.lean",
+    "bytes": 3539,
+    "sha256": "be2a9d6f2cfcad26a6ad7031353e67e0f0b3ac5c13f23871ab7b4197ef06062d"
+  },
+  {
+    "file": "Feit/ConductorWidthMonomialDegree.lean",
+    "bytes": 4397,
+    "sha256": "c37825bdb1eb1cc9320a9d8bbaa96e022c84199d42d618a932aae65104a4140b"
+  },
+  {
+    "file": "Feit/ConductorWidthMonomialFactors.lean",
+    "bytes": 3480,
+    "sha256": "5bdf4143da90e2a078b3c955f03484232c04019f9173dbcea1dc0fb83a4d3285"
+  },
+  {
+    "file": "Feit/ConductorWidthMonomialField.lean",
+    "bytes": 2212,
+    "sha256": "360509703fd8ccbf72955a58fc94366854c6ec5e6e71949942a3aa39a3a90965"
+  },
+  {
+    "file": "Feit/ConductorWidthMonomialGauss.lean",
+    "bytes": 4862,
+    "sha256": "10c7bc6cb825d6aa789f20849a1ec79964e429e277320baefb8d93de843fd35e"
+  },
+  {
+    "file": "Feit/ConductorWidthMonomialGroup.lean",
+    "bytes": 4859,
+    "sha256": "04218c2d0f39f9c39a6a3d5319ce68a54fd62f622704fbb24e6e95ae410ac287"
+  },
+  {
+    "file": "Feit/ConductorWidthMonomialInduced.lean",
+    "bytes": 998,
+    "sha256": "ff38a7c0c547b7628d146b76a2e4e6cb7a89cfd7833ec25ab3a7577180749cc1"
+  },
+  {
+    "file": "Feit/ConductorWidthMonomialIrreducible.lean",
+    "bytes": 2843,
+    "sha256": "cda5f0b4577f9daa38047efdfa69def0a10c147ed10fe90d4716a8d4d0b8095a"
+  },
+  {
+    "file": "Feit/ConductorWidthMonomialNormalForm.lean",
+    "bytes": 8252,
+    "sha256": "1980fea71c0296d59faf78411d1c5bea847418f8d25c9d4c11d35031e77dbbf9"
+  },
+  {
+    "file": "Feit/ConductorWidthMonomialPowers.lean",
+    "bytes": 5392,
+    "sha256": "20690f839d6a6f99d414d65bcf4387dd20916a9b18f8ab927deda507baf35f62"
+  },
+  {
+    "file": "Feit/ConductorWidthMonomialPrimeStructure.lean",
+    "bytes": 1812,
+    "sha256": "e838f5ad3ed315506aae0bf0e3714e511a1a1f53e60c03e67b9be5a2c934aaa7"
+  },
+  {
+    "file": "Feit/ConductorWidthMonomialRank.lean",
+    "bytes": 2634,
+    "sha256": "87c084ab742815a27ca5cf07c1311688a46543e867c428883cfd5822db463f89"
+  },
+  {
+    "file": "Feit/ConductorWidthMonomialSigns.lean",
+    "bytes": 5168,
+    "sha256": "1dcad1dab233c3a5be2011b708ba6cd64991974517cf5778d033a97099b233d1"
+  },
+  {
+    "file": "Feit/ConductorWidthMonomialStructure.lean",
+    "bytes": 4252,
+    "sha256": "52b8ca9f62604fc74cfc5db60e72acc5c44466058bc696f6fc72fda171526bd1"
+  },
+  {
+    "file": "Feit/ConductorWidthMonomialTrace.lean",
+    "bytes": 3648,
+    "sha256": "8bffec8ed4532e4e2ad71740d54f041e3e883da90274467c71efbc43f15a15bd"
+  },
+  {
+    "file": "Feit/ConductorWidthMonomialValues.lean",
+    "bytes": 6421,
+    "sha256": "41ae9984be9720dae894c838f11d0f46e0f76c0c23414dc172f3435faf25d17f"
+  },
+  {
+    "file": "Feit/ConductorWidthMultiplicityBalance.lean",
+    "bytes": 2479,
+    "sha256": "9118a034c3aed6b04a7dab80121e11e91515f335613a8453ba3795ae745e8cc4"
+  },
+  {
+    "file": "Feit/ConductorWidthObstruction.lean",
+    "bytes": 3829,
+    "sha256": "f1621a2e9bb3661c8eecd575e8018bed5ce8241827cb454ff914dd0a64f16379"
+  },
+  {
+    "file": "Feit/ConductorWidthOddCyclotomic.lean",
+    "bytes": 1218,
+    "sha256": "785fc992af547bab2b775a6e1bd956804e05ae9368a471d5d05a1e25f857f397"
+  },
+  {
+    "file": "Feit/ConductorWidthOddFinal.lean",
+    "bytes": 3567,
+    "sha256": "434de121c19377228ce395a42e6a491576aa3da11fdc3d0a3af7ad053da80336"
+  },
+  {
+    "file": "Feit/ConductorWidthOddTest.lean",
+    "bytes": 3377,
+    "sha256": "9f98f1d6928562c8c6da6d193b055628d72e648c58782973696a7925061ef7ec"
+  },
+  {
+    "file": "Feit/ConductorWidthOrbitDegree.lean",
+    "bytes": 2023,
+    "sha256": "920ad5e3d230bcb18aceb7988e1db31e3e327dac5a6942ef291b44a964ea5e9b"
+  },
+  {
+    "file": "Feit/ConductorWidthOuterCentralizer.lean",
+    "bytes": 3537,
+    "sha256": "8ff9aad67bf27006967b34486871be34047126a23cfe025739c13e32665b567b"
+  },
+  {
+    "file": "Feit/ConductorWidthOuterNonzero.lean",
+    "bytes": 3170,
+    "sha256": "29189098c1a28bee2a29aba7e20b33846e457a3377a797a7dec45a255d58ccd8"
+  },
+  {
+    "file": "Feit/ConductorWidthPairProducts.lean",
+    "bytes": 2039,
+    "sha256": "a7a0033ba965f5a40e29338b1ef8d53b69d96e6519b7e5911a2f5d0f9bcfd8dd"
+  },
+  {
+    "file": "Feit/ConductorWidthParityAction.lean",
+    "bytes": 3460,
+    "sha256": "9c740c8ce7f05e567dafc85f197bea212d1540e31810db4c4c543a3cb28ab45d"
+  },
+  {
+    "file": "Feit/ConductorWidthParityDet.lean",
+    "bytes": 3291,
+    "sha256": "ea7d8a746dd0d759d2146e34bc7f1eadec53d89f1e9330b64f65b5ebc92e12c1"
+  },
+  {
+    "file": "Feit/ConductorWidthParityLin.lean",
+    "bytes": 4201,
+    "sha256": "19431a1c11fbc75bd8f114c47617d8f467ecd4a6d445cd5ce9ab1a39192c2e7a"
+  },
+  {
+    "file": "Feit/ConductorWidthParityNorm.lean",
+    "bytes": 4964,
+    "sha256": "c0cdc1f8bffdaa55e9ce32405f0412717282cc017080be66d07dcc5a8a1e2875"
+  },
+  {
+    "file": "Feit/ConductorWidthParityRep.lean",
+    "bytes": 3349,
+    "sha256": "7e415665ce1632b8ddf461cdcb363c9fa241378f42f1e8f78014dc2b10ad7381"
+  },
+  {
+    "file": "Feit/ConductorWidthParitySign.lean",
+    "bytes": 4121,
+    "sha256": "b51d83d3201a873379e79d9525a1f396234570bec8b5fe7ddd247940a12b9e18"
+  },
+  {
+    "file": "Feit/ConductorWidthParityTransport.lean",
+    "bytes": 4115,
+    "sha256": "edf0e92550b067cf82042c3d16903aed1f0d9d2a5268c787982bad9a094f7ac7"
+  },
+  {
+    "file": "Feit/ConductorWidthPerturb.lean",
+    "bytes": 3326,
+    "sha256": "cf506f0088cc081681a07a81589da7fb36c3e6492841abf23f2c2a67dee82d2a"
+  },
+  {
+    "file": "Feit/ConductorWidthPrimary.lean",
+    "bytes": 3994,
+    "sha256": "002afa090a5f1f2bbc97fdf4e181bf831b9d716e88a7bb9178f425b16a4edbfd"
+  },
+  {
+    "file": "Feit/ConductorWidthPrimeEigen.lean",
+    "bytes": 2905,
+    "sha256": "490b5e78fda67f787715d5ba2984bfb8530f4a4db0b51ee460cf42dceee64794"
+  },
+  {
+    "file": "Feit/ConductorWidthPrimeSeries.lean",
+    "bytes": 832,
+    "sha256": "5cd4e096f1334ff0b90069b3e3d9f19f060d9f4c55be409348b3b743c496cec9"
+  },
+  {
+    "file": "Feit/ConductorWidthPrimitiveExtension.lean",
+    "bytes": 2637,
+    "sha256": "87e97810326ad6432c23055d42aec77da05632e4384d17fcd211213f69482204"
+  },
+  {
+    "file": "Feit/ConductorWidthPrimitiveFaithful.lean",
+    "bytes": 2555,
+    "sha256": "a4739e37f83acc6c466d2b6fe413d673a3e1696de37961a38cce8706a3e54d6d"
+  },
+  {
+    "file": "Feit/ConductorWidthPrimitiveLemma.lean",
+    "bytes": 3040,
+    "sha256": "f7f3df1d2289c00b40f81c1e50355b2fef4710b23b79db7bb1aaaba86e85a879"
+  },
+  {
+    "file": "Feit/ConductorWidthPrimitiveProduct.lean",
+    "bytes": 3846,
+    "sha256": "3e1faf1a58e0bd8c2ea1403a0f3b90e713ea01844f2110d112811aa5a00e4b71"
+  },
+  {
+    "file": "Feit/ConductorWidthPrimitiveProjection.lean",
+    "bytes": 2199,
+    "sha256": "42646803ebc4bbc152326da20095e734cfcf3dd4a8fb3d780654fbd4c050cb54"
+  },
+  {
+    "file": "Feit/ConductorWidthPrimitiveSpan.lean",
+    "bytes": 2246,
+    "sha256": "45199f7ae8a3f298b92504e3ade3eab4e998cc736f8fcaf10c1c6f8d1400dd92"
+  },
+  {
+    "file": "Feit/ConductorWidthPrimitiveSpanProduct.lean",
+    "bytes": 3510,
+    "sha256": "f0eaec1050b3797ce01808ae81c6157b82b6451cb7631c56270cef2aa4839942"
+  },
+  {
+    "file": "Feit/ConductorWidthPrimitiveSupport.lean",
+    "bytes": 4118,
+    "sha256": "816e070c9989532861c98ea26a4bd92e322350057478970b4bda77890f853166"
+  },
+  {
+    "file": "Feit/ConductorWidthPrimitiveTransport.lean",
+    "bytes": 2340,
+    "sha256": "a30a799abca7fe78b5c7e33f6ec7e7d688182f39ce26abd10c4885d6f10bb699"
+  },
+  {
+    "file": "Feit/ConductorWidthProductCentralizer.lean",
+    "bytes": 1347,
+    "sha256": "316d4fb9a49bbf280afcc9aa6784c2a73033d02fa73372e0739776e1a614e825"
+  },
+  {
+    "file": "Feit/ConductorWidthProductConductor.lean",
+    "bytes": 5039,
+    "sha256": "1d4d7dd8631abb44bfa65b50716a38858629c95a2b16b61b45438214f22b586e"
+  },
+  {
+    "file": "Feit/ConductorWidthProductInduction.lean",
+    "bytes": 4138,
+    "sha256": "4031205388cc968a831ba59ee439847a445dd3d348ff89f4e47d30c0fbfef698"
+  },
+  {
+    "file": "Feit/ConductorWidthProjectorOperator.lean",
+    "bytes": 3281,
+    "sha256": "5ea7973b7be5b3c04326bc54b6cc205a5a79bd15ffa7cf91fa2266ba5547a456"
+  },
+  {
+    "file": "Feit/ConductorWidthQC.lean",
+    "bytes": 12162,
+    "sha256": "273640a357093d427ed3009ca7fd4957c82fab2ddc7bd238279ac43a2577c4a2"
+  },
+  {
+    "file": "Feit/ConductorWidthQuadraticProjectorFieldC.lean",
+    "bytes": 1877,
+    "sha256": "ce0cb5fcaf52281eb156b8295f57697c9e4bfa52d82399b70a1849884db24928"
+  },
+  {
+    "file": "Feit/ConductorWidthQuadraticProjectorGaloisC.lean",
+    "bytes": 3875,
+    "sha256": "88c53fb9c7645607afe9a58d9a4de9047b51a00172ec07ddef13da3ad887e455"
+  },
+  {
+    "file": "Feit/ConductorWidthQuadraticSign.lean",
+    "bytes": 2232,
+    "sha256": "818bbcc5b9598f86c30df2b7709cd5c07b1d43cb6d93524f3709e148e4dd0c43"
+  },
+  {
+    "file": "Feit/ConductorWidthQuasiprimitive.lean",
+    "bytes": 3762,
+    "sha256": "159c500f01ec62040c15108ea173d91ebb62c41778f5773d1fdcd3ff9ba945ee"
+  },
+  {
+    "file": "Feit/ConductorWidthRank.lean",
+    "bytes": 3359,
+    "sha256": "e2006ad59ddc56b2810cb71c73d7beaeb628012e169571d5d359451852b54b43"
+  },
+  {
+    "file": "Feit/ConductorWidthRecover.lean",
+    "bytes": 3025,
+    "sha256": "096c8a01abcb700e03c47a0f2effac892a84cf0027b0e7a3389c49e1fc211333"
+  },
+  {
+    "file": "Feit/ConductorWidthSeries.lean",
+    "bytes": 2744,
+    "sha256": "126d8a1f57d08457da3e93f5d8b8a1f4669aeb862ead2132c1b7097296de8af4"
+  },
+  {
+    "file": "Feit/ConductorWidthSharpArithmetic.lean",
+    "bytes": 2053,
+    "sha256": "1ef715e64a04fc00601677c1ac12998bd43a5d00e6ddc197502ad687e726cb0d"
+  },
+  {
+    "file": "Feit/ConductorWidthSharpConstruction.lean",
+    "bytes": 3114,
+    "sha256": "9e38d92303875b2999c6c5c901d5641d2fe67c94e0e9bc07202f44b0aa01b249"
+  },
+  {
+    "file": "Feit/ConductorWidthSharpPrimes.lean",
+    "bytes": 904,
+    "sha256": "8f135d05061d17502249e52a808621c4e5cc53fea1a6522246d2a08a41bc1dac"
+  },
+  {
+    "file": "Feit/ConductorWidthSign.lean",
+    "bytes": 2463,
+    "sha256": "2c6dcb02c955ba09afce48d33b2549d6cffffd215077089398dce1f5374e6104"
+  },
+  {
+    "file": "Feit/ConductorWidthSignLower.lean",
+    "bytes": 2542,
+    "sha256": "dcf0ce983b2f6f0f7079331d131662cc459c48cb378d8c8852072d88e53d5415"
+  },
+  {
+    "file": "Feit/ConductorWidthSimpleAction.lean",
+    "bytes": 3614,
+    "sha256": "c2039b97b4eb8f858e2577a081e034142b141eb19c4bca592415c6e105afb9c1"
+  },
+  {
+    "file": "Feit/ConductorWidthSimpleFaithful.lean",
+    "bytes": 1432,
+    "sha256": "dd7a1424aa5994904315d7c588379ba23b8bc1613c202a46f428b61f50850833"
+  },
+  {
+    "file": "Feit/ConductorWidthSmallPrimes.lean",
+    "bytes": 4273,
+    "sha256": "b603cf2032264472a3e38376545784ad1b800a5d959a0cbb2d9824a87b0507c2"
+  },
+  {
+    "file": "Feit/ConductorWidthSpace.lean",
+    "bytes": 1758,
+    "sha256": "fbac5945f84f713886260301eba188310c27711e29d11b8e35b87dd3ea347665"
+  },
+  {
+    "file": "Feit/ConductorWidthSplitComplete.lean",
+    "bytes": 4066,
+    "sha256": "ccce61f1e6ce93bc7325fb3896ab4aae2da617e96446e53e9cf3ead6397d26e3"
+  },
+  {
+    "file": "Feit/ConductorWidthSplitNorm.lean",
+    "bytes": 3571,
+    "sha256": "edaf6fc26e544a544d1c7823ede9f58af6eb7c0e26947b03d73fb8c6c78f3f21"
+  },
+  {
+    "file": "Feit/ConductorWidthSquarefreeBasis.lean",
+    "bytes": 2645,
+    "sha256": "f3e620c20b4297833527ded8b93d837ec812904d8f41ae3aaadd6289a01934f9"
+  },
+  {
+    "file": "Feit/ConductorWidthSquareSigns.lean",
+    "bytes": 4736,
+    "sha256": "c6af1e6da48b48e473c50a2451a38a5a6390a24a674f256d5e582de22abafe35"
+  },
+  {
+    "file": "Feit/ConductorWidthSubdirect.lean",
+    "bytes": 4125,
+    "sha256": "48d28b4fb9958f47fb336991afe8ebb0c3ac954a2be03d4606990d7e7b34f50d"
+  },
+  {
+    "file": "Feit/ConductorWidthSubdirectPi.lean",
+    "bytes": 4221,
+    "sha256": "069b9d1c09888c114a63e29e6f6c64ee813aef5564e646ac3fa7ea3ac85eb6f0"
+  },
+  {
+    "file": "Feit/ConductorWidthSubdirectSplit.lean",
+    "bytes": 1295,
+    "sha256": "21fab6649cca398a791361785c8ff1dfe045ec07c8c1be95f494a6cf26916354"
+  },
+  {
+    "file": "Feit/ConductorWidthSupersolvable.lean",
+    "bytes": 2298,
+    "sha256": "85e0f742ca9a1c8a7f76b959f5ae3e278fe6fbeb226b69f899630b623506768a"
+  },
+  {
+    "file": "Feit/ConductorWidthSurvey.lean",
+    "bytes": 2355,
+    "sha256": "28ef255bf8d42e5167962ed24f614d7f10a252ee80d9082a4d80e79b6beb1607"
+  },
+  {
+    "file": "Feit/ConductorWidthSurveyUnitary.lean",
+    "bytes": 2409,
+    "sha256": "38ceb3c6d7ed805e750c46c8dab1b8b6e5ae9e0eadd5b61efb25b7bb36a2a4f1"
+  },
+  {
+    "file": "Feit/ConductorWidthSympExists.lean",
+    "bytes": 4955,
+    "sha256": "713db22c737ef3787de24592bba9c2bc8bbe47e189474cf9670babc00331dcd9"
+  },
+  {
+    "file": "Feit/ConductorWidthSympGaloisC.lean",
+    "bytes": 5282,
+    "sha256": "7df28b40250e73ab94000545bf77f88c747604130d7fa6ced4bca0e1b2441c56"
+  },
+  {
+    "file": "Feit/ConductorWidthSympMagnitude.lean",
+    "bytes": 2722,
+    "sha256": "36738391c92918355f77b762c3c7f64178ab60c499cb0441973068ee3eacde9c"
+  },
+  {
+    "file": "Feit/ConductorWidthSympNorm.lean",
+    "bytes": 3375,
+    "sha256": "ae105a1c143944d66025c62e47e07a927d60262674caba7924f5781dddd36012"
+  },
+  {
+    "file": "Feit/ConductorWidthSympOuterRep.lean",
+    "bytes": 2816,
+    "sha256": "72a76de834c606d068fe05200259ab0748aefd7f75dbd12228cffc57bfee3c3f"
+  },
+  {
+    "file": "Feit/ConductorWidthTensorEigen.lean",
+    "bytes": 4875,
+    "sha256": "b7ab707cc150312ae2ae1743c3a5561c0410bad378f57bebf8428c08c327a50c"
+  },
+  {
+    "file": "Feit/ConductorWidthTensorFactors.lean",
+    "bytes": 2709,
+    "sha256": "b211144a724536010d76a48bbdd900a659b2ec11eb2fad41a1890c50888afa02"
+  },
+  {
+    "file": "Feit/ConductorWidthTensorFaithful.lean",
+    "bytes": 3277,
+    "sha256": "814297e647a1d64ae65a0789fd18fcc6ad6c665bbc51b18aa2f2c2c88cf7215f"
+  },
+  {
+    "file": "Feit/ConductorWidthTensorKernel.lean",
+    "bytes": 3834,
+    "sha256": "e3445867dab6010fdd3fd345c152acf8e6c8cc093a2dda5854a351eb49d7dec7"
+  },
+  {
+    "file": "Feit/ConductorWidthTensorSpectrum.lean",
+    "bytes": 2868,
+    "sha256": "2e0e165674a1d5e3a55216ec06b1d80f5035938e218bc03e817157ab8c8eef3f"
+  },
+  {
+    "file": "Feit/ConductorWidthThielAction.lean",
+    "bytes": 5353,
+    "sha256": "0cdc3502bb8d1fe832f410bc2fd0c3bf3bd173c5c32adc88e9fd941ecc5910bc"
+  },
+  {
+    "file": "Feit/ConductorWidthThielAddChar.lean",
+    "bytes": 1302,
+    "sha256": "440395d2d265ab1a25cbb8f67c4210a9e89e1305dfb77dcd3736bcfe5c4d32cc"
+  },
+  {
+    "file": "Feit/ConductorWidthThielCoordinates.lean",
+    "bytes": 3230,
+    "sha256": "a1eaca28563a80795a4ba6891420af1c7047dc929f1f99b40cb2b061a70eb1f3"
+  },
+  {
+    "file": "Feit/ConductorWidthThielCRT.lean",
+    "bytes": 3713,
+    "sha256": "961940c44b92ecca27b0a0795030ff00dc471685d1f10a776eee6846c2d14efe"
+  },
+  {
+    "file": "Feit/ConductorWidthThielDifference.lean",
+    "bytes": 5888,
+    "sha256": "1e150ee56240c2aefed9842e9b5723eb540225416ff623a243e1aefeda54aded"
+  },
+  {
+    "file": "Feit/ConductorWidthThielDual.lean",
+    "bytes": 1746,
+    "sha256": "0d7b4cce84734febfd1dda1c48f4408197d77a4b7950b0adb4b4d21297a27672"
+  },
+  {
+    "file": "Feit/ConductorWidthThielField.lean",
+    "bytes": 3647,
+    "sha256": "7a418601711574aaa66cae82ff38a9e6f5a472bc4ad1b72f10b90e12953b3e2b"
+  },
+  {
+    "file": "Feit/ConductorWidthThielFinal.lean",
+    "bytes": 1944,
+    "sha256": "6e9e98733f1dae39994b1961defe0e2f118951d935a4d9fcfb546c583d50d217"
+  },
+  {
+    "file": "Feit/ConductorWidthThielForms.lean",
+    "bytes": 4477,
+    "sha256": "4e665027a56846c47cacc25a442f28f7ed5aa6b84e388039eb3ab329357a0032"
+  },
+  {
+    "file": "Feit/ConductorWidthThielFourier.lean",
+    "bytes": 3880,
+    "sha256": "d17f6e55f2ca73778cfc120ccb8862831226fe6addcf58b126473adddc3c862d"
+  },
+  {
+    "file": "Feit/ConductorWidthThielGalois.lean",
+    "bytes": 1166,
+    "sha256": "2a1f489a389b56d1c930c7994af61d60a6bbfbb287ace43b4c9485ca62182f2f"
+  },
+  {
+    "file": "Feit/ConductorWidthThielGroup.lean",
+    "bytes": 2967,
+    "sha256": "4adc62b0c04a2e00f2b7c9f0f3ec6ab2d150559afae8516dd226ee01a40b3b33"
+  },
+  {
+    "file": "Feit/ConductorWidthThielImage.lean",
+    "bytes": 3929,
+    "sha256": "057bcf2fdb9bdf071d14f966fe40de48fce7886af9ffaeaaed703e6678764473"
+  },
+  {
+    "file": "Feit/ConductorWidthThielLocalSigns.lean",
+    "bytes": 4863,
+    "sha256": "e4ee4a91986fd9adb3d79bf51600990f4174cc74dbed53b6f9d45968ae504b09"
+  },
+  {
+    "file": "Feit/ConductorWidthThielLower.lean",
+    "bytes": 2180,
+    "sha256": "bdbd6e76eba7dfcae1c0b9ad329dc064e34b9c58c6a0581481336d6878a3509c"
+  },
+  {
+    "file": "Feit/ConductorWidthThielProduct.lean",
+    "bytes": 2647,
+    "sha256": "b5e77641645b908a55567d75749c94429dee82bf5ce446c606f46b408477ecd1"
+  },
+  {
+    "file": "Feit/ConductorWidthThielRoots.lean",
+    "bytes": 2540,
+    "sha256": "66db8b42e37e7f4391ed82e4266370d60338cd91d259f309a061c113f6e6cf28"
+  },
+  {
+    "file": "Feit/ConductorWidthThielTrace.lean",
+    "bytes": 3160,
+    "sha256": "b84fd8a43d994d1ebe4e192750cc981d0c2a79b3a565a3704a5729a1c7d06c06"
+  },
+  {
+    "file": "Feit/ConductorWidthThielUpper.lean",
+    "bytes": 3276,
+    "sha256": "b68906860b616212801f589fe00cd954c6d5f21850a185d6446eed218627dc18"
+  },
+  {
+    "file": "Feit/ConductorWidthThielValues.lean",
+    "bytes": 3689,
+    "sha256": "37e480b57367110d310b06331e771d8af3f7ae6c37bb627e1fb6b654d65d4c54"
+  },
+  {
+    "file": "Feit/ConductorWidthThreshold.lean",
+    "bytes": 3093,
+    "sha256": "c9e5fd1bfe9fdf3ebbbe7dd73470eaef93183259bfa2165a49990da769080da3"
+  },
+  {
+    "file": "Feit/ConductorWidthThresholdConfig.lean",
+    "bytes": 2252,
+    "sha256": "99e138c4279b7fbd0d6d5a3c4da6f6f9bf43032bbd7c89b100c9c3da08e98361"
+  },
+  {
+    "file": "Feit/ConductorWidthThresholdField.lean",
+    "bytes": 1074,
+    "sha256": "6bfc276318d29accdbaa453eaef45ebe3441ef730463aeecb563dc2b4a912626"
+  },
+  {
+    "file": "Feit/ConductorWidthThresholdMissed.lean",
+    "bytes": 5799,
+    "sha256": "e0b2d1760d781ba99ff47deef168a1d3758bd3f70d67af8f1c09388b2388fe0d"
+  },
+  {
+    "file": "Feit/ConductorWidthTrace.lean",
+    "bytes": 2548,
+    "sha256": "083f52066e93f09a147f9f9b7c0164c2e2ce0aee9a553da3895a05b6b56732c9"
+  },
+  {
+    "file": "Feit/ConductorWidthTraceAssembly.lean",
+    "bytes": 4588,
+    "sha256": "f70925c0d2848f11cfd85fff7a09b9ae4f9d89809b32eda09846826b5cf47157"
+  },
+  {
+    "file": "Feit/ConductorWidthTraceCode.lean",
+    "bytes": 4999,
+    "sha256": "03ec2614d61e2b3e7c2e746b27e662e653a8692ea6b39bb1f838cc6d957e8321"
+  },
+  {
+    "file": "Feit/ConductorWidthTraceCyclic.lean",
+    "bytes": 1689,
+    "sha256": "b5cb68665db1d621b7b3838a33ec091ff0be4ff1e5c7a45f761c94d82a62a1c2"
+  },
+  {
+    "file": "Feit/ConductorWidthTraceDim.lean",
+    "bytes": 3063,
+    "sha256": "147f21088ad9cb1dc215a684e169ef8f5be0916d3b2d1849733f3abddc4d2969"
+  },
+  {
+    "file": "Feit/ConductorWidthTraceField.lean",
+    "bytes": 3678,
+    "sha256": "08450d7a67c65c66ec6c5a06dbab9533b010ada37200676bd87fc3cb98919a22"
+  },
+  {
+    "file": "Feit/ConductorWidthTraceFourier.lean",
+    "bytes": 2498,
+    "sha256": "288275706d5d88357018a74e30ba53d22f1d831e8d17173d9f275ca7b9d220c7"
+  },
+  {
+    "file": "Feit/ConductorWidthTraceGeneration.lean",
+    "bytes": 3792,
+    "sha256": "d9064c2b7fc33c49627d2472137fcd5e1053edab530766bf6e3644cddd56ca2c"
+  },
+  {
+    "file": "Feit/ConductorWidthTraceSupport.lean",
+    "bytes": 1665,
+    "sha256": "cf3248c757349e36a432b684faf71f41236b32fbc536c3c86969cd0a5bc14f46"
+  },
+  {
+    "file": "Feit/ConductorWidthTraceUniversal.lean",
+    "bytes": 1084,
+    "sha256": "c68ad87cb91ffeda0765a926217beccbb5dde89219577aa1065b852733a4e235"
+  },
+  {
+    "file": "Feit/ConductorWidthTraceV.lean",
+    "bytes": 2269,
+    "sha256": "c6d3792074a0801ca4a6041c60a77be1dbcd26265f4aa01269183d615e82b760"
+  },
+  {
+    "file": "Feit/ConductorWidthUnitaryAnisotropic.lean",
+    "bytes": 2150,
+    "sha256": "c96bdaba9babdb5817b21fa04f4e3720eeb7ca222dd2a53709b0d84ba9853736"
+  },
+  {
+    "file": "Feit/ConductorWidthUnitaryCanonC.lean",
+    "bytes": 3644,
+    "sha256": "90d12c40cd438d1830d2e2ceb90b9b43f91fe9b6ddc5a5b008e639cedacce9e5"
+  },
+  {
+    "file": "Feit/ConductorWidthUnitaryCanonChar.lean",
+    "bytes": 4025,
+    "sha256": "c7b7f4e23c7df7c6aa75e53e822c14fbc634b3e2de0aabcf648a4d25062ff034"
+  },
+  {
+    "file": "Feit/ConductorWidthUnitaryCanonDet.lean",
+    "bytes": 6876,
+    "sha256": "fb3bd2881ae522f67c8f17fd22bdb64f27dc97213e58fa51d8ee682715a96082"
+  },
+  {
+    "file": "Feit/ConductorWidthUnitaryCBlocks.lean",
+    "bytes": 4933,
+    "sha256": "3c3b63bae1b5da18b95cb36f93fbfe0606ab8d41657b13d2960d98e7b9f60202"
+  },
+  {
+    "file": "Feit/ConductorWidthUnitaryCentral.lean",
+    "bytes": 5208,
+    "sha256": "2a546f081d35393d4f015b6a386eafff05875c51fc1f0adac1271044ddf29e8d"
+  },
+  {
+    "file": "Feit/ConductorWidthUnitaryCentralAny.lean",
+    "bytes": 4005,
+    "sha256": "6db7d0d7e4e6b4326091c387affa3dcbe66ff1e546ecff08cf574191e68ae301"
+  },
+  {
+    "file": "Feit/ConductorWidthUnitaryCentralNormalizer.lean",
+    "bytes": 2995,
+    "sha256": "8ee69104791067298a58ee1b24d8855b662b923b8bacde139b6dde7c7e04238d"
+  },
+  {
+    "file": "Feit/ConductorWidthUnitaryCentralTorus.lean",
+    "bytes": 2613,
+    "sha256": "76e01deed02e44a857c8e8c1723a1c273dd3b24073196e10370d2934c49196b7"
+  },
+  {
+    "file": "Feit/ConductorWidthUnitaryChart.lean",
+    "bytes": 3423,
+    "sha256": "614ac0eb5db87e6faf05f2eb4382e634a287077704feac8ba332b75cf911a67b"
+  },
+  {
+    "file": "Feit/ConductorWidthUnitaryCode.lean",
+    "bytes": 5137,
+    "sha256": "a38deed140c90276416631435e8d9113e3f6eb86224cd17446372c31e27a856c"
+  },
+  {
+    "file": "Feit/ConductorWidthUnitaryCodeInputs.lean",
+    "bytes": 1790,
+    "sha256": "5d1f101e564b06627105323071710021a2477c69c1ac04c9f30555039a2f14c3"
+  },
+  {
+    "file": "Feit/ConductorWidthUnitaryCShape.lean",
+    "bytes": 2217,
+    "sha256": "3bb0251410b4f4f28f618f87598d390a97304128838d044dcab8fae7bb0a1f93"
+  },
+  {
+    "file": "Feit/ConductorWidthUnitaryDetSplit.lean",
+    "bytes": 2764,
+    "sha256": "4f74459adf69db73800dd12a8fc077c8ecf3833f73ef5b80b3dc2849634f0014"
+  },
+  {
+    "file": "Feit/ConductorWidthUnitaryDistinct.lean",
+    "bytes": 1762,
+    "sha256": "1f7538fa4693ba5613b4ff859bbc7b07fd9220d73c761eb7778b20bd0ea04250"
+  },
+  {
+    "file": "Feit/ConductorWidthUnitaryEntryB.lean",
+    "bytes": 1287,
+    "sha256": "9040f70ad4a5292ae12e313cc3e7b61f38d6f3f4d6e91f8b9af85388afc5ef36"
+  },
+  {
+    "file": "Feit/ConductorWidthUnitaryEtaC.lean",
+    "bytes": 4668,
+    "sha256": "f94d38f56ddd24d9be9b31d7139b32e44e617a43c247058abaa8b53b59dd509c"
+  },
+  {
+    "file": "Feit/ConductorWidthUnitaryEtaSmall.lean",
+    "bytes": 1118,
+    "sha256": "fd63331937eed2bebd9ddfccc464a7428393b1e3c695e4bac8c7812c3dbb29aa"
+  },
+  {
+    "file": "Feit/ConductorWidthUnitaryEtaValues.lean",
+    "bytes": 2305,
+    "sha256": "a6de26b52ffb1451702ff9dcdbc6be741d0abbe1a0e81b6388bf2493182cb1dc"
+  },
+  {
+    "file": "Feit/ConductorWidthUnitaryExtraction.lean",
+    "bytes": 4608,
+    "sha256": "52643407c1dfc1cfc9330eed543f8eea5a3db2fef965c895d26af1fb0169d76c"
+  },
+  {
+    "file": "Feit/ConductorWidthUnitaryGauss.lean",
+    "bytes": 3261,
+    "sha256": "5905a2a95648a7c05b2564db5df3d4b2c99d44914bc3226244ba2d4043b25a86"
+  },
+  {
+    "file": "Feit/ConductorWidthUnitaryGroup.lean",
+    "bytes": 4323,
+    "sha256": "e8aa513f3cbcb0030957bb2846dc3a286cb80fb655c0e4723e312da382082721"
+  },
+  {
+    "file": "Feit/ConductorWidthUnitaryHEmbed.lean",
+    "bytes": 4669,
+    "sha256": "8fc8bc8ba770ac0c64efa0e26e1596b4c371dcfbaa415292807a6aeaba307b2d"
+  },
+  {
+    "file": "Feit/ConductorWidthUnitaryHGroup.lean",
+    "bytes": 4255,
+    "sha256": "5c3efc1b444334e64e2f7798f4b7323bdfb7657afd81ff24fcbe45aae327ed65"
+  },
+  {
+    "file": "Feit/ConductorWidthUnitaryHMatrix.lean",
+    "bytes": 6354,
+    "sha256": "839e011f2d5beb88ec952f5a3011f663438db1fec4f1ab7c7ee0ce319cacdee5"
+  },
+  {
+    "file": "Feit/ConductorWidthUnitaryIrrProd.lean",
+    "bytes": 3145,
+    "sha256": "2eb94f5fe0735dd32f4d32d845050631c55aaafb1fa7bf63f972d7b44734d5e9"
+  },
+  {
+    "file": "Feit/ConductorWidthUnitaryIsotropic.lean",
+    "bytes": 4496,
+    "sha256": "4fb87ae496d0f45f97d1616fc91de403321b2177bb0e600dccf5e13acc828c8d"
+  },
+  {
+    "file": "Feit/ConductorWidthUnitaryKappaFacts.lean",
+    "bytes": 2442,
+    "sha256": "b396727f3c3c26bbe13555f9f336be60b3515c6e2ebf078bc726d1b187d82e6c"
+  },
+  {
+    "file": "Feit/ConductorWidthUnitaryKappaIrred.lean",
+    "bytes": 2427,
+    "sha256": "fe052157b9066d8c3b06c69e46d84c25950d32b2c36c8b4f3fd58a89ba4de5e3"
+  },
+  {
+    "file": "Feit/ConductorWidthUnitaryKappaOuter.lean",
+    "bytes": 3567,
+    "sha256": "8cd896942259cf0e834bbffa16a356326490c51689e42f47cb06b204a87ff693"
+  },
+  {
+    "file": "Feit/ConductorWidthUnitaryKappaSpace.lean",
+    "bytes": 3460,
+    "sha256": "d0292332b82a490bac7249546b03f1d5ef112a6a8dae43a39fc1e7e56356082e"
+  },
+  {
+    "file": "Feit/ConductorWidthUnitaryKappaTrace.lean",
+    "bytes": 3099,
+    "sha256": "e01f5d4b3f62ccf74bf1812e9d8fdc18a707cef5803b7914e5f2b1f388f3a582"
+  },
+  {
+    "file": "Feit/ConductorWidthUnitaryLemma.lean",
+    "bytes": 2329,
+    "sha256": "617d2ea601faa0d04e9fba152b20d3d7e31f06a389fa0814ffc39601f673faa1"
+  },
+  {
+    "file": "Feit/ConductorWidthUnitaryMoves.lean",
+    "bytes": 3513,
+    "sha256": "f62263accfffe9cb8f5c814044a17b5d9feb9ce7fd931e688dcb56b3185b5f96"
+  },
+  {
+    "file": "Feit/ConductorWidthUnitaryNormalGeneration.lean",
+    "bytes": 5136,
+    "sha256": "a421c9748edb37dd1347082eb0fad72284a92d30a3e29d7411c46fc748bc7d36"
+  },
+  {
+    "file": "Feit/ConductorWidthUnitaryOuter.lean",
+    "bytes": 2562,
+    "sha256": "58c0559cf9e2dc57565c94931911cea65a2b87267d2d86442e1b6cb6cd39ddb3"
+  },
+  {
+    "file": "Feit/ConductorWidthUnitaryOuterBase.lean",
+    "bytes": 2679,
+    "sha256": "eca9863661c67b00baf0a9fd06ff1534b54dcf71c36202e5dade072b4df4d7b5"
+  },
+  {
+    "file": "Feit/ConductorWidthUnitaryOuterInl.lean",
+    "bytes": 940,
+    "sha256": "7c0b67d395ee909eda8ca0d0e0a319267ff98b85ce76c2510ac5c4551d95eae6"
+  },
+  {
+    "file": "Feit/ConductorWidthUnitaryOuterNonzero.lean",
+    "bytes": 1077,
+    "sha256": "473f65cad400819f8238a337555eea652e90119d7efadf287b6a261be1084106"
+  },
+  {
+    "file": "Feit/ConductorWidthUnitaryPointFaithful.lean",
+    "bytes": 5008,
+    "sha256": "2485cf3c02a1b77dd3e9116f991180d7e2809bb8918fcb0f9898d97afcc34814"
+  },
+  {
+    "file": "Feit/ConductorWidthUnitaryPointLines.lean",
+    "bytes": 2491,
+    "sha256": "ce44bde1cc65dd6e9efc64f1e8b3a6b6f449ccf7e4f372df2b8afff550c0e05b"
+  },
+  {
+    "file": "Feit/ConductorWidthUnitaryPoints.lean",
+    "bytes": 5956,
+    "sha256": "8b9d36230fb4776e846613e644330448532e6c68b98bd4cc14195e19298cf387"
+  },
+  {
+    "file": "Feit/ConductorWidthUnitaryPointStab.lean",
+    "bytes": 2350,
+    "sha256": "9efea2b4bc17b5bddd90056bbdcd521bafc9068bdd05a7f813838f0289d7acfa"
+  },
+  {
+    "file": "Feit/ConductorWidthUnitaryPointTransitive.lean",
+    "bytes": 4207,
+    "sha256": "51a9b4a04cf4dab608bed4c7297c807c64c045d3c0b273a650611b072d1e9326"
+  },
+  {
+    "file": "Feit/ConductorWidthUnitaryPrimitive.lean",
+    "bytes": 1503,
+    "sha256": "5967992e439d1e219c6a9f2de2902fca170d781396f7e2ce8c38521f825be6c2"
+  },
+  {
+    "file": "Feit/ConductorWidthUnitaryReflection.lean",
+    "bytes": 5044,
+    "sha256": "e51bff875909fd98a9d45da6143ba37e719f56a358198b5f3b4fc1f1be912914"
+  },
+  {
+    "file": "Feit/ConductorWidthUnitaryRestriction.lean",
+    "bytes": 4876,
+    "sha256": "93a76038aee77f9c079a09daae06e161b97acbc9cca52e3595b6f1b009d26e52"
+  },
+  {
+    "file": "Feit/ConductorWidthUnitaryRestrictRational.lean",
+    "bytes": 2162,
+    "sha256": "f684747cbb4c99b852ff0b01b12081ee4c6ed9d50ca35dd592d5b4ae4c513279"
+  },
+  {
+    "file": "Feit/ConductorWidthUnitaryRestrictUnique.lean",
+    "bytes": 3780,
+    "sha256": "b11d4458e38c717b607f4c0dca1e25fa85ab2ea7ff73d39390e06fdc657b0819"
+  },
+  {
+    "file": "Feit/ConductorWidthUnitaryReverse.lean",
+    "bytes": 3776,
+    "sha256": "0c358707ccf3d3d76d51fcf5ff8f2de45a44386c34db44bc58ccf25d5eab439a"
+  },
+  {
+    "file": "Feit/ConductorWidthUnitaryReverseEquiv.lean",
+    "bytes": 4015,
+    "sha256": "e6b1c74f9adfa0b93ff0f9b8c9a1cf214104a2d13c4916c33cf8e35db9bf62b2"
+  },
+  {
+    "file": "Feit/ConductorWidthUnitaryRoot.lean",
+    "bytes": 2617,
+    "sha256": "6c06f2805a314098b7a4260af892a5b668151ce3864b42365879a53ae570f8cd"
+  },
+  {
+    "file": "Feit/ConductorWidthUnitaryRootConsequences.lean",
+    "bytes": 1705,
+    "sha256": "a9825edd4adbe98ba98dea02100934b07d304c95cc088d9cab6782a51bcf66c5"
+  },
+  {
+    "file": "Feit/ConductorWidthUnitaryRootH.lean",
+    "bytes": 2679,
+    "sha256": "44dd0d9e5ff2c322b98d4b1397a7f75aa6ecb49756b3fea8829e1c782eaa0a19"
+  },
+  {
+    "file": "Feit/ConductorWidthUnitaryRootOrbit.lean",
+    "bytes": 3067,
+    "sha256": "cd620871b90b6f023b54bd466ebc7a1386473e0cbf549d3249aa22c71a13b1b4"
+  },
+  {
+    "file": "Feit/ConductorWidthUnitaryRootWeyl.lean",
+    "bytes": 2709,
+    "sha256": "dcbdc23ecab27d4461773b62e8986d8102e71e08a7999981e83b4e651393f685"
+  },
+  {
+    "file": "Feit/ConductorWidthUnitaryScalar.lean",
+    "bytes": 2335,
+    "sha256": "372251beb80af099d1bcac5ac97bf5c5c1b01cb9088e76b758f2372add148ef9"
+  },
+  {
+    "file": "Feit/ConductorWidthUnitarySimple.lean",
+    "bytes": 1662,
+    "sha256": "c25936c3909e56b3dda7cdb092a74f7ca3b1905b215e6e1cfe55b7f71e8b7a2c"
+  },
+  {
+    "file": "Feit/ConductorWidthUnitarySmall.lean",
+    "bytes": 2717,
+    "sha256": "6bf695b88a9e7b3b8b702db169b2f7d9c6297670b0b6574850b2fab67df72f19"
+  },
+  {
+    "file": "Feit/ConductorWidthUnitarySmallCanonical.lean",
+    "bytes": 2377,
+    "sha256": "04bb1b969f459ad9c946b6ac54410a3714d481de348e82c948bb08378b94962e"
+  },
+  {
+    "file": "Feit/ConductorWidthUnitarySmallCharacter.lean",
+    "bytes": 3131,
+    "sha256": "1167e02b31adf95cdff3804c566cc239612862155847b65db0c9c54bfcb5db74"
+  },
+  {
+    "file": "Feit/ConductorWidthUnitarySmallFacts.lean",
+    "bytes": 2337,
+    "sha256": "0ef59141843f6f90c88e4d3b6c80464785a06992e92980c6d145c9ac1026553a"
+  },
+  {
+    "file": "Feit/ConductorWidthUnitarySmallOccurrence.lean",
+    "bytes": 6401,
+    "sha256": "ef520d4b09bd7d27b88a2fe4ff355d34b0c72e158c6f86799ad3b2ff93ea8518"
+  },
+  {
+    "file": "Feit/ConductorWidthUnitaryStabilizer.lean",
+    "bytes": 3098,
+    "sha256": "10f9d3ea0a129069765cd1c63e35c3849092055f518fe19e245096e6b81ad717"
+  },
+  {
+    "file": "Feit/ConductorWidthUnitarySylow.lean",
+    "bytes": 1488,
+    "sha256": "57b8e81c76fbdcf5e25f85b6f008a7d12e54ff18cef9ad4e81c3930c6b4181e9"
+  },
+  {
+    "file": "Feit/ConductorWidthUnitaryTrace.lean",
+    "bytes": 5661,
+    "sha256": "6f22bb22793249ab49721cd4de17633e64d1cad74590a293e894ae74f44372c0"
+  },
+  {
+    "file": "Feit/ConductorWidthUnitaryTransitive.lean",
+    "bytes": 3550,
+    "sha256": "7e6a0c1491fea96d515244fc88c46f9d83d0b2b8863a2673851d2af2a52d0b26"
+  },
+  {
+    "file": "Feit/ConductorWidthUnitaryVIso.lean",
+    "bytes": 2705,
+    "sha256": "ed3c5f4c023723fc64cfcf21728683dbd1a320495f925365989f1f7443c66acc"
+  },
+  {
+    "file": "Feit/ConductorWidthUnitaryVNorm.lean",
+    "bytes": 3545,
+    "sha256": "13628fea66086e60c150db7e5617686e6f91c84e1c500f3e4d19231102f915e9"
+  },
+  {
+    "file": "Feit/ConductorWidthUnitaryVOrbit.lean",
+    "bytes": 4697,
+    "sha256": "1516507585ac86d1a9a44d351dfb74593dd14a86126a981f688a41bd1e55347a"
+  },
+  {
+    "file": "Feit/ConductorWidthUnitaryWNorm.lean",
+    "bytes": 1765,
+    "sha256": "d53d6ae7bd5e3d9334ae1d834ddb2e390da2b746b99ea3abfb4aee3b9bd3b966"
+  },
+  {
+    "file": "Feit/ConductorWidthWeilAction.lean",
+    "bytes": 3436,
+    "sha256": "cc67c122a7f8a4054066668814f4230bbe26ef3bab9e49700ac5d9138ac29fa4"
+  },
+  {
+    "file": "Feit/ConductorWidthWeilBalance.lean",
+    "bytes": 854,
+    "sha256": "e4f143848cd3681d98266b7b1c1492054c292a941c6dc0f0ab281dae7a1269a8"
+  },
+  {
+    "file": "Feit/ConductorWidthWeilCharacter.lean",
+    "bytes": 6459,
+    "sha256": "0b8138fa6e68ce3bc5d20b2a9eaefa723360fc09bfef3effe8f0d0ecb4967e6b"
+  },
+  {
+    "file": "Feit/ConductorWidthWeilDescent.lean",
+    "bytes": 4561,
+    "sha256": "a4139ea777f5f06dd538b759fb9cf36661653ef7a63c3a1652192e1871fd472e"
+  },
+  {
+    "file": "Feit/ConductorWidthWeilExists.lean",
+    "bytes": 3620,
+    "sha256": "bd018e0e7ac91a4e7b9948d034d51750c34031720a4531d82fd1ac14f5edbe3f"
+  },
+  {
+    "file": "Feit/ConductorWidthWeilForm.lean",
+    "bytes": 5806,
+    "sha256": "2ac4c4e422cf385d058e430966b5b34337b887cc27db5d200c7ee4894cf39e53"
+  },
+  {
+    "file": "Feit/ConductorWidthWeilGalois.lean",
+    "bytes": 2177,
+    "sha256": "cabfbe031d92a01279695702985c2ea9576b14fd0d936297e49793f783c18cff"
+  },
+  {
+    "file": "Feit/ConductorWidthWeilHeisenberg.lean",
+    "bytes": 5423,
+    "sha256": "a9ac76d0eb6771eca0b463d2a86894a6cb8e43d5f21466e6785a6fbe81ba2cca"
+  },
+  {
+    "file": "Feit/ConductorWidthWeilLinear.lean",
+    "bytes": 2549,
+    "sha256": "6a504020d8b708c3d9e50e49c8c2654aa3a7ba8e6680d2b12e5d012c5b0a1b3e"
+  },
+  {
+    "file": "Feit/ConductorWidthWeilMagnitude.lean",
+    "bytes": 3149,
+    "sha256": "5b1ac1e157239af170ee69ce35f5eeb10d373360050f144cc03167f395826a41"
+  },
+  {
+    "file": "Feit/ConductorWidthWeilOuter.lean",
+    "bytes": 6466,
+    "sha256": "ce1048fed4440184824fed1bfb00e746644c4844b528b0e285404c85172c1e8c"
+  },
+  {
+    "file": "Feit/ConductorWidthWeilOuterScalar.lean",
+    "bytes": 2798,
+    "sha256": "83de478f2fc42be6a5979aa8966ab040723967059f650611ab982c63c5463295"
+  },
+  {
+    "file": "Feit/ConductorWidthWeilOuterSimilitude.lean",
+    "bytes": 1173,
+    "sha256": "e797f90e9aec0acce7759324bf5a483258214ee3b6465e75c1dcc5b89e3e0b3b"
+  },
+  {
+    "file": "Feit/ConductorWidthWeilOuterSymp.lean",
+    "bytes": 2417,
+    "sha256": "3662acdf6dd0f431b1dc82d7426ebc1ee1ebcf1e070ecda6b3fc6ef7a60c4fd2"
+  },
+  {
+    "file": "Feit/ConductorWidthWeilParityGaloisC.lean",
+    "bytes": 3159,
+    "sha256": "b171271b07a89c532daf09b73a3b5a626cff5ece1614f11202d23ebde0054f52"
+  },
+  {
+    "file": "Feit/ConductorWidthWeilRational.lean",
+    "bytes": 2381,
+    "sha256": "e0ca98f4b92860eb5189bc72fbe68392fa03bff8d1ad369ab1d67b1bdd661900"
+  },
+  {
+    "file": "Feit/ConductorWidthWeilSimilitude.lean",
+    "bytes": 4390,
+    "sha256": "ba1fa06f33b265c4d1cebdf28ad1c07300b077fe921642bc08ba23995bead3bb"
+  },
+  {
+    "file": "Feit/ConductorWidthWeilSymplectic.lean",
+    "bytes": 3852,
+    "sha256": "ade2b031afd1a5d952715caadfae435c36f4a1b5d41705558e5b837e1d56ca0c"
+  },
+  {
+    "file": "Feit/ConductorWidthWeilSympSimilitude.lean",
+    "bytes": 3238,
+    "sha256": "d8b3cb14324f8d5075055c9daea35b9d27f39646fde0109e9c0e242f74be214d"
+  },
+  {
+    "file": "Feit/ConductorWidthWeilUnique.lean",
+    "bytes": 4895,
+    "sha256": "d57bcfb342dd3c1ccb0513cfa09f516027789f130bf0c870f36c04f5c8895d8e"
+  },
+  {
+    "file": "Feit/ConductorWidthWeylBasis.lean",
+    "bytes": 2246,
+    "sha256": "8038480bb0a875c9ef79c3e3bc75d1509597fdfa0ef1a6153d4b7d8cce7b91d5"
+  },
+  {
+    "file": "Feit/ConductorWidthWeylFixed.lean",
+    "bytes": 2948,
+    "sha256": "c33388ff8b5d173e4f7e8d2ea5ad5bcd1b4bcee22812a0b1c9d75ffeb2a55d11"
+  },
+  {
+    "file": "Feit/ConjectureEConductor.lean",
+    "bytes": 2457,
+    "sha256": "61b9d504cd413ac9f8c0426c3338d64fb2cd27ff34cdce02a4d6dcc955981920"
+  },
+  {
+    "file": "Feit/ConjectureEWitness.lean",
+    "bytes": 2090,
+    "sha256": "208ec3c9aca5b021bd369ac7fbe7be7f51d1055a1c1a9b7f87cdb64bd0dfe63c"
+  },
+  {
+    "file": "Feit/ConjugationImageTransport.lean",
+    "bytes": 1906,
+    "sha256": "80a511f40ca30316afc7133d3a60e4742d487806f66c7026e51b3b293fac2d57"
+  },
+  {
+    "file": "Feit/CorrectedGraphUnipotentR6.lean",
+    "bytes": 4926,
+    "sha256": "6f2002ed3c1a87d94f1b1cd6466c75b0746531fa9da9a7e6b1e746d5640a2860"
+  },
+  {
+    "file": "Feit/CyclicCharacterRestriction.lean",
+    "bytes": 2547,
+    "sha256": "d5a8da76a7eceefffd096b56d1a294ce9151bd65a1a042420c5ca397435138ee"
+  },
+  {
+    "file": "Feit/CyclicComplexPairingR3.lean",
+    "bytes": 4699,
+    "sha256": "3b5b1fa440bb982685a856f9b7491d5a94910e3b090739781d138b4e9761792e"
+  },
+  {
+    "file": "Feit/CyclicExtensionCharacters.lean",
+    "bytes": 2148,
+    "sha256": "d27b9e570fb9cfd895f3a10ff49d3bbe9d6ae655341f98022533ee5f1605604f"
+  },
+  {
+    "file": "Feit/CyclicExtensionDifference.lean",
+    "bytes": 5443,
+    "sha256": "3f624d1bc67bffffb671bd2e89822e15550fdad4601c0a70e4b0bda1572007a5"
+  },
+  {
+    "file": "Feit/CyclicExtensionTorsor.lean",
+    "bytes": 4174,
+    "sha256": "90495e1063270e0860aa73afa6c4893adbb82d213780228ed2a9ed37f10825ea"
+  },
+  {
+    "file": "Feit/CyclicInertiaAnnihilatorR3.lean",
+    "bytes": 3590,
+    "sha256": "384fd4f96c39bad468488f3384c154441a97e16ce6738460309fee088427ea0c"
+  },
+  {
+    "file": "Feit/CyclicIrreducibleExtension.lean",
+    "bytes": 5809,
+    "sha256": "7e63e2de25f4d60c7864a9b52078fbadb479f479b82a4aa195f9a3fbaa194741"
+  },
+  {
+    "file": "Feit/CyclicIrreducibleExtensionScalar.lean",
+    "bytes": 5208,
+    "sha256": "b63d5941da956e976655f7bdd68b6e298948413f4fc4e3cb136488c3cc8866bd"
+  },
+  {
+    "file": "Feit/CyclicLineCoordinates.lean",
+    "bytes": 3090,
+    "sha256": "2625eac8f919c8efb53a570555fd7cc54e11a8e2a58cc97312c4ae0b356edf91"
+  },
+  {
+    "file": "Feit/CyclicLineSylowRestriction.lean",
+    "bytes": 2781,
+    "sha256": "4a0ee82425ad002db3319c3725ffc9f9ad54e8c9bff3e0d43bd0b9f801588029"
+  },
+  {
+    "file": "Feit/CyclicNormCommonReturn.lean",
+    "bytes": 3645,
+    "sha256": "f81b0251e9dbf559e8c949b30d402eff61070e5faa74bc5c6e353fa786e1c833"
+  },
+  {
+    "file": "Feit/CyclicNormExtensionReturns.lean",
+    "bytes": 5035,
+    "sha256": "569bb2d4b731fdc2b38ff6e41bf0e274dc692827be050c869d3f788ffa4990ea"
+  },
+  {
+    "file": "Feit/CyclicNormGaloisRestriction.lean",
+    "bytes": 4018,
+    "sha256": "dfe8bb72fe4d437a0cb8d8e5799c2ecbdf80c4c30897ea787804cd110c61663b"
+  },
+  {
+    "file": "Feit/CyclicOrdinaryRestrictionR3.lean",
+    "bytes": 5909,
+    "sha256": "152e3dc7803200354b17e7747fdc278b3c07dbd5e8d24797bdf23877d2bf67c1"
+  },
+  {
+    "file": "Feit/CyclicOrdinarySelfTwistsR3.lean",
+    "bytes": 4762,
+    "sha256": "6e5c1d1572a074a80f2f175d3aa690257c3996e128c67684674ec0a97297ad69"
+  },
+  {
+    "file": "Feit/CyclicQuotientActionExtension.lean",
+    "bytes": 7722,
+    "sha256": "7bf25439330b1e62e38ac19820a4b6faaf55e20ddda8bc549d2793c9a1f041f5"
+  },
+  {
+    "file": "Feit/CyclicRestrictionCountsR4.lean",
+    "bytes": 2927,
+    "sha256": "4b29953878bff07a7c3ff3755cba0b5cf9938f1c71459ecf683417e9408122ec"
+  },
+  {
+    "file": "Feit/CyclicSelfTwistCardinalityR3.lean",
+    "bytes": 3720,
+    "sha256": "5326d4dcfedc1923153abe499db0fb34b5def2d74277e32e83787a110380e1e3"
+  },
+  {
+    "file": "Feit/CyclotomicCharacterMatrixReturn.lean",
+    "bytes": 6346,
+    "sha256": "a3f62c285eee006ba204d80c473ce1c220d2b84cff5913963e2de7549186066c"
+  },
+  {
+    "file": "Feit/CyclotomicClosure.lean",
+    "bytes": 8367,
+    "sha256": "44e33aa7eb5f32d520fdfca7df34d083d536e12e6fc516fed4b562ab423d6979"
+  },
+  {
+    "file": "Feit/CyclotomicClosureRootExclusion.lean",
+    "bytes": 3743,
+    "sha256": "b3e30b2650cd075fc9ea0886e29777b8bee8e7b3e36c313b661bab9476f9d58d"
+  },
+  {
+    "file": "Feit/CyclotomicConjugation.lean",
+    "bytes": 1143,
+    "sha256": "e87023ef523f1c47a5ddf5632d42bd583729463413beadd5bb2f5a23bd549f1c"
+  },
+  {
+    "file": "Feit/CyclotomicGalois.lean",
+    "bytes": 5828,
+    "sha256": "f339d872d396a12cfd1439fee20ec619e71b075d58e186006d8170ac4e7add5e"
+  },
+  {
+    "file": "Feit/CyclotomicGaloisIrreducibility.lean",
+    "bytes": 5769,
+    "sha256": "b4cb432b6e297c3844f7c9c8d061b5ee34430e8353ff820074c30c66262ed492"
+  },
+  {
+    "file": "Feit/CyclotomicLinearCharacter.lean",
+    "bytes": 2610,
+    "sha256": "b0ab64c3f6544d066b682da54f52717d5d2a3174d5abdfeccd20c2f02b2d8dcc"
+  },
+  {
+    "file": "Feit/CyclotomicMatchedConstructor.lean",
+    "bytes": 2844,
+    "sha256": "97f27dc7ee4390ce335a0714f19137ea81bc188668011263353deac167621ec9"
+  },
+  {
+    "file": "Feit/CyclotomicMatchedPairs.lean",
+    "bytes": 15973,
+    "sha256": "d8c28cff4f6cff9477f88a2f5ffbb2b047e2d512edc6f3b750dad87dc499565c"
+  },
+  {
+    "file": "Feit/CyclotomicPrimaryAction.lean",
+    "bytes": 4145,
+    "sha256": "2a38dd27dc0fc314c9d480303fb05b80b2fcdb6bc893f55d8740a79b482a17b6"
+  },
+  {
+    "file": "Feit/CyclotomicPrimaryActionCompatibility.lean",
+    "bytes": 3519,
+    "sha256": "bb16eafb74bc37301902457a598a55c329add76824d7231f836c36573918eb25"
+  },
+  {
+    "file": "Feit/CyclotomicRootExclusion.lean",
+    "bytes": 2672,
+    "sha256": "d6fce9a4808cd4698886de47c0117dc531a1390074e601d7c53a10f52a826b29"
+  },
+  {
+    "file": "Feit/DescendedTraceCharacterTransportR2.lean",
+    "bytes": 6178,
+    "sha256": "93c1630e2196f90b34014432e25bca4a90414d0df2e7db1920277bdc60eaa4ab"
+  },
+  {
+    "file": "Feit/DeterminantRestrictionCountsR4.lean",
+    "bytes": 8848,
+    "sha256": "b516b4bf39cf4ab6cc0538fd8d17d052963d62dee6ea080deb30ba5b0c3c33f3"
+  },
+  {
+    "file": "Feit/DeterminantScalarTorusR5.lean",
+    "bytes": 6459,
+    "sha256": "719c7b2e27a6de3708934bf3ba6c4b11777ff7bde7f753b9b0c718e3879e8c7e"
+  },
+  {
+    "file": "Feit/DivisorTorusPairingR4.lean",
+    "bytes": 5375,
+    "sha256": "b4d4c978f175b4118d730af6dd9bd28bb41e1efdde76abf5040f5472e5b84c09"
+  },
+  {
+    "file": "Feit/ElementOrders.lean",
+    "bytes": 2499,
+    "sha256": "1a143bc725c83e6fe344e3da8f8bee8e24d156317fbc219026da168dd854611c"
+  },
+  {
+    "file": "Feit/EmbeddedHeisenbergInductionR3.lean",
+    "bytes": 5812,
+    "sha256": "6c463c6bf7be78a337719304be158977c14aaea9479908659f5d14a78f06eaad"
+  },
+  {
+    "file": "Feit/EmbeddedPairAutomorphismsR3.lean",
+    "bytes": 2630,
+    "sha256": "743742fdb5481d1c810cbf04cd2d428a1925685aa998d64b1d6e1a1e53244a4e"
+  },
+  {
+    "file": "Feit/ExtensionGaloisActions.lean",
+    "bytes": 4940,
+    "sha256": "58e71aa13b95e245c578600af5faae3d2ed0e814ff9d7d6cc77d2a9402f8d497"
+  },
+  {
+    "file": "Feit/ExtensionGaloisCocycle.lean",
+    "bytes": 4524,
+    "sha256": "c2a5fb559577f6113277c35775c01488d79d7a87699e90adb4799f2a51112411"
+  },
+  {
+    "file": "Feit/ExtensionGaloisCocycleAction.lean",
+    "bytes": 2950,
+    "sha256": "e0073d903a0a13e9824c64cf69ed7ff5229155a75157713631712b66ffe5e50b"
+  },
+  {
+    "file": "Feit/ExtensionReturnHom.lean",
+    "bytes": 5891,
+    "sha256": "05e8013a8b81755005fd2d227368ac35be2ff6beb6425df8aff6e95f03fa44fb"
+  },
+  {
+    "file": "Feit/ExternalTensor.lean",
+    "bytes": 5552,
+    "sha256": "e1cab5e1b30d96a57c91abad104cfa55036f0c8d194f35b77b3eacfd46970355"
+  },
+  {
+    "file": "Feit/FiniteAdditiveCharacterFieldR2.lean",
+    "bytes": 7275,
+    "sha256": "58f745053df563e5959d118b2d7ef16a4a8b9175104f86dd47a2488b1720b0ba"
+  },
+  {
+    "file": "Feit/FiniteCharacterOrbitSeparationR3.lean",
+    "bytes": 5365,
+    "sha256": "8a2c03b8f3feed2c3ee3bc50268124a7c44dbabdeaee21bb3e0fa8f72ad0e905"
+  },
+  {
+    "file": "Feit/FiniteClassicalLangStatementR6.lean",
+    "bytes": 2746,
+    "sha256": "2c570128927e8cff558ff8b9f3c11f9166b7ed167cf1e6e634d75ea01c2fb91a"
+  },
+  {
+    "file": "Feit/FiniteCyclicCarrier.lean",
+    "bytes": 6037,
+    "sha256": "2effeb419a9d8c445aa37a9336ab192553fc901e23d268d92d1831e109d83b27"
+  },
+  {
+    "file": "Feit/FiniteCyclicCarrierField.lean",
+    "bytes": 3626,
+    "sha256": "25c3fb70cd636c9a0d2a7f042073dc9b05f9df282b5ead516a75c30a4579c879"
+  },
+  {
+    "file": "Feit/FiniteCyclicCarrierGeometry.lean",
+    "bytes": 3571,
+    "sha256": "1983ded6a3829c665e640b2e13dd190d72e36275603ca9862a5a3ec6cc7abca4"
+  },
+  {
+    "file": "Feit/FiniteCyclicCarrierReturn.lean",
+    "bytes": 4150,
+    "sha256": "ab432b9bda778fcb68ade3d15fe45625b9886c94915f36fa80694859f74642b4"
+  },
+  {
+    "file": "Feit/FiniteCyclicCentralCharacter.lean",
+    "bytes": 4257,
+    "sha256": "e20ef49b01666c77957fd5f0e6ce263f130df995debdf039be7f3399f721bd9f"
+  },
+  {
+    "file": "Feit/FiniteCyclicMatching.lean",
+    "bytes": 7421,
+    "sha256": "1d6dd1782f63466429e309f40a32654b4fc7990323dd7992e9167693a1972770"
+  },
+  {
+    "file": "Feit/FiniteCyclicPowerKernelR6.lean",
+    "bytes": 3941,
+    "sha256": "0b2ce6e970b9f1e3c7d42867b7e49f33f0cbeba9b4e5ff1337ce3f44012efd72"
+  },
+  {
+    "file": "Feit/FiniteCyclicVerification.lean",
+    "bytes": 7195,
+    "sha256": "efd0e43d4fc32cf862c33d230c2786d7f6f00ea371d0391eac1c2e1e64d5b0d4"
+  },
+  {
+    "file": "Feit/FiniteCyclotomicExponentTests.lean",
+    "bytes": 5239,
+    "sha256": "bef90c22ae8f4f018fd0e5eb541573f7ad6cc1956da8965428cb746a75dff01a"
+  },
+  {
+    "file": "Feit/FiniteDualOrbitPowersR3.lean",
+    "bytes": 7989,
+    "sha256": "899141f37c44ae501212eafcbd60ac28cbe2d1294fce494d68feff674230ca45"
+  },
+  {
+    "file": "Feit/FiniteFieldAutomorphismRestrictionR3.lean",
+    "bytes": 2520,
+    "sha256": "934d0c3dc84423ddd695a936006fe334b5c532994973f37d072d9f791e3ac190"
+  },
+  {
+    "file": "Feit/FiniteFieldFixedMatricesR3.lean",
+    "bytes": 5835,
+    "sha256": "d82cb45cf3dbaf6bd51cbd649740920fc366a85aa85be048afc1675c86a4d840"
+  },
+  {
+    "file": "Feit/FiniteFieldFrobeniusCayleyR2.lean",
+    "bytes": 6425,
+    "sha256": "09bbb6153de4035a63cf7195cd4eb0fe4339e80819d48e75b590a7aa19881fa0"
+  },
+  {
+    "file": "Feit/FiniteFieldPowerIndexR3.lean",
+    "bytes": 2517,
+    "sha256": "316a9e58fc3621e623bd59fd012b5636b780652d707cbfc9088f482b41d0fa1c"
+  },
+  {
+    "file": "Feit/FiniteFrobeniusPowerTransformR3.lean",
+    "bytes": 5785,
+    "sha256": "06d9c1ea6f448d1254ace39753009a805468dfff1dad539b3bb469e02afc90a6"
+  },
+  {
+    "file": "Feit/FiniteFunctionBasisBaseChangeR3.lean",
+    "bytes": 3803,
+    "sha256": "a03672525c34a7bf66c1d54e69477adf9b83df4a81d3b1423b5d6aa3d42daf36"
+  },
+  {
+    "file": "Feit/FiniteGreenAlphabetR3.lean",
+    "bytes": 6110,
+    "sha256": "5ce3620cdc774f23ddccd119a80cb3dc4b4d00dbd79ac634dade92795baa67f6"
+  },
+  {
+    "file": "Feit/FiniteGreenMatrixValuesR3.lean",
+    "bytes": 3619,
+    "sha256": "cc6c78c46507144bfcc4754600b48cb3db37c6d3f4438cc5c00fe6b7b95bd461"
+  },
+  {
+    "file": "Feit/FiniteGreenNumeratorBoundsR3.lean",
+    "bytes": 3815,
+    "sha256": "831318bdf29a51abd170b40dc3dfc2ef3b05fb4126f61f1e075074ffeeeda995"
+  },
+  {
+    "file": "Feit/FiniteGreenNumeratorVectorsR3.lean",
+    "bytes": 1731,
+    "sha256": "e77c683f535a612a6816001344e90930803458ef6bc4baa1462a6c69ff865e72"
+  },
+  {
+    "file": "Feit/FiniteGreenValueCoordinatesR3.lean",
+    "bytes": 3656,
+    "sha256": "25ac09a6a57d39faa154b55e30839e0e34d49fbe173aacc73f1367167030d3dd"
+  },
+  {
+    "file": "Feit/FiniteHeisenbergCharacterR2.lean",
+    "bytes": 5869,
+    "sha256": "0b37798a734b88b9cad802c41754e6a22b2bd539bcdfee1c47ba1877aba53a51"
+  },
+  {
+    "file": "Feit/FiniteHeisenbergDomainTransportR2.lean",
+    "bytes": 6899,
+    "sha256": "444133babcdf978eb973720885a0641782e9f751f920c178fa714a08958b6419"
+  },
+  {
+    "file": "Feit/FiniteHeisenbergInductionR3.lean",
+    "bytes": 4280,
+    "sha256": "25b3907f134e01d8bc741723ec4206c071f3f44b8571745e81b47e1adec10d03"
+  },
+  {
+    "file": "Feit/FiniteHeisenbergIsomorphismR3.lean",
+    "bytes": 6658,
+    "sha256": "b506d4f30bbc4eca2c46a5d40b359469a7e9b2ea99617a7dc0c9c189612be3f4"
+  },
+  {
+    "file": "Feit/FiniteHeisenbergValuesR2.lean",
+    "bytes": 7351,
+    "sha256": "44a0de2dc7ca54f4765cfe28375bf5ecb0802e78203b2423a1570c4e65fc4382"
+  },
+  {
+    "file": "Feit/FiniteHomogeneousSymmetricR3.lean",
+    "bytes": 5405,
+    "sha256": "2953d7bc4d3590efaa1ec94c6d5fbbc85754f56353ddd9f1f8bfb261b1ca666d"
+  },
+  {
+    "file": "Feit/FiniteIndexInductionEquiv.lean",
+    "bytes": 1064,
+    "sha256": "7912a22b6ade79b44c737df475604ae13c37e0d3d5c75b717024ecf575ded848"
+  },
+  {
+    "file": "Feit/FiniteInductionPairingR3.lean",
+    "bytes": 2839,
+    "sha256": "74f5e5371b8734bda6d66b73ee89c06646289c38a40f0987d52125c5c0f1c5f1"
+  },
+  {
+    "file": "Feit/FiniteInvolutionSeparatingWeightsR6.lean",
+    "bytes": 3188,
+    "sha256": "f0876e9f90d1fd89da320344369614d8fd443919424c7c8595aa1dd1a32eb92a"
+  },
+  {
+    "file": "Feit/FiniteJacobiTrudiR3.lean",
+    "bytes": 5197,
+    "sha256": "1cfa22c1203bf7d895b4294c678af442c1d73b29db4440a2d2da12b146e89309"
+  },
+  {
+    "file": "Feit/FiniteMatrixEigenKernelFrobeniusR3.lean",
+    "bytes": 1624,
+    "sha256": "7feff3c35ddbbc2fb6c9dd57521a3eb4c2ddcab7b6d12040a281f20965d7ca7b"
+  },
+  {
+    "file": "Feit/FiniteMatrixPrimaryExhaustionR3.lean",
+    "bytes": 4578,
+    "sha256": "1a594d336b990a009844e08f67f9a48a241699ac97f1ac3210d422e733f3fe7a"
+  },
+  {
+    "file": "Feit/FiniteMatrixPrimaryOrbitsR3.lean",
+    "bytes": 4491,
+    "sha256": "1ccb6ee40d495fd8053d550e2bb5856735b17ba9b67887d840e8d5b865d7929a"
+  },
+  {
+    "file": "Feit/FiniteNewtonDeterminantR3.lean",
+    "bytes": 6365,
+    "sha256": "c9058b185b04921e710a0afe7fc4b2e5d157fcb1a06bbebc70c3391057c2f642"
+  },
+  {
+    "file": "Feit/FinitePointPartitionInjectionR6.lean",
+    "bytes": 2399,
+    "sha256": "0e051ab0fb82089fc71237f3df4b8cd274963ed2f3343dc41c5b121a641cf718"
+  },
+  {
+    "file": "Feit/FinitePointPartitionLabelsR6.lean",
+    "bytes": 5325,
+    "sha256": "8c59b794212cb5137910a4fff81a84fb50c4bada30f046d416b087fe1b1f13bf"
+  },
+  {
+    "file": "Feit/FinitePrimaryBasisIndicesR3.lean",
+    "bytes": 4038,
+    "sha256": "f3cc72ced0e1c09eb90327bb56c0f9208bac78dc41c6eb2f94eb86294bbfb394"
+  },
+  {
+    "file": "Feit/FinitePrimaryShapeCoordinatesR3.lean",
+    "bytes": 5381,
+    "sha256": "c50a6b4816b83fa3ad8a61146379fd56fffbc5e672c80272af238dd0c17d9975"
+  },
+  {
+    "file": "Feit/FiniteProductFunctionBasisR3.lean",
+    "bytes": 4376,
+    "sha256": "a8bd39a73b94bde8a843f0c01f4eaf836639598f9afb0991f4fd14a09a1d1db4"
+  },
+  {
+    "file": "Feit/FiniteQuotientBalancedWeightsR6.lean",
+    "bytes": 2111,
+    "sha256": "a0eec5cffec25b331e11b46d9c49f6408802e20afd82aa4a2aa487ea586ddf24"
+  },
+  {
+    "file": "Feit/FiniteScalarFrobeniusOrbitsR3.lean",
+    "bytes": 5166,
+    "sha256": "17e301717aef3d5bd3cc9c09fb917b5f21a627d0d83091c3fa7ece139518f264"
+  },
+  {
+    "file": "Feit/FiniteSchurHomogeneityR3.lean",
+    "bytes": 3257,
+    "sha256": "9b68cd25b9f367a98356d7b21993d4ae401576ffc0f450f4c143099cfc43823c"
+  },
+  {
+    "file": "Feit/FiniteSchurPaddingR3.lean",
+    "bytes": 1963,
+    "sha256": "38138a0d8175a10145907ecaa68ea36a05f541b67217587bcd0d307ae4205ce0"
+  },
+  {
+    "file": "Feit/FiniteSourceTwoColourTorusR6.lean",
+    "bytes": 11584,
+    "sha256": "33f933e698f8b5b458a4697e85d5303e76285a13b98e082d1f4329e64cc8cfab"
+  },
+  {
+    "file": "Feit/FiniteSupportFiberSumR3.lean",
+    "bytes": 2436,
+    "sha256": "df2a98805d666e70b8dd9de05865c12e22f0e2bbe549a8f9e59327be1e3e8c95"
+  },
+  {
+    "file": "Feit/FiniteTensorDecomposition.lean",
+    "bytes": 5834,
+    "sha256": "ae2307a1f48795efed546c52b46ae7ef897f21487d3e73d474adc05162c74c55"
+  },
+  {
+    "file": "Feit/FiniteTorusCharacterFourierR3.lean",
+    "bytes": 8960,
+    "sha256": "aaf3a551ea9f31c6353a487e498a169523a7954536f1fa7a15b851288b8f35b5"
+  },
+  {
+    "file": "Feit/FiniteTorusCommonLevelOrbitsR3.lean",
+    "bytes": 7101,
+    "sha256": "09de689f6210274afff4738f7244025050cc2f64f8e1a476d3a1681d2255e5c9"
+  },
+  {
+    "file": "Feit/FiniteTorusDeterminantActionR5.lean",
+    "bytes": 4863,
+    "sha256": "324d223d23a6c2bef38f250d70de53c2dd08535b830ac096dbb193aa17d6837b"
+  },
+  {
+    "file": "Feit/FiniteTorusDeterminantLabelsR5.lean",
+    "bytes": 5520,
+    "sha256": "d12748e13a68b7bf8d33342d5e35723931274a51dedb968e2bf8264506481a42"
+  },
+  {
+    "file": "Feit/FiniteTorusDeterminantOrbitsR5.lean",
+    "bytes": 7214,
+    "sha256": "1b6f11a5250f016de843d7fb75ac22dbb9cae357d10080cba7db9bf96473adfb"
+  },
+  {
+    "file": "Feit/FiniteTorusDivisorOrbitsR3.lean",
+    "bytes": 3933,
+    "sha256": "687bb093a00fbcf8e8ec6c46a46b278068fa5c4f1712c2fb366c4bcab6639176"
+  },
+  {
+    "file": "Feit/FiniteTorusDualLabelsR3.lean",
+    "bytes": 5036,
+    "sha256": "5a9747c4a5c36bba9b856395b06f3aac68c756a1f97c491757116a70376d41a5"
+  },
+  {
+    "file": "Feit/FiniteTorusDualOrbitsR3.lean",
+    "bytes": 5452,
+    "sha256": "a3294e0315d4f7bb328beddaaac2968e9851009a26815baab047b924144854e1"
+  },
+  {
+    "file": "Feit/FiniteTorusMinimalCharacterR3.lean",
+    "bytes": 4463,
+    "sha256": "049fdfb8c5034b59f89cbe3c98b631af570697414585e924b9e46a3eada73a90"
+  },
+  {
+    "file": "Feit/FiniteTorusNormOrbitsR3.lean",
+    "bytes": 5842,
+    "sha256": "a0160647816c8326a257f3757295f8714164558a58299165e8cacec3894ce813"
+  },
+  {
+    "file": "Feit/FiniteTorusNormR3.lean",
+    "bytes": 4033,
+    "sha256": "c8e27dc493246bdf67194e6ff9b76487dc16c86bd823e5b53124f6fe21dbf86f"
+  },
+  {
+    "file": "Feit/FiniteTorusNormTowerR3.lean",
+    "bytes": 2582,
+    "sha256": "0be3707848c25a6df2d0777fa5cf38704a0e48870a177ff1a12783ee8686fdad"
+  },
+  {
+    "file": "Feit/FiniteUnitaryEigenKernelProfilesR3.lean",
+    "bytes": 2477,
+    "sha256": "efb02830362f17b4e4ac5d1ae4cf6e53f71aaac0cd803d3fd97db5e22373c200"
+  },
+  {
+    "file": "Feit/FiniteUnitaryFixedMatricesR3.lean",
+    "bytes": 6536,
+    "sha256": "4f37d48057e833f41c4c56fe99fbc8bf8bfc060ec612907e91225ca2b450e6f0"
+  },
+  {
+    "file": "Feit/FullProjectiveCentralizerR6.lean",
+    "bytes": 5054,
+    "sha256": "86729a8335eec62857cd46d805510b530c1a60b89db239cb685030584c002d6e"
+  },
+  {
+    "file": "Feit/FullProjectiveCentralizerTransportR6.lean",
+    "bytes": 1713,
+    "sha256": "60628fc67828bbc8c688a7d2fa465b6de702e02e2e8e48b0b508e5b24833adb5"
+  },
+  {
+    "file": "Feit/GaloisCompositum.lean",
+    "bytes": 6275,
+    "sha256": "1882f8082c0820695d2b806fff0d103a06151d6d272dc953ba9815d17bc39bc4"
+  },
+  {
+    "file": "Feit/GaloisInduction.lean",
+    "bytes": 10542,
+    "sha256": "563cce3142a910789d009903aff55c8c0c8c8bb2a89a3821d729f8e8219baa87"
+  },
+  {
+    "file": "Feit/GaloisStabilizers.lean",
+    "bytes": 3654,
+    "sha256": "071eba171c3a15a9debbafa2804807a21148064a4adce1ae469f5bb6039ed022"
+  },
+  {
+    "file": "Feit/GeneralizedEigenNilpotentR3.lean",
+    "bytes": 3468,
+    "sha256": "0b95bdb313f94918ff3777ae4f53f72a2f5fdc003c332905fbf09b181e32a71a"
+  },
+  {
+    "file": "Feit/GeneralLinearBlockDeterminantR6.lean",
+    "bytes": 2906,
+    "sha256": "719bae16e9eab28b8f43c727086eb79b6756b8fcbe341dc362ffce68a03ee407"
+  },
+  {
+    "file": "Feit/GeneralLinearCocharacterPointsR6.lean",
+    "bytes": 4114,
+    "sha256": "506156dd1dee59b3956b2f6840ca5987cd9636792b222f54acb0fda397b349a0"
+  },
+  {
+    "file": "Feit/GeneralLinearCorrectedGraphR6.lean",
+    "bytes": 5322,
+    "sha256": "db3ebebe1609fcd293381a444e37cab98c4caa754c16404f59645460874536e1"
+  },
+  {
+    "file": "Feit/GeneralLinearWeightBlocksR6.lean",
+    "bytes": 6592,
+    "sha256": "44f3d1a50210ddcd2274eea39ada0b238cefbc3388c1d4e1de0ac535e06e9b9c"
+  },
+  {
+    "file": "Feit/GeneralLinearWeightCentralizerR6.lean",
+    "bytes": 3953,
+    "sha256": "514923a5df7ed42d225ead291382fa26a5d6c35becc7dd75d36830f9e46add7f"
+  },
+  {
+    "file": "Feit/GradedIsotypicTraceR2.lean",
+    "bytes": 9030,
+    "sha256": "18dd71c1432882665afab0aa72239d81ba8f702f7252f2b9aa27aff55b21a077"
+  },
+  {
+    "file": "Feit/GradedMatrixDatumActionR3.lean",
+    "bytes": 4962,
+    "sha256": "3b870c9a97d418cb037a5081e8b4783809a41c24e9aeda41e9d83116e048f3c6"
+  },
+  {
+    "file": "Feit/GradedMatrixDatumFrobeniusR3.lean",
+    "bytes": 2255,
+    "sha256": "1d710615cbe7fcb6a8d5e857f59a27bed9bd7ce695386360c05cd4292d4fbce0"
+  },
+  {
+    "file": "Feit/GradedMatrixDatumGraphR3.lean",
+    "bytes": 3156,
+    "sha256": "7449e0bbd90b7e180af1d5365644b197526c39dccf0d8008fa4432c381020271"
+  },
+  {
+    "file": "Feit/GroupAlgebraRepresentation.lean",
+    "bytes": 3498,
+    "sha256": "2f48fd8214a1f84115365dbc214cd9e87ca3dfd364a021e26f2efddecd5639e5"
+  },
+  {
+    "file": "Feit/HallLittlewoodFractionR3.lean",
+    "bytes": 7017,
+    "sha256": "36edb3868077f49433f3862e37b09b8721ca56636ba9185245afce9a798ffcfe"
+  },
+  {
+    "file": "Feit/HallLittlewoodHomogeneityR3.lean",
+    "bytes": 2740,
+    "sha256": "1ff12e2a3e9eca737f4b89d3d794d7fe522f083e0ceadaf9927736f41fb3d77e"
+  },
+  {
+    "file": "Feit/HallLittlewoodIntegralBasisInputR3.lean",
+    "bytes": 5630,
+    "sha256": "c5cf3884691cb481a6916d083e08ea4137ff6d35c52f25ee767872ec2d26d8a9"
+  },
+  {
+    "file": "Feit/HallLittlewoodPolynomialNumeratorR3.lean",
+    "bytes": 5383,
+    "sha256": "95e41718e74a30e7d79fe0fd2ce249411fe6e7e3659a4ad2cb948b98da5d9059"
+  },
+  {
+    "file": "Feit/HermitianIsometryGroupEquivR3.lean",
+    "bytes": 2861,
+    "sha256": "73edc77744a2ec980cb8104a8d9dca9deed151876c8259ecba732e00d7d78343"
+  },
+  {
+    "file": "Feit/HomogeneousPolynomialDivisionR3.lean",
+    "bytes": 2032,
+    "sha256": "9d0b8c1fcdcfb3e43666055018d16cc8b12f49d323a18c5c0f8b90779b581c00"
+  },
+  {
+    "file": "Feit/HomogeneousQuotient.lean",
+    "bytes": 6133,
+    "sha256": "7a6bc0248a29951a0f540f5e08317c71fb947183bdd27a9babbc26e882b51a9a"
+  },
+  {
+    "file": "Feit/InducedRepresentation.lean",
+    "bytes": 7684,
+    "sha256": "ceabb32587fed04d5be910b2c2fb11fc002e15091db9637e1c28465f618b161e"
+  },
+  {
+    "file": "Feit/Induction.lean",
+    "bytes": 3757,
+    "sha256": "e12a603335a1aa899bb896194723f21569199ed7ea3c1985ac9374a91828d22e"
+  },
+  {
+    "file": "Feit/InductionConstituents.lean",
+    "bytes": 8241,
+    "sha256": "c478927516df7ecc1e3782dab8ebd3220bff19077de2213d979205f9b2107059"
+  },
+  {
+    "file": "Feit/InductionIrreducibility.lean",
+    "bytes": 10096,
+    "sha256": "ab002e343ee3e04bd1b0bf0d229616a4a0afd50233f3f9fc82ac7ada99a551e7"
+  },
+  {
+    "file": "Feit/InductionScalarTwist.lean",
+    "bytes": 3020,
+    "sha256": "0c31120577762e5a8f550254e98aba03b472c9efab59b6adf139b5317521e6c6"
+  },
+  {
+    "file": "Feit/InductionTransport.lean",
+    "bytes": 2112,
+    "sha256": "87d4822a7311d3944dca28b3a59d6bd60221e5fd8d3ebccf5cf7f7e04b6be6de"
+  },
+  {
+    "file": "Feit/InnerTwistFixedCoordinatesR6.lean",
+    "bytes": 3670,
+    "sha256": "05b8896a983469d3e51ab23b09c25ea62a4078ef89635b0c74f91905d5674e82"
+  },
+  {
+    "file": "Feit/IntegerWeightCocharacterLaurentR3.lean",
+    "bytes": 5330,
+    "sha256": "6c560bfa6ea0cd23e5df2d63c2e2ae9a0d3c9c1373221cfaedcee86fa5eb95b4"
+  },
+  {
+    "file": "Feit/IntegerWeightCocharacterR3.lean",
+    "bytes": 5315,
+    "sha256": "127bbaafabcc37e0bb416102075845a2d99ccfacd0d7ae6d9331e9408a65615f"
+  },
+  {
+    "file": "Feit/IntegralReduction.lean",
+    "bytes": 6236,
+    "sha256": "98085fec0aea3e4393a91da11ee30d5a3fe5bae886fd40db8681c4f7ed489628"
+  },
+  {
+    "file": "Feit/IntegralRepresentationScalarExtension.lean",
+    "bytes": 2510,
+    "sha256": "ea6b37534493a70d7b7e72197e895387042deb3f31c402eb910b69128bca8556"
+  },
+  {
+    "file": "Feit/InvariantCharacterIntertwiners.lean",
+    "bytes": 4918,
+    "sha256": "30943319f16d3fc810d845a3d6bbe684b762cf1003cbeb3a42794a54a350bfaa"
+  },
+  {
+    "file": "Feit/InvariantLinearConstituentR2.lean",
+    "bytes": 5486,
+    "sha256": "1346934eadcbf9eecfccfac41c1ca85f783636e56d954c0d080135a1dd21227a"
+  },
+  {
+    "file": "Feit/InvariantProjectiveCocycle.lean",
+    "bytes": 4599,
+    "sha256": "1629204aaeb76087db44b1ed1e90c95656a9cb833bdc41bc4f82da92dfe8af29"
+  },
+  {
+    "file": "Feit/InvariantProjectiveFactor.lean",
+    "bytes": 4555,
+    "sha256": "6b8c9d53f19c1739b702de1cf6b773d3c4dc127ba1fbdf09999432b84c9367ab"
+  },
+  {
+    "file": "Feit/InvariantProjectiveOperators.lean",
+    "bytes": 4574,
+    "sha256": "20cf5c634aa4e752f47c0a8d24bda30c62034ebf48e369ed4ecc1bad8bcf6e36"
+  },
+  {
+    "file": "Feit/IrrGaloisActions.lean",
+    "bytes": 4164,
+    "sha256": "840deba30293e9b7c434c0b7510c5cc953ce07a316860c5ad65c15e281f2eecb"
+  },
+  {
+    "file": "Feit/IsotypicCharacter.lean",
+    "bytes": 5452,
+    "sha256": "1de2982aa4994db2c41b7a66eff5e9022dae9ba758f62a29e1a0dbe504d9bf15"
+  },
+  {
+    "file": "Feit/IsotypicCharacterProjectorR2.lean",
+    "bytes": 9469,
+    "sha256": "62dd56e30b285a2099cb50a4cb042b01a88f5c9dd0aabdb13eedf16a21dc21cf"
+  },
+  {
+    "file": "Feit/IsotypicEvaluation.lean",
+    "bytes": 12987,
+    "sha256": "c8bf6dd308fc50ba45e1d3b67823189636f40f03e9e8d3051ac79cd36dc80cc1"
+  },
+  {
+    "file": "Feit/IsotypicMultiplicity.lean",
+    "bytes": 1903,
+    "sha256": "89e4e25f1f82a95fe03970d484ff3a363b26d50f9912e714a41af5b97c1e3a69"
+  },
+  {
+    "file": "Feit/IsotypicStabilizerTraceR2.lean",
+    "bytes": 12920,
+    "sha256": "992e40b90fe02f5ef5f0112b9fc1d8c84e4b9cd66bbc037dcc7ebf046b249a09"
+  },
+  {
+    "file": "Feit/JordanKernelMultiplicityR3.lean",
+    "bytes": 2784,
+    "sha256": "bf408f2498002333bf95000ad6317d792d04541e37d7f6a6557fd0245117fe8a"
+  },
+  {
+    "file": "Feit/JordanStringHermitianReindexR3.lean",
+    "bytes": 4643,
+    "sha256": "38b9dc0b64535d5c5e697a8f793df68c94a3ca99db87fdba5cb650f042b2067b"
+  },
+  {
+    "file": "Feit/JordanStringLinearCharactersR3.lean",
+    "bytes": 3506,
+    "sha256": "266ef14d6e46aa9199c92f3f3b8f43d327e4b5a30516f6c3050dca9b5b085537"
+  },
+  {
+    "file": "Feit/JordanStringMatricesR2.lean",
+    "bytes": 5389,
+    "sha256": "f82e281b64f40de7b2da54bedefc4a57124150edada2f5c48e564338d16ea603"
+  },
+  {
+    "file": "Feit/JordanStringMatrixReindexR3.lean",
+    "bytes": 4598,
+    "sha256": "ec3e29342d7e6d63b1cb8b72655c33f4856246ce378da44e37a06fe53e62bed7"
+  },
+  {
+    "file": "Feit/JordanStringPowerKernelR3.lean",
+    "bytes": 3475,
+    "sha256": "caea567a34764758887b7d38d29801553ba8b5c8fbf960a1f750b29cc494570b"
+  },
+  {
+    "file": "Feit/JordanStringReindexR3.lean",
+    "bytes": 2666,
+    "sha256": "6f55616e324a18dcb874ac0abf50d67ab00a8da38076d6a68f2f39566f59abf6"
+  },
+  {
+    "file": "Feit/JordanStringUnitaryCharactersR3.lean",
+    "bytes": 3183,
+    "sha256": "028deab9df02d245edec99c7897aefe31341e532e04b759fe9233c9f4dd13f31"
+  },
+  {
+    "file": "Feit/JordanStringUnitaryInductionR3.lean",
+    "bytes": 3360,
+    "sha256": "e3a60890b1125a99b59a3b557db3dd685a46d67b65622147e2ba6038a9d95a95"
+  },
+  {
+    "file": "Feit/LangCorrectedActionRecognitionR7.lean",
+    "bytes": 2072,
+    "sha256": "8d3bee5161bdc06ca363a0a9dc7c0a174b83aa7e7b32212f68ca78fc76969fb1"
+  },
+  {
+    "file": "Feit/LangFixedTransporterR3.lean",
+    "bytes": 5097,
+    "sha256": "d380313f6e93bff0d2abe820b951ffe476934fb47b032f1eceeabaa110e3ea53"
+  },
+  {
+    "file": "Feit/LiftedPairFactorizationR6.lean",
+    "bytes": 3455,
+    "sha256": "3b0ad849ffe15e1fa0c6308fb4990a4fcff79d396c20e9abe49c568bc232901e"
+  },
+  {
+    "file": "Feit/LinearCharacterGalois.lean",
+    "bytes": 4124,
+    "sha256": "46c7531b05da226c96370f65c5d6bc7cb1517732e6345ea56f72cb7ba48af155"
+  },
+  {
+    "file": "Feit/LinearCharacters.lean",
+    "bytes": 12318,
+    "sha256": "6099d73ee3618086bcc285154ad2b35602eef22c0f78c3495853122b974e02d8"
+  },
+  {
+    "file": "Feit/LinearCoefficientAutomorphismsR3.lean",
+    "bytes": 3733,
+    "sha256": "08de9487899addf95784c79a72c9c1dbcdd9be6e3c8ab81294f251dff0703a62"
+  },
+  {
+    "file": "Feit/LinearMatrixConjugationR3.lean",
+    "bytes": 2339,
+    "sha256": "eef0cbaedc97269ce464f5c56adbe4671ac7142af799b51a8ed026da0f7dc814"
+  },
+  {
+    "file": "Feit/LinearStaircaseInductionR3.lean",
+    "bytes": 5725,
+    "sha256": "697326543f38bccdb7e3295fbaa6eb1028f58fe0fd990d8bb58cf83e373513af"
+  },
+  {
+    "file": "Feit/MackeyRestriction.lean",
+    "bytes": 7039,
+    "sha256": "410b7fed74a3ff66602d905193e00158cfbfe14bb89a1689dbe06bbd741dd084"
+  },
+  {
+    "file": "Feit/MatchedFieldRedundancy.lean",
+    "bytes": 5212,
+    "sha256": "8dc0d7bc8472e60753cc5ee7dc125fd0747b0f78325b18138e8a16ca0cac4e36"
+  },
+  {
+    "file": "Feit/MatchedPairs.lean",
+    "bytes": 12001,
+    "sha256": "0f316d41ba1d936640982a11a3c61eaac19fcc77d1d1245b5b82497d3471a5a8"
+  },
+  {
+    "file": "Feit/MatchedRepresentationUnits.lean",
+    "bytes": 7342,
+    "sha256": "4b7585643182c954e91967f61cf70d78699170f861890861808aa7860902fad0"
+  },
+  {
+    "file": "Feit/MatchedTensorFixedness.lean",
+    "bytes": 11967,
+    "sha256": "0670498823c06cefc57cd39179494ced2a1db35c3b5c38c1f7c07e368c2f25b7"
+  },
+  {
+    "file": "Feit/MatchedTensorNormal.lean",
+    "bytes": 13565,
+    "sha256": "e8da1029753cd38968f8692f55703607348fad8e796644f50c2ad5f7c6b9006a"
+  },
+  {
+    "file": "Feit/MatrixCommutingUnitKernelsR3.lean",
+    "bytes": 1576,
+    "sha256": "e1f850867fd4eb98793dcfe2ac5b2c54a7f7ba3eda81a4accf86f89a20c8e303"
+  },
+  {
+    "file": "Feit/MatrixEigenKernelCoefficientsR3.lean",
+    "bytes": 3953,
+    "sha256": "6eed0c13e724b94fc73f2ebdfd81776c50165fd8920c78b33207be7b7a47f9a8"
+  },
+  {
+    "file": "Feit/MatrixEigenKernelInverseR3.lean",
+    "bytes": 1984,
+    "sha256": "f32dc78ee26f5a0ad827e2578489d7c98f1be693784584e9dbe19b0ab92f77df"
+  },
+  {
+    "file": "Feit/MatrixEigenKernelScalarR6.lean",
+    "bytes": 2155,
+    "sha256": "0478798668992b3294595a1afbe32ed791d7c44cf04f85429e752419f8990273"
+  },
+  {
+    "file": "Feit/MatrixEigenKernelTransposeR3.lean",
+    "bytes": 1294,
+    "sha256": "2ed5c49f272e5951339f3b2f356ba3d72c461d879e4fb57c3eacc1dd06d0b209"
+  },
+  {
+    "file": "Feit/MatrixFrobeniusCayleyR2.lean",
+    "bytes": 7015,
+    "sha256": "dfa95c0f883b9707e0cfd07258932e9a52b8d803ac8c9e15e4d80e0436a725c8"
+  },
+  {
+    "file": "Feit/MatrixGeneralizedEigenNilpotentR3.lean",
+    "bytes": 2849,
+    "sha256": "78736263c59e7ed90ea1e032cf79cf821bb6b89530d9a7223dda0207e37e4bc2"
+  },
+  {
+    "file": "Feit/MatrixGraphFrobeniusR3.lean",
+    "bytes": 3404,
+    "sha256": "68b76565506a55853af9c3030045144d289239190a8568c847e43cae45712384"
+  },
+  {
+    "file": "Feit/MatrixPermutationConjugationR3.lean",
+    "bytes": 3421,
+    "sha256": "493f889eec4984a9b4f98b9b90a8af1f32f770036604318fe313f7e809c728c1"
+  },
+  {
+    "file": "Feit/MatrixPrimaryPartitionR3.lean",
+    "bytes": 3301,
+    "sha256": "4bdabe8e1d0db3ff45c31934959b707d16d26f856bd570aea0e5a1a8bf74caf1"
+  },
+  {
+    "file": "Feit/MatrixPrimaryReindexR3.lean",
+    "bytes": 1575,
+    "sha256": "923c74b84a9e3eeb4cc3308db49114fade8cfc2d784080c4344c036a7f688115"
+  },
+  {
+    "file": "Feit/MatrixPrimarySupportR3.lean",
+    "bytes": 2709,
+    "sha256": "57cfb1501fe7f37d85ad6d947f1a51cb172901bacfaf189ef0cf30cae8926dbf"
+  },
+  {
+    "file": "Feit/MatrixReturns.lean",
+    "bytes": 2713,
+    "sha256": "284147b6efd323d15888bf26b05fa1b9fe35785e73047c065598ef8f8d3b72f0"
+  },
+  {
+    "file": "Feit/MatrixSimilarityKernelsR3.lean",
+    "bytes": 2412,
+    "sha256": "c82108a006a19311d0e343cde63f76481acd9b62feffd4ca58854dd7cf262684"
+  },
+  {
+    "file": "Feit/MatrixUnitaryEigenKernelFrobeniusR3.lean",
+    "bytes": 3750,
+    "sha256": "eef1e4eaa762308e0ab821e235c4a08ada01e0a12707eeb6def3a50bbb56e626"
+  },
+  {
+    "file": "Feit/MatrixUnitPrimarySupportR3.lean",
+    "bytes": 2493,
+    "sha256": "ebb58ccbcaec4b119ae02ceb020c0229f8d235f262ff43e2e4f3280ad34382aa"
+  },
+  {
+    "file": "Feit/MatrixWeightTracePairingR2.lean",
+    "bytes": 6695,
+    "sha256": "56b60b398a41cb66fcedc2904176dbcde34eed82f6212ffca8f996f74887e2b7"
+  },
+  {
+    "file": "Feit/ModularCliffordDegrees.lean",
+    "bytes": 4482,
+    "sha256": "8db15d539640cccf33761c3539d8959110fabdbb9dee3c770e821dd99f53bf21"
+  },
+  {
+    "file": "Feit/ModularCliffordEvaluation.lean",
+    "bytes": 5644,
+    "sha256": "d6e5f74513e7de2d940f23cd00deff609b601ec1a5ba06de599b79771fd67d55"
+  },
+  {
+    "file": "Feit/ModularCliffordInduction.lean",
+    "bytes": 5336,
+    "sha256": "a6717255fc0c6b3a2d14e97b065b8175ed72ce347c9232eb45bbe664f853ef39"
+  },
+  {
+    "file": "Feit/ModularCliffordIrreducibility.lean",
+    "bytes": 5170,
+    "sha256": "22f75eb7f343bb61cb4b2c4defe77f438e4bd049092ce5ad15b37f692d3dfce3"
+  },
+  {
+    "file": "Feit/ModularCliffordRestriction.lean",
+    "bytes": 3372,
+    "sha256": "99089b84e50e659c6dee399df7d4b3bf6ca7d6666bbd20aa13939088c4b92d3d"
+  },
+  {
+    "file": "Feit/ModularCoefficientHom.lean",
+    "bytes": 3552,
+    "sha256": "dc79cb5c4e26ab2d91d131e0c6ede138d394ae0dbc0c8c30ca6a541b094228e6"
+  },
+  {
+    "file": "Feit/ModularConstituentImage.lean",
+    "bytes": 2537,
+    "sha256": "0ce2938b406c18a279a7cdefd1c21aeb79ebfa4838605b6fd58af45e5be37889"
+  },
+  {
+    "file": "Feit/ModularConstituentRepresentation.lean",
+    "bytes": 4086,
+    "sha256": "78d73b60f87d88d43f4612506f4bea296c54f1c72b5863620bd00c54d46bf664"
+  },
+  {
+    "file": "Feit/ModularCyclicCharacters.lean",
+    "bytes": 4173,
+    "sha256": "31101c76d6c50125ee72e0189371b2e83d567d40aea6eafea2f620ea6023ec32"
+  },
+  {
+    "file": "Feit/ModularCyclicCliffordClassification.lean",
+    "bytes": 3205,
+    "sha256": "cc77033ee8eb865f38cde307295db574ce5ec44b367bcf7d5e8283637d461a73"
+  },
+  {
+    "file": "Feit/ModularCyclicCoefficient.lean",
+    "bytes": 4064,
+    "sha256": "2303bc8c6cf90fff85b9106a70e4298c96b6aae35e2247b9fd036a1c3beffdfb"
+  },
+  {
+    "file": "Feit/ModularCyclicExtension.lean",
+    "bytes": 4926,
+    "sha256": "e3f4fd4464294969182b037731a8eb410d0ccd32341f13f49547660eb66c29f7"
+  },
+  {
+    "file": "Feit/ModularCyclicExtensionScalar.lean",
+    "bytes": 6120,
+    "sha256": "b7f3df669000ece0d8412593c5ff81fe88b621be595e3efbeff7787074cb2a79"
+  },
+  {
+    "file": "Feit/ModularCyclicInertiaRestriction.lean",
+    "bytes": 4004,
+    "sha256": "d801ff18d8b67d42e3147661abb9dd9109d3cb9472b6d9af32b8d94efe769e52"
+  },
+  {
+    "file": "Feit/ModularCyclicMultiplicity.lean",
+    "bytes": 8198,
+    "sha256": "2000d3ad71a8a39e694aff40c79ff71e819a94f16dabc5e888c5d8468551ab89"
+  },
+  {
+    "file": "Feit/ModularCyclicTwistFixedness.lean",
+    "bytes": 3747,
+    "sha256": "686ef09effe69dd5951e6f7e8a3c4b04dec0de30b6720b83524ba2acb3917387"
+  },
+  {
+    "file": "Feit/ModularExtensionLineFree.lean",
+    "bytes": 5593,
+    "sha256": "1b9cd648cb8bf6745d98780191789cd78b636084686749966d6f75bf74615847"
+  },
+  {
+    "file": "Feit/ModularInertiaCoinduction.lean",
+    "bytes": 4473,
+    "sha256": "841c7f5a594c483528eab7a8722045ebf15a0e8ab047b68fd048ad24d2728f8e"
+  },
+  {
+    "file": "Feit/ModularInertiaComponent.lean",
+    "bytes": 4415,
+    "sha256": "0febb3ef2966ecc60354130b39bb13a5128360b488ebf578e8b9287e70b412f8"
+  },
+  {
+    "file": "Feit/ModularInertiaExtensionUniqueness.lean",
+    "bytes": 4386,
+    "sha256": "df217bf48941ed9693dcd39b2e9612e30b06b96780cc40402b5968dd4fe0e4e8"
+  },
+  {
+    "file": "Feit/ModularInertiaInductionMap.lean",
+    "bytes": 2801,
+    "sha256": "c4079bd86e39a94cd0e63ac3acf1362b1b231340810b2a14faa640ceebad4f36"
+  },
+  {
+    "file": "Feit/ModularInertiaOrbit.lean",
+    "bytes": 3485,
+    "sha256": "2a7eaaf25084698d59d9a4c720dea52081e98739c88556dd6372fabad57a4308"
+  },
+  {
+    "file": "Feit/ModularInertiaProjection.lean",
+    "bytes": 3277,
+    "sha256": "7c5fe24dcc43026717bf81b6cf9b38191e6c73d30d4cfdd011a7631b5984305b"
+  },
+  {
+    "file": "Feit/ModularInertiaSimplicity.lean",
+    "bytes": 3840,
+    "sha256": "f1cfcdd1f3ff82147aa68477282d28d3657b766f25621311be3fd24de60777b8"
+  },
+  {
+    "file": "Feit/ModularInvariantCliffordExtension.lean",
+    "bytes": 4844,
+    "sha256": "e9841a4939683e3c85c7867d702d4ff3965bfedde4b3c8b8c842dd48c02b91db"
+  },
+  {
+    "file": "Feit/ModularInvariantMultiplicity.lean",
+    "bytes": 2496,
+    "sha256": "d23c971b802b2b9c2ad73db550e7c3df9ba55d6930c6cfdde8c7ab8554054bc2"
+  },
+  {
+    "file": "Feit/ModularInvariantProjectiveFactor.lean",
+    "bytes": 4911,
+    "sha256": "8ca8c534b0a768935573a749516c374f3c891a4543656864d3bf63ced23a7e39"
+  },
+  {
+    "file": "Feit/ModularInvariantProjectiveOperators.lean",
+    "bytes": 5384,
+    "sha256": "b9c49444752fd5883be5d91785d688a35e7514b7d9b074d1d5dcb62cba79c0c5"
+  },
+  {
+    "file": "Feit/ModularIsotypicEvaluation.lean",
+    "bytes": 4305,
+    "sha256": "bba3b038173676410dc3def26ef68a76a74504eac0d6f0dc2367189dbdc18b4a"
+  },
+  {
+    "file": "Feit/ModularOddCoefficientExtension.lean",
+    "bytes": 2890,
+    "sha256": "dcd138c549cd1ea52bac763187dc20f8901f56966103f071cd9abb0e6410a5f3"
+  },
+  {
+    "file": "Feit/MultialphabetExponentCoordinatesR3.lean",
+    "bytes": 6070,
+    "sha256": "e5464c8297727f9721ce6e4318a44c4654845585f2369c889f0bc7cf89ab1a4e"
+  },
+  {
+    "file": "Feit/MultialphabetHallLittlewoodBaseChangeR3.lean",
+    "bytes": 2114,
+    "sha256": "51342fa1ee3bae41ccf9c14e2ebb89f18b948a7a471593e4d58379383ae84309"
+  },
+  {
+    "file": "Feit/MultialphabetHallLittlewoodBasisR3.lean",
+    "bytes": 5015,
+    "sha256": "578e3a091656a1bf2bd697abb3bc9b7b5753e95eea484934d2d2f347ba511dc3"
+  },
+  {
+    "file": "Feit/MultialphabetHomogeneousProductR3.lean",
+    "bytes": 3549,
+    "sha256": "014370aa6b9ea1ce7d13776f509da33c96e06fb6c1d4905771bfdfd5909ba87e"
+  },
+  {
+    "file": "Feit/MultialphabetNormalizedBaseChangeR3.lean",
+    "bytes": 5181,
+    "sha256": "cc92ab3c01ee07a935f129ca32218da6b6123c02f116cfb03bb17f59fdce1094"
+  },
+  {
+    "file": "Feit/MultialphabetPermutationR6.lean",
+    "bytes": 5843,
+    "sha256": "30164c2eb7ab23b4a307616b43bbd6b843f6a78bcb55c5211d29501a62250a81"
+  },
+  {
+    "file": "Feit/MultialphabetSymmetricBaseChangeR3.lean",
+    "bytes": 2972,
+    "sha256": "9317bf818d7b2cb4280a514dd85e204cf924b2c13b4b5d2a2274824190df06ee"
+  },
+  {
+    "file": "Feit/MultialphabetSymmetricCoordinatesR3.lean",
+    "bytes": 8456,
+    "sha256": "db1d29e5412da91116c50cf7e1bb15542f5ad3e57a911237d5ef063cb903c711"
+  },
+  {
+    "file": "Feit/MultialphabetSymmetricProductR3.lean",
+    "bytes": 3890,
+    "sha256": "77bd9295105439fed03c274a493ba58a2193ca35aaa90e79c5dbd7d05ea67d79"
+  },
+  {
+    "file": "Feit/MultiplicityOneMackeyR6.lean",
+    "bytes": 3498,
+    "sha256": "929758327536f27b6da9538c18e10c994c31519d837c2f65d924967a7b7fe4d6"
+  },
+  {
+    "file": "Feit/MvPolynomialDifferenceDivisibilityR3.lean",
+    "bytes": 5156,
+    "sha256": "05efeb095640cf8a7b400073bd60fc95491564b37a72f156274b6540fce9eb2a"
+  },
+  {
+    "file": "Feit/NilpotentGeometricInverseR2.lean",
+    "bytes": 2115,
+    "sha256": "8a6ad3b5fd8143802028a91eed9e225b2e2d6bfcf3548164a945cb24f54e9877"
+  },
+  {
+    "file": "Feit/NilpotentJordanBasisInputR3.lean",
+    "bytes": 1132,
+    "sha256": "c693ddc7a5a94ed980ab2d5c9d91542c9f7b9aea2747921de3a6b34382b10fba"
+  },
+  {
+    "file": "Feit/NilpotentPartitionR3.lean",
+    "bytes": 6152,
+    "sha256": "4ff436c0e2352342bd00eb3b2352b2c8b7cfd3d1ad056799b7c154124c709cc1"
+  },
+  {
+    "file": "Feit/NormalConstituentTransport.lean",
+    "bytes": 3947,
+    "sha256": "a20c9cb68129776ff12f89cfc6be6cb00d5ec396475b766db02923a14bbfaa7c"
+  },
+  {
+    "file": "Feit/NormalInductionCriterion.lean",
+    "bytes": 15222,
+    "sha256": "9ebbe3d0ff2035bdff14dcbe7569819cce1763b1580dae8b346193e75532b644"
+  },
+  {
+    "file": "Feit/NormalizedMackeyRestriction.lean",
+    "bytes": 10736,
+    "sha256": "40bd9a1c56e2f0019b97234e437cd03c54d9c9dabe5951fc300ff295cdcdd6f1"
+  },
+  {
+    "file": "Feit/NormalRepresentationInertia.lean",
+    "bytes": 2364,
+    "sha256": "cd285a494a89410cb7ef212acf140ff38bc566d56db6a0ba6590b85134f8b7e5"
+  },
+  {
+    "file": "Feit/NormalSubmoduleConjugation.lean",
+    "bytes": 5740,
+    "sha256": "de359692efef7c1dbbe65cc6c2227daf1ccd609e34d2fc7b040f07aed670c80e"
+  },
+  {
+    "file": "Feit/Ordinary.lean",
+    "bytes": 4396,
+    "sha256": "7ff5d338578a1f081a2a416c341c59559054c0f9c0a7cacc0126bfa1fbcf23a3"
+  },
+  {
+    "file": "Feit/OrdinaryAbelianCharacterLinesR12.lean",
+    "bytes": 3220,
+    "sha256": "4af9aeee9b4d6f7107d2fe05bdccca49ae9485a0a004f4fc23b180e04260d0bd"
+  },
+  {
+    "file": "Feit/OrdinaryAbelianQuotientTwistSumR12.lean",
+    "bytes": 4042,
+    "sha256": "119f9e80f2346fe1da648952b646d533be4a5d1939eaff61ddd7513adb30439a"
+  },
+  {
+    "file": "Feit/OrdinaryCharacterAction.lean",
+    "bytes": 6569,
+    "sha256": "34aca88d1b145915bbba681acb95a6c868e61532dbe6a9825d53c6ff0886a0c4"
+  },
+  {
+    "file": "Feit/OrdinaryCliffordOrbitR3.lean",
+    "bytes": 6441,
+    "sha256": "ab9dc4e54aebfe64017d90858d9b8b63d7dfe3e4e6bff48696c5b87aedabf5e9"
+  },
+  {
+    "file": "Feit/OrdinaryCoordinates.lean",
+    "bytes": 2157,
+    "sha256": "4ca253587015d02b6092ea99c62bf3f989616cd8fe57d237ccb323d95e14e1fa"
+  },
+  {
+    "file": "Feit/OrdinaryFiniteCharacterExpansionR6.lean",
+    "bytes": 1765,
+    "sha256": "2bce4c7513a98bcaded3095e601fda698c6e1ca47046d3553ac1cd1b5986109c"
+  },
+  {
+    "file": "Feit/OrdinaryQuotientTwistSumR6.lean",
+    "bytes": 4882,
+    "sha256": "f9c2e77ace4918d69091a109e86820b5083c1e9c46cae700c66948679260699c"
+  },
+  {
+    "file": "Feit/OrdinaryRealization.lean",
+    "bytes": 4430,
+    "sha256": "113a456dfa458ee9c547e607a8afd3e0726c6736790f966f0330826df06b7c61"
+  },
+  {
+    "file": "Feit/OrdinaryTwistDeterminant.lean",
+    "bytes": 6207,
+    "sha256": "3b31fd245f9568bb9c2da7d3df3d4feac054fe57e36182150730e1dc0e03ec04"
+  },
+  {
+    "file": "Feit/OrdinaryUniformRootCosetR6.lean",
+    "bytes": 5631,
+    "sha256": "0c8a24d03f12049ec5b3dfd97562062635be566a23f0406a38c886fe8a1df8ba"
+  },
+  {
+    "file": "Feit/OrdinaryUniformTorusLabelR6.lean",
+    "bytes": 10960,
+    "sha256": "dc9fefc8e4532a6c0cee89a1349b0acf09d90d372f37bcfdc5da06d8e7b329cc"
+  },
+  {
+    "file": "Feit/OrdinaryVirtualExpansionR2.lean",
+    "bytes": 6757,
+    "sha256": "d30ccc024e361fb9b3e57ba6b6adc9eeb53ef42712fb03c64bd78de7d73610aa"
+  },
+  {
+    "file": "Feit/OuterActions.lean",
+    "bytes": 5507,
+    "sha256": "44a343dfdee525c2b3423ad486c5cc6f7e634ed9cb4879ec8dc80d9fad48b657"
+  },
+  {
+    "file": "Feit/OuterSemidirectCentralizerR38.lean",
+    "bytes": 2236,
+    "sha256": "4524fbed41e04ef86162ea6e43b72a03e0e5641072789549f49a30568c4be2f8"
+  },
+  {
+    "file": "Feit/PairedWeightGraphCocharacterR6.lean",
+    "bytes": 4002,
+    "sha256": "a66a956db4d0c5dbdac07c61eee34a4882ac01b7195aa2803ff5f8bbf1722832"
+  },
+  {
+    "file": "Feit/PartitionJordanKernelR3.lean",
+    "bytes": 3405,
+    "sha256": "9c93663f24f4f362be9b206820d8fc494074faff82cf96f399c09543eb27c5e6"
+  },
+  {
+    "file": "Feit/PartitionJordanStringsR3.lean",
+    "bytes": 2611,
+    "sha256": "99650b76ed8ac9b41579584809c95da6d958cde78bdceb4639daed432cc8d3b3"
+  },
+  {
+    "file": "Feit/PartitionLinearInducedFamilyR3.lean",
+    "bytes": 4682,
+    "sha256": "c4c4286c855fbe1e5371a301c850c5e20ccb672d718f5c77b2e7d84638be3053"
+  },
+  {
+    "file": "Feit/PartitionRestrictionMultiplicityR3.lean",
+    "bytes": 3390,
+    "sha256": "e9ad25bb19f9332552eb16cd9f90d45cf67656a5c0baa9fad75655ae411f7443"
+  },
+  {
+    "file": "Feit/PartitionShapeEquivalenceR3.lean",
+    "bytes": 7449,
+    "sha256": "cbdfe692a567b45d6b472b95feb12acb2e2f2055c1d8f602922ca3eed260f9df"
+  },
+  {
+    "file": "Feit/PartitionUnitaryInducedFamilyR3.lean",
+    "bytes": 5301,
+    "sha256": "18c76111f8e4bacdafdc4099d7090ff1ceba10c7002ac35a71473882c943169f"
+  },
+  {
+    "file": "Feit/PerfectCentralDefect.lean",
+    "bytes": 2516,
+    "sha256": "9fb600adbcbc6038d70f2a9a835179cfec41ccb9b6347687655317dd08b39175"
+  },
+  {
+    "file": "Feit/PerfectCentralExtension.lean",
+    "bytes": 6166,
+    "sha256": "49cdccc004d74a574ece29984a33580b751bd6d1e9c4b23a901ad1ea8965e356"
+  },
+  {
+    "file": "Feit/PerfectCentralSimpleGenerationR3.lean",
+    "bytes": 2772,
+    "sha256": "1fc746360dce0f556ba7cb14b9ddfedf19fbdf7bcbced9a6d7bbe425e91333b4"
+  },
+  {
+    "file": "Feit/PerfectCommutators.lean",
+    "bytes": 6079,
+    "sha256": "6bea36bf2ff4060dcf3dcd9742d7e9682ad8af2be7337c3ac228b03d368aaefe"
+  },
+  {
+    "file": "Feit/PermutationMatrixAutomorphismsR7.lean",
+    "bytes": 1956,
+    "sha256": "8052737410bd57806f537e8b5a2d701948a174357b7fb7f8dc0f5ac54c7f31b1"
+  },
+  {
+    "file": "Feit/PolynomialAntisymmetrizationR3.lean",
+    "bytes": 3032,
+    "sha256": "f0580051cbba3fb482aa40fee5b27e47afa102d9268e72e1041f139c565a3f58"
+  },
+  {
+    "file": "Feit/PositiveStringPartitionR3.lean",
+    "bytes": 2956,
+    "sha256": "6423d6e5270010a79b77bbf4c041acae9bc15eda5141cc38bb2a9860359fa498"
+  },
+  {
+    "file": "Feit/PowerKernelSimilarityR3.lean",
+    "bytes": 2389,
+    "sha256": "3ebcd45496a71569295423a61f03c40aaed4ab7aba8dc7459e71cce8d3365050"
+  },
+  {
+    "file": "Feit/PrimaryEigenspaceDecompositionR3.lean",
+    "bytes": 2259,
+    "sha256": "563c1b4576dc3f4ed379854a33c0fbeb0f2c6718910adc03a754c0e39c39e2ff"
+  },
+  {
+    "file": "Feit/PrimaryOrbitSupportBoundsR3.lean",
+    "bytes": 3325,
+    "sha256": "4fb91fe0d781cbe79a69227aca66ddd37f5573f3cb84d49b5efff66cdbdba898"
+  },
+  {
+    "file": "Feit/PrimaryOrbitWeightedSumR3.lean",
+    "bytes": 2459,
+    "sha256": "2a550c4482703b8b67a0e507d7a4115389d0390ab6d9cfb95c1f1bc6e60c1c18"
+  },
+  {
+    "file": "Feit/PrimeCyclotomicStabilizerR3.lean",
+    "bytes": 1906,
+    "sha256": "c484785d01a69db8d8256415fe8dd8d0b5949850571107b72396ce5613dd6182"
+  },
+  {
+    "file": "Feit/PrimeToRootConventionR4.lean",
+    "bytes": 4028,
+    "sha256": "0bea9526c7c53e65359a95458afa5af51c521af6f7aa15a14cb9fcdbc556b611"
+  },
+  {
+    "file": "Feit/PrimitiveConvention.lean",
+    "bytes": 9613,
+    "sha256": "6364283c2f3cdf4a2bdf9695e958a0ba47c950aeda480bd4a2db2a6c7bdd4c95"
+  },
+  {
+    "file": "Feit/PrimitiveHomogeneous.lean",
+    "bytes": 9058,
+    "sha256": "e3809eff9ff4909b0c60ef41b3a5ceabe8191355d46d3a4fd4d02e2c3b90f590"
+  },
+  {
+    "file": "Feit/ProjectiveCentralizerCocharacterR6.lean",
+    "bytes": 6109,
+    "sha256": "c2e37085a95e6631500a9dd094657acdf743ff3d567c2111524f223c8cdf569f"
+  },
+  {
+    "file": "Feit/ProjectiveCentralizerCosetsR6.lean",
+    "bytes": 3625,
+    "sha256": "39752ba9b55cfd898b9bdea5d384800a9c203089e9a95ce8984474ffe25dc2b3"
+  },
+  {
+    "file": "Feit/ProjectiveCentralizingScalarsR6.lean",
+    "bytes": 2785,
+    "sha256": "ef1aa386a029ee3a6a521d6d19e2d5d89b8a1918d3a77a12defcd113203b3bee"
+  },
+  {
+    "file": "Feit/ProjectiveCochains.lean",
+    "bytes": 5551,
+    "sha256": "0175ebd00c60dcf8e847e9bb2c397158a9f02064869c717397fb0de4f264f5fc"
+  },
+  {
+    "file": "Feit/ProjectiveDiagonalCentralizerR6.lean",
+    "bytes": 6051,
+    "sha256": "b090cbaa0a45896f31d0579e4ae6a82b7007fbd36c599bfb839b6407f950e57b"
+  },
+  {
+    "file": "Feit/ProjectiveIntertwiners.lean",
+    "bytes": 7405,
+    "sha256": "aa91bdb6daf98082190c6d3199c7397db22de2e4df0e376948cc654183680095"
+  },
+  {
+    "file": "Feit/ProjectiveObstruction.lean",
+    "bytes": 6343,
+    "sha256": "b9c86d5aef1f2feaa407c4e926a8dd9c4c714094e03989aa82e58fb6c7366ce1"
+  },
+  {
+    "file": "Feit/ProjectiveOperatorCocycle.lean",
+    "bytes": 1748,
+    "sha256": "5c28198b8f3fe06aced9b628fead6eab8f3580d41afd5906c039f6a96b967217"
+  },
+  {
+    "file": "Feit/ProjectiveTensor.lean",
+    "bytes": 9134,
+    "sha256": "c44188f7acd0f5a83560534adaa40461d26bc98261dbfcefa06219909d77201a"
+  },
+  {
+    "file": "Feit/ProjectiveTensorEquivalence.lean",
+    "bytes": 14618,
+    "sha256": "9065d8d31201642ff90165553b1b3f8a5291b1e043518eefe11e4305378d1193"
+  },
+  {
+    "file": "Feit/QuadraticFiniteFieldTraceOneR2.lean",
+    "bytes": 3441,
+    "sha256": "eb42b11b1ce385290ddc83c9dd22ad19f9ddcb33eb6240d81be1cf69713542f4"
+  },
+  {
+    "file": "Feit/QuadraticFrobeniusDescentR2.lean",
+    "bytes": 3529,
+    "sha256": "56d3acaafaf21bca24a59d3815e5df8bab69ec297872a26e4073006f5b7bd482"
+  },
+  {
+    "file": "Feit/QuadraticHermitianBlockAssemblyR3.lean",
+    "bytes": 4096,
+    "sha256": "032935ddef817833eb5ee49fc5a53d4f600643a73c129ef8e06eb6afba7841b3"
+  },
+  {
+    "file": "Feit/QuadraticHermitianPairIsometryR3.lean",
+    "bytes": 4413,
+    "sha256": "7267c120dd8d4498914183c94f5fcd51d300935384f098b1ca6abd9ce17f578f"
+  },
+  {
+    "file": "Feit/QuadraticSkewDimensionR2.lean",
+    "bytes": 4012,
+    "sha256": "dddf9a4f50501a4717b7f31440cfd7e3275999b7493716d872c0e9d9afa4b27d"
+  },
+  {
+    "file": "Feit/QuadraticSkewPairingDescentR2.lean",
+    "bytes": 4880,
+    "sha256": "9bc9ecf948c60ccb942dad67bd476eeca1384cc252f3f413b367d978fcd7e2b7"
+  },
+  {
+    "file": "Feit/QuadraticWeightedGradeTraceR2.lean",
+    "bytes": 3922,
+    "sha256": "9372e2f1dead44a21ddca70b577277c71c256e292153ee06766c2ebcbcf495fa"
+  },
+  {
+    "file": "Feit/RegularSimpleClasses.lean",
+    "bytes": 4036,
+    "sha256": "59b212620539b35e3257b8c03c655685574f94063b54cb64f2edf62aeb6375bd"
+  },
+  {
+    "file": "Feit/RepresentationHomBaseChangeR2.lean",
+    "bytes": 4056,
+    "sha256": "4abb11b361cfd0c3f5414c1c2592edc85c3001cc22f11ba3659a698aef87484b"
+  },
+  {
+    "file": "Feit/RepresentationRestrictionScalars.lean",
+    "bytes": 3120,
+    "sha256": "abc7f847fd93dcae4bb74c853328128e4a0fa6e9b0513449d54dc222d78ea3cd"
+  },
+  {
+    "file": "Feit/RestrictionMultiplicity.lean",
+    "bytes": 3383,
+    "sha256": "e71634f4c1decc82dd715356d2a955f4f1f63de1e47e06f9fc1b5d74737305de"
+  },
+  {
+    "file": "Feit/ScalarCocycle.lean",
+    "bytes": 2360,
+    "sha256": "4f7d49f61b94dc963bbe6067fba5e1acf4521e9d81abed2609725407e10f4083"
+  },
+  {
+    "file": "Feit/ScalarCommutantTransportR6.lean",
+    "bytes": 4506,
+    "sha256": "0c5c03cc3bb126338b094fe3b783eabc504260fff048a92eb68874b28fda7f4e"
+  },
+  {
+    "file": "Feit/ScalarCosetStabilizerR3.lean",
+    "bytes": 3835,
+    "sha256": "e737f1be200217da4f519a41532152a4af2f2eed22783386e34ba8243a8ea970"
+  },
+  {
+    "file": "Feit/ScalarEndomorphismAbsoluteIrreducibilityR2.lean",
+    "bytes": 6724,
+    "sha256": "4394616b2dae2bc02e0400fd576d35767d074045050895aa6edddf1a3c46ccd7"
+  },
+  {
+    "file": "Feit/ScalarExtensionEvaluation.lean",
+    "bytes": 9267,
+    "sha256": "c35232a3caa558d126ecffd199a7b321f47ee756206834d15693f33fd32848b0"
+  },
+  {
+    "file": "Feit/ScalarExtensionHom.lean",
+    "bytes": 12043,
+    "sha256": "e128d793657f16790dfd054b71c425eb0d1492fb6748a0ea3a0ce625b8177292"
+  },
+  {
+    "file": "Feit/ScalarGraphFixedCosetsR6.lean",
+    "bytes": 2944,
+    "sha256": "230d48291a236d1f153869abce01a7988622ff59e008b9341bc0d580bcf050aa"
+  },
+  {
+    "file": "Feit/ScalarGraphOrbitWeightsR6.lean",
+    "bytes": 2080,
+    "sha256": "66e5e9a36fc2efe20d8ecd7a141ae289f54a19eeee60672bc4248839c870d68a"
+  },
+  {
+    "file": "Feit/ScalarLabelAffineOrbitActionR6.lean",
+    "bytes": 4554,
+    "sha256": "f2777037a4330031268f7cef046073c985586d8bcd713154b4151021d9aecb99"
+  },
+  {
+    "file": "Feit/ScalarLabelAllGraphCocharacterR6.lean",
+    "bytes": 7085,
+    "sha256": "d1ad42e0609ef890e7435a91da315a070ad7155d4afb67e63cfc4a581609b7fa"
+  },
+  {
+    "file": "Feit/ScalarLabelAllGraphWeightsR6.lean",
+    "bytes": 4472,
+    "sha256": "6112cf3db642f3864e7c65dc7213f8fdf789bb18617a16899cf069897f9423ad"
+  },
+  {
+    "file": "Feit/ScalarLabelFieldCentralizerR6.lean",
+    "bytes": 5557,
+    "sha256": "03767d9e68f813bcaf4a092e61a30ca4bc959610660875ee12186f66b909fb12"
+  },
+  {
+    "file": "Feit/ScalarLabelGraphCocharacterR6.lean",
+    "bytes": 6009,
+    "sha256": "f70e31a9a43efad32552bc6b6aa6cc59bdf1ba0f33ba8a64e3d8bbdd4396a765"
+  },
+  {
+    "file": "Feit/ScalarLabelGraphOrbitQuotientR6.lean",
+    "bytes": 4907,
+    "sha256": "8d68d22480be5e01913b2471a44367a8c4e1723ab1f8b5d8a8da3ae5019719d0"
+  },
+  {
+    "file": "Feit/ScalarLabelGraphPermutationR6.lean",
+    "bytes": 4058,
+    "sha256": "adf577e9ad14df485ee1aa2bf5f9ac5f3ffd72d100af1e0db4648e75fb21f89f"
+  },
+  {
+    "file": "Feit/ScalarLabelGraphProperR6.lean",
+    "bytes": 3457,
+    "sha256": "1e348765d54a8d0158bb6972e8cfd612cfdca8c2b6ec526debe861d584989a83"
+  },
+  {
+    "file": "Feit/ScalarLabelInverseFieldR6.lean",
+    "bytes": 7130,
+    "sha256": "8c0a40cbd88eb8b9ab8311cd05636a6fa5065a2a438d6d9e933fec14135ca624"
+  },
+  {
+    "file": "Feit/ScalarLabelOrbitSemilinearR6.lean",
+    "bytes": 4727,
+    "sha256": "d126155f863e8696e94fbe1db8ebb0c1a3bc6ec5a49016e3ec7b7fecbb03659c"
+  },
+  {
+    "file": "Feit/ScalarLabelOrbitWeightsR6.lean",
+    "bytes": 4399,
+    "sha256": "46e3c06b5c300c9d910656c2e29816a80b3e8a51cf43c9bac34f76193caa63e7"
+  },
+  {
+    "file": "Feit/ScalarLabelPointExtensionR6.lean",
+    "bytes": 2836,
+    "sha256": "246baf5b9b5d571e92c25504630dba1fc5206298e2c757b2150e61289ecbaec0"
+  },
+  {
+    "file": "Feit/ScalarLabelProjectiveCentralizerR6.lean",
+    "bytes": 4696,
+    "sha256": "9b9cb891c9aef19314d4ace9b7d743ba6d74140dfed7a28e85e05966ecede169"
+  },
+  {
+    "file": "Feit/ScalarLabelProjectiveCocharacterR6.lean",
+    "bytes": 3575,
+    "sha256": "2ce1b871c561b1d97cc9acc5d978d3eaca78274d700992b9b391fb4252ddca90"
+  },
+  {
+    "file": "Feit/ScalarLabelWeightedSupportR6.lean",
+    "bytes": 3644,
+    "sha256": "b83b3132d3d25f8e3fb0e35507a1fc526fed42e97f5a284be9dd5aab25aff920"
+  },
+  {
+    "file": "Feit/ScalarLabelWeightEquivalenceR6.lean",
+    "bytes": 2891,
+    "sha256": "de6f760f6e990746939278062da72ad90684e9473efcc1933d167659cf94f2e0"
+  },
+  {
+    "file": "Feit/ScalarOrbitTranslationR6.lean",
+    "bytes": 5723,
+    "sha256": "f0d605e35d5b02a032ba38259ddc8d8db966035100e28f233b04c47b7ece5722"
+  },
+  {
+    "file": "Feit/ScalarPrimaryIndicesR6.lean",
+    "bytes": 7603,
+    "sha256": "098092f52f3464f834470d3f13e65b247db4cda65096a83e31c416026119c2de"
+  },
+  {
+    "file": "Feit/ScalarTorusCardinalityR3.lean",
+    "bytes": 4085,
+    "sha256": "88cf2f5be5ff7a53a1ff0cbfb6001f02106047978eff0600838c76953afd6926"
+  },
+  {
+    "file": "Feit/ScalarTorusGeneratorsR3.lean",
+    "bytes": 5524,
+    "sha256": "6717eca06c77f42f814dc814ca85e98822964873dc88b5233c65a37ed70c5e08"
+  },
+  {
+    "file": "Feit/ScalarTorusNormDescentR3.lean",
+    "bytes": 5263,
+    "sha256": "4d14f159c1061f36bb6885ffe4e9d15de22d803c8558ee68442c80154cc11cbe"
+  },
+  {
+    "file": "Feit/ScalarTorusNormDivisorsR3.lean",
+    "bytes": 6970,
+    "sha256": "7624e62fc450be35592e11e62b0baca37c65ffcdf9211f67ad9dcf0df8a9207b"
+  },
+  {
+    "file": "Feit/ScalarTorusNormDivisorTowerR3.lean",
+    "bytes": 1347,
+    "sha256": "c892be4f185fc18808d4192074f5ebb35cd0388e9b6497d529546920802759bd"
+  },
+  {
+    "file": "Feit/ScalarTorusNormR3.lean",
+    "bytes": 4919,
+    "sha256": "1041fdb465ff9f8a835f6253e3c5f2a29ad4e91841a1398c3c3cc670d7ec59b0"
+  },
+  {
+    "file": "Feit/SchurScalar.lean",
+    "bytes": 2608,
+    "sha256": "ad4d42e96de55cf66ba37d976b4c57990322f801737164d5dd3f87ca9fef069f"
+  },
+  {
+    "file": "Feit/SelectorAutomorphismGeometryR2.lean",
+    "bytes": 5320,
+    "sha256": "e319c06f071b2df53db87608924c77c4cc1f73055c6c0d42466a488e6e535ea6"
+  },
+  {
+    "file": "Feit/SelectorStabilizerGeometryR2.lean",
+    "bytes": 4502,
+    "sha256": "4c456d2d4e3f9624c7eb2106406b08e8db2ea39716fd364a1866f782fefbf955"
+  },
+  {
+    "file": "Feit/SemisimpleEndomorphisms.lean",
+    "bytes": 1751,
+    "sha256": "5527b9bc32d0c45843126e48afa664659a6ac5607de67fd88dac148588a6e303"
+  },
+  {
+    "file": "Feit/SemisimpleMultiplicity.lean",
+    "bytes": 3559,
+    "sha256": "849e811811b43abca2187f75e08944f326ecf8b372dbbee611620133699b709a"
+  },
+  {
+    "file": "Feit/SignedComplexRootsR4.lean",
+    "bytes": 2455,
+    "sha256": "ef196968922edfb4c6090b01a87800fcae1da314f82a2c6af3ecd9f8951d1f08"
+  },
+  {
+    "file": "Feit/SignedHermitianCoefficientRatiosR3.lean",
+    "bytes": 3518,
+    "sha256": "5ae2745e10d44bb6bcd78b1c2028904586898a47c028b0fe2dbf4afb40c4c357"
+  },
+  {
+    "file": "Feit/SignedHermitianStringCoefficientsR2.lean",
+    "bytes": 3704,
+    "sha256": "6ae5cfc5f2512beaac3f52cfa6a9c69e8e76d71109a58e7b8d33cf38f2152e3b"
+  },
+  {
+    "file": "Feit/SimpleClassAutomorphisms.lean",
+    "bytes": 2353,
+    "sha256": "6bc6d447c2e77800eeeb7dcd87074161e1fdb4aff7fe626cb994f6ec600f2ad0"
+  },
+  {
+    "file": "Feit/SimpleClassInertia.lean",
+    "bytes": 3276,
+    "sha256": "782677c00057165ec049e79f72f421e79ee303ca1036dcd3eedcad8d6a1cb3a6"
+  },
+  {
+    "file": "Feit/SimpleGroups.lean",
+    "bytes": 8651,
+    "sha256": "74eb08c7659696c8b72a465271ee109257e76d27089066867e119397818e5621"
+  },
+  {
+    "file": "Feit/SimpleProductAutomorphisms.lean",
+    "bytes": 5912,
+    "sha256": "a88ff0b5729a3d312001e3d37fc5a829f07b278411022208ee8a1662faf24d3b"
+  },
+  {
+    "file": "Feit/SimpleProductInner.lean",
+    "bytes": 2113,
+    "sha256": "e7da10754a1f7f344574178c458a6e050784e9eedf801ca025d9084efe234f9c"
+  },
+  {
+    "file": "Feit/SimpleProductWreath.lean",
+    "bytes": 4110,
+    "sha256": "2ac3f99993dd4d491631a7ff5274796bbe2eec3646d234ddb9a1d704236d6619"
+  },
+  {
+    "file": "Feit/SimpleRepresentationClasses.lean",
+    "bytes": 3611,
+    "sha256": "ff15e34a142ddc63d77b7e7498a9e2d792a2dc5fd6c87048076ef28b97342856"
+  },
+  {
+    "file": "Feit/SolvableResidual.lean",
+    "bytes": 3978,
+    "sha256": "c26a7a4fb640a7b3426f00ee6fd465be73a94a4f2a8d7613a6605e4ffbddbf9e"
+  },
+  {
+    "file": "Feit/SolvableResidualChiefFactor.lean",
+    "bytes": 4019,
+    "sha256": "6fbc5ce298209f7bddd23d724812b5fc14fd87b204225115ade7d4c6771c57fd"
+  },
+  {
+    "file": "Feit/SourceFiniteFieldConventionR5.lean",
+    "bytes": 3421,
+    "sha256": "1b7378df83fe94c088917a504cc1f4acca2a459e1a08a573d89e905b8f9337f4"
+  },
+  {
+    "file": "Feit/SourceLinearAutomorphismPairR3.lean",
+    "bytes": 4533,
+    "sha256": "26fc43da54269547ee4289454d388bf048d26d3f81e51a030038b107fe7b780b"
+  },
+  {
+    "file": "Feit/SourceLinearGraphCharactersR3.lean",
+    "bytes": 3566,
+    "sha256": "9c5e5cd005546989f1cadd8e0d7515c39df1b4d222d671c713207f26bcf5ed3d"
+  },
+  {
+    "file": "Feit/SourceLinearStaircaseHeisenbergR3.lean",
+    "bytes": 1767,
+    "sha256": "e2fc2c8eed8d9b7e69988aedfd8e54d5ff539d800c9e04b009e23e8012f935b9"
+  },
+  {
+    "file": "Feit/SourceRankOneLatticePairingR5.lean",
+    "bytes": 4209,
+    "sha256": "a0f9384913994ab1136a0f7f0c40ef8f135cc96551bc798084ae1c41475af73f"
+  },
+  {
+    "file": "Feit/SourceScalarDeterminantBridgeR5.lean",
+    "bytes": 4884,
+    "sha256": "da5a1eba167ed38eaf67e267317328d1ef53f30da8efc231dddf9b39653cdc1f"
+  },
+  {
+    "file": "Feit/SourceScalarDualOrbitsR5.lean",
+    "bytes": 10576,
+    "sha256": "5c84462ad585899234b93bffef8a0a971b13a482ebf1368a13c0e7e6f8bb7210"
+  },
+  {
+    "file": "Feit/SourceScalarLabelActionR5.lean",
+    "bytes": 7845,
+    "sha256": "826746a14e1ec11b57e570b5520b70877ead0a1219e02b02499a68a6bf04ea3d"
+  },
+  {
+    "file": "Feit/SourceScalarTorusConventionR4.lean",
+    "bytes": 5414,
+    "sha256": "c8f15c58574baecf77594dfae8657b6406b01d5110ced3ef29353397172d263a"
+  },
+  {
+    "file": "Feit/SourceScalarTorusPairingR4.lean",
+    "bytes": 3011,
+    "sha256": "c1fd6626a035454068893141ebc369334c945a7740d158cccf70d250ffb3a354"
+  },
+  {
+    "file": "Feit/SourceUnitaryActionOuterR7.lean",
+    "bytes": 3905,
+    "sha256": "87429bbd8f5ec07f5b3d6bbded06485c02eb3086f0d030f116d010450a08154e"
+  },
+  {
+    "file": "Feit/SourceUnitaryFixedReindexR6.lean",
+    "bytes": 5057,
+    "sha256": "7c1510eaadaa45f16d75f51e53917d3fa930cf93ffd75f09902302a4e90c1f1d"
+  },
+  {
+    "file": "Feit/SourceUnitaryFixedSourcePointR6.lean",
+    "bytes": 3679,
+    "sha256": "f28f73615a5bf6f1857b07f9015cc0fecee78ef0ff66aeff13c2dafaba3011fb"
+  },
+  {
+    "file": "Feit/SourceUnitaryFrobeniusCentralizerR6.lean",
+    "bytes": 8752,
+    "sha256": "068c6486fcbf1d09edd4c329d7880a695088a505c546af4ae60522dfabfcc55e"
+  },
+  {
+    "file": "Feit/SourceUnitaryFrobeniusFieldR6.lean",
+    "bytes": 7928,
+    "sha256": "eb4914f83cf10aeef45b4a0b95408725bf67aec7923e90491a174b04b83b6e99"
+  },
+  {
+    "file": "Feit/SourceUnitaryFrobeniusGraphR6.lean",
+    "bytes": 6355,
+    "sha256": "ce1196aa72b1a89e278ca897a30f5a71aeed34bfdabd427c16431c646b9203a2"
+  },
+  {
+    "file": "Feit/SourceUnitaryFrobeniusInverseFieldR6.lean",
+    "bytes": 6625,
+    "sha256": "e4d9f52786031a06af78020f462ee84393bf41b2ecf8c15a215111bd90d694d9"
+  },
+  {
+    "file": "Feit/SourceUnitaryFrobeniusProjectiveR6.lean",
+    "bytes": 2822,
+    "sha256": "ef6b4a9ff71cb680040427ccc17dda8c9a99807c8f2c02d1f3c1079fe2796481"
+  },
+  {
+    "file": "Feit/SourceUnitaryLangActionsR6.lean",
+    "bytes": 6839,
+    "sha256": "22bf742afba8f688e27d72dd5a1bf6640813f59d93d2677609ea0a4785158b35"
+  },
+  {
+    "file": "Feit/SourceUnitaryLangCoordinatesR6.lean",
+    "bytes": 6425,
+    "sha256": "1f0b8bcb7fb5117a36bf3aa889f6e7eb1695f184b03257e6d658bce673c89699"
+  },
+  {
+    "file": "Feit/SourceUnitaryLangDescentR6.lean",
+    "bytes": 4306,
+    "sha256": "ab9ddae023df504e05ef079ae0b35fa96a52f70317e1117e9608e4424097d0a2"
+  },
+  {
+    "file": "Feit/SourceUnitaryLangWordR7.lean",
+    "bytes": 4683,
+    "sha256": "27013c3798a3bac84992c52a191751cf223c7bdff9494d25736500d8775ad7a9"
+  },
+  {
+    "file": "Feit/SourceUnitaryPreferredActionsR7.lean",
+    "bytes": 7924,
+    "sha256": "689691072ab5398d79925527c8e0a66b74c9941710f4a080b93bb1646075ebeb"
+  },
+  {
+    "file": "Feit/SourceUnitaryRationalGraphSubgroupR6.lean",
+    "bytes": 5597,
+    "sha256": "e9e5ce2a51a47185dd9a8f6fc3f8510ebe05892c433a7d77aaa59dbad6aff74f"
+  },
+  {
+    "file": "Feit/SourceUnitaryRationalInverseFieldR6.lean",
+    "bytes": 9165,
+    "sha256": "61c2193f475eab560ee3ebb66e1e4ca041adca1242bb1e3ac740219ba34b74f8"
+  },
+  {
+    "file": "Feit/SourceUnitaryRationalOrbitSubgroupR6.lean",
+    "bytes": 6036,
+    "sha256": "cd3592aa7f3c1ce765cdcf3c086e0ccbcce11c1bed972762134ff052ddbee0eb"
+  },
+  {
+    "file": "Feit/SourceUnitaryRationalProjectiveR6.lean",
+    "bytes": 5378,
+    "sha256": "9983cacab4778768ad07397c3d03a8737c8138b68945de34dfd14c32a31bafdf"
+  },
+  {
+    "file": "Feit/SourceUnitaryRationalProperR6.lean",
+    "bytes": 4674,
+    "sha256": "3dc8e57d2005671760d4abe3a539a4d52ef1b50e7cb809ae6316c00bd08331f1"
+  },
+  {
+    "file": "Feit/SourceUnitaryRationalSpecialActionsR6.lean",
+    "bytes": 8441,
+    "sha256": "875df1afbf25e940a3135c531fcdd281cac818b40a1e43334d6b2e81d8a0afd3"
+  },
+  {
+    "file": "Feit/SourceUnitaryRationalSubgroupR6.lean",
+    "bytes": 5246,
+    "sha256": "390a328068e5c988b468ac89443e4aa6248ceee1b1261575861c89143ec4967b"
+  },
+  {
+    "file": "Feit/SourceUnitaryStaircaseHeisenbergR3.lean",
+    "bytes": 4989,
+    "sha256": "2d98bc2ce98cf551033efaf5bf36c8a1a9f2a03971159e4ae6ee577bd62ac50c"
+  },
+  {
+    "file": "Feit/SpecializedHallLittlewoodBasisR3.lean",
+    "bytes": 5630,
+    "sha256": "c9b7cd668d09b88de4cab05f9dfba288188c6de4daf3521bbdf5a66e9a053c38"
+  },
+  {
+    "file": "Feit/SpecialLinearCorrectedGraphR6.lean",
+    "bytes": 4859,
+    "sha256": "019e5426de07aaf09659ac8cdad484d46d1325cc4f87931a47a2077a60f9ec87"
+  },
+  {
+    "file": "Feit/SpecialLinearLaurentCentralizerR6.lean",
+    "bytes": 4173,
+    "sha256": "58f69610026821ed1693b860ee01ed661d06c51c6467a94628af7d599c3b734b"
+  },
+  {
+    "file": "Feit/SpecialLinearWeightBlocksR6.lean",
+    "bytes": 5533,
+    "sha256": "53115a4f3c33bc3d9df1f46e4d39d826f66ab53537a3023bac43ccf6df432c81"
+  },
+  {
+    "file": "Feit/StabilizerDeterminantCorrectionR3.lean",
+    "bytes": 3065,
+    "sha256": "787c80eb494e08703b100da2cc6170f134074874391326e1d69799a83fdf1de2"
+  },
+  {
+    "file": "Feit/StaircaseDimensionR3.lean",
+    "bytes": 1540,
+    "sha256": "b9f63fb530da152237c2f4bd2d313f74c99b039bdca328921e40640dae33a308"
+  },
+  {
+    "file": "Feit/StaircaseInductionRestrictionR3.lean",
+    "bytes": 5044,
+    "sha256": "f744db50c139334e71a4f049c482efa4dbf5d27dd631b8c6eb7fa3ef7787ff70"
+  },
+  {
+    "file": "Feit/StaircasePartitionModelR3.lean",
+    "bytes": 2879,
+    "sha256": "40f573279e0100e3f9b9fc3fc227cb97ae270f386477d86b475c5fd730ba1bae"
+  },
+  {
+    "file": "Feit/StaircaseYoungDiagramsR2.lean",
+    "bytes": 5617,
+    "sha256": "a46b3e37b5bbad752a0260801ab11c4236a36271fd7f4a096423833cf76cba96"
+  },
+  {
+    "file": "Feit/StandardGeneralUnitaryAutomorphismsR3.lean",
+    "bytes": 3669,
+    "sha256": "0f83238d0171c1d971b601aadca23fe27df18d93f6138c55a9967af3b9d1a497"
+  },
+  {
+    "file": "Feit/StandardLinearAutomorphismsR3.lean",
+    "bytes": 3306,
+    "sha256": "b2e5091c990df6242751724d0cc357848b5b8b6aafb152149ddc23b9622f3c80"
+  },
+  {
+    "file": "Feit/StandardLinearInductionR3.lean",
+    "bytes": 7335,
+    "sha256": "c97cc7582522cf18157dc37dcdf0f09fcb7a5e0037b5728002929b3f64833c12"
+  },
+  {
+    "file": "Feit/StandardLinearRestrictionPairingR3.lean",
+    "bytes": 4142,
+    "sha256": "34ec452e350519b67098461758b8c3a28c37ebd75ec729bc9d92c0110ecd7072"
+  },
+  {
+    "file": "Feit/StandardLinearStringInductionR3.lean",
+    "bytes": 2619,
+    "sha256": "670d4e75083927838cbe68c691283c2b8299c12c68dd86fa5d2738633434b046"
+  },
+  {
+    "file": "Feit/StandardMatrixReindexConjugationR3.lean",
+    "bytes": 3698,
+    "sha256": "5352617a25fad31cb405d57d0998acf4379cb32d54fc4fa881feb32d2a4a5f4f"
+  },
+  {
+    "file": "Feit/StandardSpecialUnitaryAutomorphismsR3.lean",
+    "bytes": 5188,
+    "sha256": "5a4282efa1ef5b7d8a7060c03fced578b44caa0c437453b5e4f627d76ee82b53"
+  },
+  {
+    "file": "Feit/StandardUnitaryAbsoluteCommutantR6.lean",
+    "bytes": 4975,
+    "sha256": "70abd33fc7b51e9fa6f9c3bebe26d3d2516f9b472d2380d2dcdd14cd09ff6350"
+  },
+  {
+    "file": "Feit/StandardUnitaryCenterEquivalenceR6.lean",
+    "bytes": 6532,
+    "sha256": "b3ce231c573340c578492ec81a171c7453e0e2ca30db9f35ba1919a4c3ce5889"
+  },
+  {
+    "file": "Feit/StandardUnitaryCenterScalarR6.lean",
+    "bytes": 5767,
+    "sha256": "8f5a1978ef0c0b7454d6fe907567456fc0d3245906cf0092e75d26d635b08269"
+  },
+  {
+    "file": "Feit/StandardUnitaryDeterminantQuotientR3.lean",
+    "bytes": 5757,
+    "sha256": "04c001b43c3dfaead8799b1eced43a7ba7907699d815b498a17c259d6c88f372"
+  },
+  {
+    "file": "Feit/StandardUnitaryFixedPointsR6.lean",
+    "bytes": 6222,
+    "sha256": "026292929aa836766321c4bf1a9af723741004ad93d03b2db1030242d1bed0ad"
+  },
+  {
+    "file": "Feit/StandardUnitaryFullPairSupplementR3.lean",
+    "bytes": 3578,
+    "sha256": "aad2913f6ad003eba1bad30cec64fc25f0908f08247db83e71a52587624df12d"
+  },
+  {
+    "file": "Feit/StandardUnitaryGraphNonInnerR7.lean",
+    "bytes": 5166,
+    "sha256": "57971c8037130a53def73fcf925147d1b5b9d047717eb7ead77b68ac732ee413"
+  },
+  {
+    "file": "Feit/StandardUnitaryInductionR3.lean",
+    "bytes": 9412,
+    "sha256": "06be6fd9734096a2d3693b66e60c02de42749055026fea997628086983e93430"
+  },
+  {
+    "file": "Feit/StandardUnitaryLangRecognitionR7.lean",
+    "bytes": 4018,
+    "sha256": "435f6273ab93e3f6e2e30e0628e799b5f6cfdcf307f8297a1176967a92d1167b"
+  },
+  {
+    "file": "Feit/StandardUnitaryMatrixActionsR7.lean",
+    "bytes": 3733,
+    "sha256": "c1e4c75546110708d8fa276b65b200a6fba528b719802a599442afbc39fcc121"
+  },
+  {
+    "file": "Feit/StandardUnitaryNaturalIrreducibilityR6.lean",
+    "bytes": 4363,
+    "sha256": "f770b05116c342970281954eb65231f880fb6ceb4fccda7f4f49457c81960ce5"
+  },
+  {
+    "file": "Feit/StandardUnitaryOuterFactorsR7.lean",
+    "bytes": 5864,
+    "sha256": "9061514282e7c555faa4549d10ff6d2838ad51483226aefed8c28b87f31d159d"
+  },
+  {
+    "file": "Feit/StandardUnitaryPrimaryDataNR3.lean",
+    "bytes": 1859,
+    "sha256": "ecfd4eb670f3e0873e64a2dc80b3d714537d239a9d469b4e646698557d059911"
+  },
+  {
+    "file": "Feit/StandardUnitaryPrimaryDataR3.lean",
+    "bytes": 4073,
+    "sha256": "c93b479d155f00e49b918de73d606709aefe32f5f751ce90da18018752de067c"
+  },
+  {
+    "file": "Feit/StandardUnitaryQuotientGenerationInputR3.lean",
+    "bytes": 2561,
+    "sha256": "aa51c7f8c22aaa19e75c65d49aae0202fbad843d722c471ecb2efec4bf87962a"
+  },
+  {
+    "file": "Feit/StandardUnitaryRestrictionPairingR3.lean",
+    "bytes": 5549,
+    "sha256": "7d6b80af54b7c65dd64bab420d8945564ffa335f409dca9b5a617fe65354a2da"
+  },
+  {
+    "file": "Feit/StandardUnitaryStabilizerImageR7.lean",
+    "bytes": 3759,
+    "sha256": "b9c371f36d1a959924078dd80080094a07f3a8eaca7f4c93cb8ae99fa21f5438"
+  },
+  {
+    "file": "Feit/StandardUnitaryStringInductionR3.lean",
+    "bytes": 6067,
+    "sha256": "51d9b672c4082f0f24e12d7b24f6cb6d605200c2afdfa67828e0509db94a81f5"
+  },
+  {
+    "file": "Feit/StandardUnitaryUnipotentSubgroupR3.lean",
+    "bytes": 3953,
+    "sha256": "ebc474022fdb05fde7d742d82f1fe5632aa690452704e38c60e8c2eb3bdeab78"
+  },
+  {
+    "file": "Feit/StarCayleyR2.lean",
+    "bytes": 6120,
+    "sha256": "c385da567da4b5134ce3397b097dcd0c127b21d1580b0f2b047a61231eee9c29"
+  },
+  {
+    "file": "Feit/SubgroupCoordinateSquareR6.lean",
+    "bytes": 1398,
+    "sha256": "3b8b2f54a86807e847f01dfc4ba432c6f04e45298698bcbb281325151a584206"
+  },
+  {
+    "file": "Feit/SubgroupIndex.lean",
+    "bytes": 3473,
+    "sha256": "9c7fc007b0fbf9be9c6eece8cb8c11ab3f0957414ab5c502d67f4f4905461b7a"
+  },
+  {
+    "file": "Feit/SurjectiveCentralLift.lean",
+    "bytes": 2611,
+    "sha256": "af708ddf0b47ff3924d7b8c90582d0e6ab54faca96fff35d6ec438712fae04c4"
+  },
+  {
+    "file": "Feit/SymmetricMonomialOrbitCoordinatesR3.lean",
+    "bytes": 6156,
+    "sha256": "953e251ac7f379a14e4e49193e11b74aa8494c3defca00b3dd3515465d6522bc"
+  },
+  {
+    "file": "Feit/TensorCharacterFields.lean",
+    "bytes": 7103,
+    "sha256": "5aa0ed0a28790e3220a92e0f855450abc78eb732402f71ccb4a8d0f88107258c"
+  },
+  {
+    "file": "Feit/TensorCharacterNormalization.lean",
+    "bytes": 8653,
+    "sha256": "1dfad405e41ba6ecb97736a431f0d277bc19e9322c39fb4f8374ae9e6f7edbda"
+  },
+  {
+    "file": "Feit/TorusFourierCoefficientFieldR3.lean",
+    "bytes": 8680,
+    "sha256": "509084d66b0b9c6e1b64d4f69ad49caddaaef27e8f08099409a8e54496a7039f"
+  },
+  {
+    "file": "Feit/TorusFourierWeightedR3.lean",
+    "bytes": 2651,
+    "sha256": "582f0ff4faa0ec68635fc5fcfb592ad4da06e6a24aad563a8c65cbce980544a5"
+  },
+  {
+    "file": "Feit/TraceAdditiveCharacterTransportR2.lean",
+    "bytes": 5125,
+    "sha256": "14de9d1815982e3f97b85f99ee047562a5ac55262b1eff53560ad7a3b3824614"
+  },
+  {
+    "file": "Feit/TwistedAlgebraAction.lean",
+    "bytes": 2986,
+    "sha256": "eac886b23337fcb99ae444c7368191b77c9f2e10b69519774b4138b5aaf003a1"
+  },
+  {
+    "file": "Feit/TwistedAveraging.lean",
+    "bytes": 4525,
+    "sha256": "c5d61116e0b08c37b2e3f21a519a33b694307b5b74cb722ef62266221147d512"
+  },
+  {
+    "file": "Feit/TwistedBlockDimension.lean",
+    "bytes": 4601,
+    "sha256": "8ff6d97e731a9a7ebcc2db5cfda1b1a895ef95910c2d75d539ac0f3fd2e6cdc0"
+  },
+  {
+    "file": "Feit/TwistedCenter.lean",
+    "bytes": 5282,
+    "sha256": "3ea95f098d7a4f79b32645712dc0f4c1bd84df2cdbe9fb842cee9dc0302a6516"
+  },
+  {
+    "file": "Feit/TwistedCenterDimension.lean",
+    "bytes": 3801,
+    "sha256": "08551d3700c72db5239034e1f1438d108c02fbeb2006bcdf585a3c2e490c0a4e"
+  },
+  {
+    "file": "Feit/TwistedCenterFree.lean",
+    "bytes": 7368,
+    "sha256": "b067af0fdfc8d9492d3384614646c1e4bea9df6ec2dfa70d50b6ef46104575a0"
+  },
+  {
+    "file": "Feit/TwistedDegreeOne.lean",
+    "bytes": 2108,
+    "sha256": "cacac1a34c1b036505faa3a46c1c3774310c719939607b0aeb640281572c1582"
+  },
+  {
+    "file": "Feit/TwistedDegreeParity.lean",
+    "bytes": 1791,
+    "sha256": "32de7f889b449627a9d0350bc7bf6050c4e1536d902b98ef122803e20b606832"
+  },
+  {
+    "file": "Feit/TwistedGroupAlgebra.lean",
+    "bytes": 5774,
+    "sha256": "128050ec46c8da34f374ada618fca840951ab579e4ab3d9476f736e23041ecb6"
+  },
+  {
+    "file": "Feit/TwistedGroupAlgebraUnits.lean",
+    "bytes": 1796,
+    "sha256": "2214e1ac4e564471b6fb7496a070e4e7b0a571aba99043dfbc4ad614e948c2f4"
+  },
+  {
+    "file": "Feit/TwistedMatrixBlocks.lean",
+    "bytes": 4378,
+    "sha256": "d03463313589e9d7b252674fe6f5b7a8c509ef2fc171e1e1184fa8a0a6973332"
+  },
+  {
+    "file": "Feit/TwistedOperatorModules.lean",
+    "bytes": 3619,
+    "sha256": "508f0c973ba664386c61026a05ab9e7af47bc7c38a9707d5507cd1739d7c7c0a"
+  },
+  {
+    "file": "Feit/TwistedPrimitiveBlocks.lean",
+    "bytes": 3994,
+    "sha256": "4b4daa28a0c7514bd6636fe3eec2873a8259313dd72147995dfa462af55d7277"
+  },
+  {
+    "file": "Feit/TwistedProjectiveDegrees.lean",
+    "bytes": 2834,
+    "sha256": "81eb216fd9c4be646f7f672873a04f8e59f7758b0dcdca693980e7ae5f6db780"
+  },
+  {
+    "file": "Feit/TwistedSemisimple.lean",
+    "bytes": 3304,
+    "sha256": "3248ef144a3fbec27a50903b182894ab044a8f7471a0dc341f02e1381825e2a3"
+  },
+  {
+    "file": "Feit/TwistedSimpleDegrees.lean",
+    "bytes": 2960,
+    "sha256": "ada8e05446e94b9bc1e94857be99a121385520b91439b26c3831d610a1deeba5"
+  },
+  {
+    "file": "Feit/TwistedSimpleModules.lean",
+    "bytes": 5206,
+    "sha256": "bcd906cf0440f009609ad480b4a0f0c87ab3702540759e120208b44db8c3ecc0"
+  },
+  {
+    "file": "Feit/TwoPrimeGroupImage.lean",
+    "bytes": 1735,
+    "sha256": "089902a831e41511d5bc8638c1f0228abf8ebc1e6f2c70ad27e4780bff56764e"
+  },
+  {
+    "file": "Feit/UnipotentCharacterCoordinatesR3.lean",
+    "bytes": 4564,
+    "sha256": "80d0c7d28e312e61391441de0cb7ba2682f663f8f8e16f10c1c7d7042cf3872e"
+  },
+  {
+    "file": "Feit/UnitaryDeterminantRestrictionR4.lean",
+    "bytes": 4729,
+    "sha256": "502211fcbf2011172965a76832a17207c165267185d88060ef6afc944f88f072"
+  },
+  {
+    "file": "Feit/UnitaryStaircaseInductionR3.lean",
+    "bytes": 8525,
+    "sha256": "1a64d4a10c76b0ea834cec8cd22a154999607daefddc445375cf842c4751a38f"
+  },
+  {
+    "file": "Feit/UnitaryStaircaseParametersR3.lean",
+    "bytes": 1718,
+    "sha256": "226d511792b2c63fc4d99a2dcb6e814497590b33034ba509b4c1c6a49ed943dd"
+  },
+  {
+    "file": "Feit/UniversalCentralCover.lean",
+    "bytes": 4745,
+    "sha256": "650e1b2f92ecb4035a71173e6ecb36567da43550c1676abe6f3d72ed816c5ba3"
+  },
+  {
+    "file": "Feit/UniversalCoverActions.lean",
+    "bytes": 2357,
+    "sha256": "314e506b5dfd03d5f176f19c49707d077c2b5d3f320286a417b56a9a0b08f284"
+  },
+  {
+    "file": "Feit/UniversalIntermediateCover.lean",
+    "bytes": 7261,
+    "sha256": "141b6d87366f82d25991be7c9399549519c32c2e85034bf0560b64ab0249ca86"
+  },
+  {
+    "file": "Feit/UniversalProductCoordinates.lean",
+    "bytes": 3751,
+    "sha256": "0e6477f1ff83d38bd357f1bc5f257280eef36a8a2a3ad3fc3e58b7941f19e811"
+  },
+  {
+    "file": "Feit/UniversalProductCover.lean",
+    "bytes": 5828,
+    "sha256": "d90a543456aea8ced2acfdccf2ca19bc94deec5df25cc3f773de48616a4ca90c"
+  },
+  {
+    "file": "Feit/VirtualCentralizerTheorem.lean",
+    "bytes": 8331,
+    "sha256": "5c9df16084b17c29dd688551c3097aa24722307652ab9bf0a46b959b77dc37b4"
+  },
+  {
+    "file": "Feit/VirtualDeterminant.lean",
+    "bytes": 8049,
+    "sha256": "2505c77c77e5097a73870371688b232041b13a4664326ab57fe66cd87265572c"
+  },
+  {
+    "file": "Feit/VirtualDeterminantChosenExtensions.lean",
+    "bytes": 3925,
+    "sha256": "b996c7f83f38fede211f5224f2937d3e6219553c2a618a3ae61a707782442544"
+  },
+  {
+    "file": "Feit/VirtualDeterminantCorrection.lean",
+    "bytes": 4417,
+    "sha256": "e26829070743713d4c626095073a6f7b47bed550022e5098734cc904a4cc901e"
+  },
+  {
+    "file": "Feit/VirtualDeterminantGalois.lean",
+    "bytes": 9129,
+    "sha256": "ddf4d3b00dc6f6862366e4c4bf3cfbec48beed6608699500db041caf3077559e"
+  },
+  {
+    "file": "Feit/VirtualDeterminantMultiplicityReturn.lean",
+    "bytes": 3834,
+    "sha256": "e2ce9db5d7d4569e8fbca4ae80f100fccbfadd4c131b8ce93f94f8c521a668a4"
+  },
+  {
+    "file": "Feit/VirtualDeterminantScalarCorrection.lean",
+    "bytes": 4836,
+    "sha256": "0d679331500802354e88a49d7d7463ea79a961f0e23dcc53d6f25e5f80da1642"
+  },
+  {
+    "file": "Feit/VirtualDeterminantTheorem.lean",
+    "bytes": 4007,
+    "sha256": "03486d83a38d89d532136698446140eb3fe1ae4f294c7fae33dcb2f256a54186"
+  },
+  {
+    "file": "Feit/VirtualDiagonalCentralizer.lean",
+    "bytes": 5410,
+    "sha256": "eb4db50bf5e6f1698840eaccb0bbb1062108f326dd6249840a079047a8e94ea5"
+  },
+  {
+    "file": "Feit/VirtualDiagonalKernels.lean",
+    "bytes": 2965,
+    "sha256": "8921b26a6b44adb9ac7ac4455755419f4414244523eaf2dec20eea19a9f9d724"
+  },
+  {
+    "file": "Feit/VirtualFiberProduct.lean",
+    "bytes": 4201,
+    "sha256": "f1e7dbc9777fde2546cb0da4dd17629eb17d573ee596ec18a1de29fa27d04564"
+  },
+  {
+    "file": "Feit/VirtualFiberProductCentralizer.lean",
+    "bytes": 2618,
+    "sha256": "5c55c11d27f12bbc09f290ff125454f81ba28ee6e9e0c9c6b3fa1d7c757205b3"
+  },
+  {
+    "file": "Feit/VirtualFiberProductExtensionReturn.lean",
+    "bytes": 1702,
+    "sha256": "6c39e2ebe62ae8526888636b7fc8900176fe88706dfca69c4e080a8347891bc7"
+  },
+  {
+    "file": "Feit/VirtualFiberProductGaloisTransport.lean",
+    "bytes": 3392,
+    "sha256": "67938e57b882449e2ddce0e1b38bcf378a773fb773d067ae8f8c91f5d586410b"
+  },
+  {
+    "file": "Feit/VirtualFiberProductMultiplicity.lean",
+    "bytes": 3521,
+    "sha256": "8e0b9ac40d5f98a9f79f83a6423bdfa3ac1834f6965253801d7bcb4d9e060434"
+  },
+  {
+    "file": "Feit/VirtualFiberProductReturns.lean",
+    "bytes": 3949,
+    "sha256": "5f512531f007ae601114be4dc80b1206fd612a3e2e9b221a733afc043f0ece53"
+  },
+  {
+    "file": "Feit/VirtualFiberProductSource.lean",
+    "bytes": 2541,
+    "sha256": "80dfb26f48ec58c75c16b08ed43fcdbb8e58cb65bd265ad56c7f6eca05cfd029"
+  },
+  {
+    "file": "Feit/VirtualFiberProductTensor.lean",
+    "bytes": 4540,
+    "sha256": "f037702482a9ce7aebf5f560350f9ba3c4c488032f7a3bb68aecc383a06626ae"
+  },
+  {
+    "file": "Feit/VirtualFiberProductTransport.lean",
+    "bytes": 5217,
+    "sha256": "1eef1fb066af5899bd78aa5a4d9d7a66d8ea3a4cf7f7ba678654b0ada8f642c1"
+  },
+  {
+    "file": "Feit/VirtualInflation.lean",
+    "bytes": 2789,
+    "sha256": "411b468d4e8a76d1ad115fb695608da791dd15989f938ee611d049df958802b0"
+  },
+  {
+    "file": "Feit/VirtualMultiplicity.lean",
+    "bytes": 4088,
+    "sha256": "72b8cfbb8aabfee80afdad551c60b36fcb6075e57ebb88d351929f37618a5908"
+  },
+  {
+    "file": "Feit/VirtualMultiplicityCharacter.lean",
+    "bytes": 6320,
+    "sha256": "7018688e77be32f663c53da027be813193f2c1ab9929a7a21d6c746e54ee510e"
+  },
+  {
+    "file": "Feit/VirtualMultiplicityGalois.lean",
+    "bytes": 5047,
+    "sha256": "f73c56389597ead847fa889d048e255e1488216b5ea464540f1e3ef77887b501"
+  },
+  {
+    "file": "Feit/VirtualMultiplicityLine.lean",
+    "bytes": 1177,
+    "sha256": "bcb185f661457e561e519c077fa3aa5f10adb4496d6bd7b5cd6525feb988ad97"
+  },
+  {
+    "file": "Feit/VirtualMultiplicityNaturality.lean",
+    "bytes": 3860,
+    "sha256": "5e0c01acf63cc1b1e037b052368d8ea06c15b4ff0ea997d2ed2ad2c0eb083930"
+  },
+  {
+    "file": "Feit/VirtualMultiplicityReturn.lean",
+    "bytes": 2832,
+    "sha256": "09f9d3724b8848eefc223e28b872c6197b2e13fe44130b402241204492c31181"
+  },
+  {
+    "file": "Feit/VirtualMultiplicityReturnRealization.lean",
+    "bytes": 2374,
+    "sha256": "ea26d64c0ae421cc3c6b919631d0f1a46bb186558acb76582bffac57e96d338e"
+  },
+  {
+    "file": "Feit/VirtualMultiplicityScalar.lean",
+    "bytes": 1929,
+    "sha256": "7fe98568b7ebe6e03332bf7d0f6ff8d8fd9518ff6de405278d16b8351c5d9690"
+  },
+  {
+    "file": "Feit/VirtualMultiplicityScalarDeterminant.lean",
+    "bytes": 4052,
+    "sha256": "a7c286709ac47cacb8e4d7aba25d677e4decfb197dcb8c48d7de340273355cf1"
+  },
+  {
+    "file": "Feit/VirtualMultiplicityScalarExtension.lean",
+    "bytes": 2386,
+    "sha256": "4d871eae2fb40f4b94388473715145bbd3ba18d5efb2a1c115f8b4252c5c3db2"
+  },
+  {
+    "file": "Feit/VirtualMultiplicityTwist.lean",
+    "bytes": 4653,
+    "sha256": "8d2ee685110508c71986ddce03922cb973c8e264631f5d4229d97143fa3dc64d"
+  },
+  {
+    "file": "Feit/VirtualMultiplicityTwistCharacter.lean",
+    "bytes": 2452,
+    "sha256": "38f81798c7ffb4759ec1241985e41aa56601f952de499f7f96b9b5f5d87b44b0"
+  },
+  {
+    "file": "Feit/WeightCentralizerGraphSemilinearR6.lean",
+    "bytes": 5273,
+    "sha256": "2fd1663afb3ca83e05312e0a0edd09feefa3b3aa785b538af8b622a06ae755ef"
+  },
+  {
+    "file": "Feit/WeightCentralizerSemilinearR6.lean",
+    "bytes": 2972,
+    "sha256": "62ded448e5dcd2d033133cb8104a03df3b124388d0bafd842b6d148bc273b019"
+  },
+  {
+    "file": "Feit/WeightedAffineGraphActionsR6.lean",
+    "bytes": 3236,
+    "sha256": "2d8bb3b2ac742fa4f87f4a7bd92adf3744f2e55f3d7b7e7d64f66409a9ad8bae"
+  },
+  {
+    "file": "Feit/WeightedCayleyFiltrationR2.lean",
+    "bytes": 5118,
+    "sha256": "de87dd142c8746af7c8a283822448b690858224e3eab2dda4037dfbad8dfe840"
+  },
+  {
+    "file": "Feit/WeightedGraphSupportClassificationR6.lean",
+    "bytes": 3245,
+    "sha256": "e54058582dd42a40e521b1a9095e5295b29048e0869dd86de6fd10373b880153"
+  },
+  {
+    "file": "Feit/WeightedGraphTraceTransportR3.lean",
+    "bytes": 4431,
+    "sha256": "a84049b0c7185c9f54fc6f281bfe6e2272c020567d6812bcae836757c5f33bd6"
+  },
+  {
+    "file": "Feit/WeightedHermitianGradeR2.lean",
+    "bytes": 3221,
+    "sha256": "e1ca798acd50d8de91ce9cf9d9a4c1b6ae280caad34292494fc5e21f4b6867c2"
+  },
+  {
+    "file": "Feit/WeightedMatrixComponentsR2.lean",
+    "bytes": 2597,
+    "sha256": "f5a071410ed16f915e6fef42df9bbd5b968b61310c579665771756fe14489f45"
+  },
+  {
+    "file": "Feit/WeightedMatrixFiltrationR2.lean",
+    "bytes": 4329,
+    "sha256": "bc7213d91cb9510ae89c058de0f6ee6fd9f97fa3a02a08b358650199ae2ada4a"
+  },
+  {
+    "file": "Feit/WeightedPowerImageR3.lean",
+    "bytes": 1960,
+    "sha256": "cf2b574965eec65bbcb6f5a0fe354e6dfb75fc5a8449bf62c3da94e4a57cf39c"
+  },
+  {
+    "file": "Feit/WeightedReversalHermitianR2.lean",
+    "bytes": 6896,
+    "sha256": "62a76222a2b6fa2d83c2d89b27530d01c660aa0258ca98d0ad4f399754d423aa"
+  },
+  {
+    "file": "Feit/WeightedScalarStabilizerR6.lean",
+    "bytes": 3839,
+    "sha256": "779865d722312ab708e51a737e085dd0f65a40777d4c54a346d0631bcda38f77"
+  },
+  {
+    "file": "Feit/WeightedStaircaseColourR6.lean",
+    "bytes": 3611,
+    "sha256": "c4ab0e21f71fb483b8c7f0bd3c0c8003242e4ac8bdcdedb7f0f82e37ceaff773"
+  },
+  {
+    "file": "Feit/WeightedStaircaseFamiliesR6.lean",
+    "bytes": 3797,
+    "sha256": "d92e5adda42f1a36288924159ea2be522bf17dc1427ba502785ef299538331fb"
+  },
+  {
+    "file": "Feit/WeightedStaircaseSupportR6.lean",
+    "bytes": 3360,
+    "sha256": "08c426204074f6b6468d23037c28717b80b6aeda1fb7b8b594558dc97eb3f042"
+  },
+  {
+    "file": "Feit/WeightedTraceFunctionalR2.lean",
+    "bytes": 3533,
+    "sha256": "f54e91831cd4c7b07f62367fd7ada38711738992123981b6c74cd4c0625575cd"
+  },
+  {
+    "file": "Feit/WeightedUnipotentLeadingQuotientR2.lean",
+    "bytes": 5172,
+    "sha256": "fddad782fbfb7bcdfbf79206b719e82a8354127f7c0002700282d2e73fe50afb"
+  },
+  {
+    "file": "Feit/WeightedUnipotentLeadingTermsR2.lean",
+    "bytes": 7064,
+    "sha256": "0e75025f36e25b7970ff9ae58e0940be8c161e33eb4a177bdc1a880fb85dfffd"
+  },
+  {
+    "file": "Feit/WeightedUnipotentNoncentralR3.lean",
+    "bytes": 5944,
+    "sha256": "1a158ca37294b5c233c91108a032e861629cf5c6f75c974c424e009ed9e59321"
+  },
+  {
+    "file": "Feit/WeightedUnipotentPGroupR2.lean",
+    "bytes": 3886,
+    "sha256": "f7a60f0da9a4255b9ff9f1a56e97173da412397b078b1b6ad76314e6edee9213"
+  },
+  {
+    "file": "Feit/WeightedUnipotentSpecialLinearR2.lean",
+    "bytes": 2405,
+    "sha256": "7f586a849ba46c35dc9b3270034a13e00161b6a386b99f6c207ff44a27c11ac9"
+  },
+  {
+    "file": "Feit/WeightedUnipotentSubgroupsR2.lean",
+    "bytes": 5034,
+    "sha256": "ec8962bceb45f273f0c77c93ac906887aca5fcf8ee1c7ca7487a4621b98c0f9a"
+  },
+  {
+    "file": "Feit/WeightedUnipotentThetaInvarianceR2.lean",
+    "bytes": 4657,
+    "sha256": "907787ead3ec7566f46d1e3d5a2e9a3431eb41a09879172255ba15a844b01360"
+  },
+  {
+    "file": "Feit/WeightedUnipotentTraceCharacterR2.lean",
+    "bytes": 4936,
+    "sha256": "04a95d2b80393f5b97044585c2cf535cbd1a67b07351343c65518bb72e62e1be"
+  },
+  {
+    "file": "Feit/WeightedZeroGradeBlocksR3.lean",
+    "bytes": 5828,
+    "sha256": "8ece03af6bad5f6841837efe1ded097b391b0f4d91848651b374ae697e0f48fc"
+  },
+  {
+    "file": "Feit/WeightedZeroGradeUnitsR3.lean",
+    "bytes": 4474,
+    "sha256": "690691678271a3b9b3530a007715a521104c3b47e391b86da67bd2ae1ef15f22"
+  },
+  {
+    "file": "Feit/WreathCentralizer.lean",
+    "bytes": 5160,
+    "sha256": "ec63d94e5d01087e271bd77e974557fbe5d3d9272eacd4a4319d396a59e51f22"
+  },
+  {
+    "file": "Feit/WreathFunctor.lean",
+    "bytes": 3242,
+    "sha256": "e64e95af26a1034461fd1812b8ba645021e889a9f0b46a784d406eb5c4faedfd"
+  },
+  {
+    "file": "Feit/WreathNormalization.lean",
+    "bytes": 3654,
+    "sha256": "6efc079a17a760971f75afc818ac3c6565683a1790591091deca907ed42350a3"
+  },
+  {
+    "file": "Feit/WreathProduct.lean",
+    "bytes": 6784,
+    "sha256": "e48a8834903066dfa2f2b60bf433af09c198f594c786cfe42b4b2206357ac613"
+  },
+  {
+    "file": "Feit/WreathStabilizerImage.lean",
+    "bytes": 5045,
+    "sha256": "71f36785a066a25068c86939fcc4b5a1801357cf52be0d07c5b9ac37680982d4"
+  },
+  {
+    "file": "Feit/WreathTensor.lean",
+    "bytes": 3679,
+    "sha256": "79ad92155807091ca24a988102eaec4374f3149910478873178bb0556dfe993c"
+  },
+  {
+    "file": "Feit/WreathTensorIrreducibility.lean",
+    "bytes": 3417,
+    "sha256": "c0f0eb4552b1f439942a42827ce3bc576869c54d638ffb8fc633ba9c7a8642fb"
+  },
+  {
+    "file": "Feit/WreathTensorReturns.lean",
+    "bytes": 3004,
+    "sha256": "badf2086a705b48648b66c423f7a0451ad4553f5a6200241c8e0f98029fddc32"
+  },
+  {
+    "file": "Feit/WreathTensorTrace.lean",
+    "bytes": 2228,
+    "sha256": "602ae052715e33a3ca86f113d470bee357b48dbec0ec1800cad1e9a701ae6406"
+  },
+  {
+    "file": "lake-manifest.json",
+    "bytes": 3694,
+    "sha256": "f72d625cecad6c293e68b92eb6147a2c6df739e66fbc49c4de2e4de540b01b03"
+  },
+  {
+    "file": "lakefile.toml",
+    "bytes": 548,
+    "sha256": "54db32254883235f1a0be7060637b6361c9b86fc37fa768b78c307e967a6e7a8"
+  },
+  {
+    "file": "lean-toolchain",
+    "bytes": 25,
+    "sha256": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71"
+  },
+  {
+    "file": "LICENSE-mathlib",
+    "bytes": 11558,
+    "sha256": "e03ba41d7fab20700769fe4118bab50d800cb74f990353a05d2f5fff1c228363"
+  },
+  {
+    "file": "provenance/ORIGINAL-DELIVERY-README.txt",
+    "bytes": 4226,
+    "sha256": "f96408189cc1d935aabb5b2c763fdd3fa45586ec4e4969f6d3f3d3476bc33501"
+  },
+  {
+    "file": "README.md",
+    "bytes": 1840,
+    "sha256": "398fb59d2b1c9460d9c06382a47679ba0d199c4d930f6eea7190cd779f2363f9"
+  },
+  {
+    "file": "SECTION14-THEOREM-LEAN-INDEX-V2.txt",
+    "bytes": 20951,
+    "sha256": "f9fa46f83f26082a90ad81c39273e896afe6eb9e15105ca9220f1f339f979044"
+  },
+  {
+    "file": "SOURCE-INVENTORY.json",
+    "bytes": 284832,
+    "sha256": "be41a44a610183052a177a7486043a50f40f9049902658eadfb3fc02f004d8e5"
+  }
+]

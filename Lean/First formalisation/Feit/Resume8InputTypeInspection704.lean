@@ -1,0 +1,7 @@
+import Feit.ReferenceDLCompactSupportInterfaceR8
+
+set_option pp.maxSteps 1000000
+set_option pp.universes true
+noncomputable section
+#check @Feit.ReferenceDLCompactSupportInterfaceR8.ReferenceInductionInput
+#print Feit.ReferenceDLCompactSupportInterfaceR8.ReferenceInductionInput

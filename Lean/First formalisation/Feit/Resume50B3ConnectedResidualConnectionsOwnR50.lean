@@ -1,0 +1,80 @@
+import Feit.AxiomGate
+import Feit.B3ConnectedOriginalLeviUpperR50
+import Feit.B3ConnectedOriginalLeviReturnR50
+import Feit.B3ConnectedOriginalResidualUpperR50
+import Feit.B3ConnectedOriginalResidualMultiplicityR50
+import Feit.B3ConnectedOriginalResidualReturnR50
+import Feit.B3ConnectedOriginalResidualMatchedR50
+import Feit.B3ConnectedOriginalJordanR50
+import Feit.B3ConnectedOriginalResidualHCBindingR50
+
+/-! First new-only residual/Jordan connection audit: 32 selected values, 24 limited direct controls, eight module gates/inventories and eight qualified 20k type reports. Source is structural-only in inventory. All eight exact mathematical parents must actually pass, with refreshed source pins, before first admission. The already audited first connected cohort and other owners' principal cohorts are excluded. Original source applicability and whole conclusion remain separate; no old proof replay. -/
+open Lean Meta Elab Command
+set_option Elab.async false
+set_option pp.maxSteps 20000
+set_option pp.deepTerms false
+run_cmd do
+  for declaration in #[`Feit.B3ConnectedOriginalLeviUpperR50.originalLambda, `Feit.B3ConnectedOriginalLeviUpperR50.originalGenerator, `Feit.B3ConnectedOriginalLeviUpperR50.original_covariance, `Feit.B3ConnectedOriginalLeviUpperR50.original_period, `Feit.B3ConnectedOriginalLeviUpperR50.originalLeviUpper, `Feit.B3ConnectedOriginalLeviUpperR50.originalLeviUpper_normal, `Feit.B3ConnectedOriginalLeviUpperR50.originalLeviUpper_generator, `Feit.B3ConnectedOriginalLeviReturnR50.fieldQuotient, `Feit.B3ConnectedOriginalLeviReturnR50.fieldQuotient_generator, `Feit.B3ConnectedOriginalLeviReturnR50.leviLine, `Feit.B3ConnectedOriginalLeviReturnR50.leviLine_generator, `Feit.B3ConnectedOriginalLeviReturnR50.original_levis_same_return, `Feit.B3ConnectedOriginalResidualUpperR50.originalSelected, `Feit.B3ConnectedOriginalResidualUpperR50.originalSelected_normal, `Feit.B3ConnectedOriginalResidualUpperR50.originalSelected_same_return, `Feit.B3ConnectedOriginalResidualMultiplicityR50.original_normal_multiplicity, `Feit.B3ConnectedOriginalResidualMultiplicityR50.original_normal_multiplicity_one, `Feit.B3ConnectedOriginalResidualReturnR50.originalLambda, `Feit.B3ConnectedOriginalResidualReturnR50.originalXi, `Feit.B3ConnectedOriginalResidualReturnR50.originalXi_normal, `Feit.B3ConnectedOriginalResidualReturnR50.original_residual_upper_same_root, `Feit.B3ConnectedOriginalResidualMatchedR50.original_residual_matched, `Feit.B3ConnectedOriginalJordanR50.parameter_square, `Feit.B3ConnectedOriginalJordanR50.original_order_two, `Feit.B3ConnectedOriginalJordanR50.coefficient_label_fixed, `Feit.B3ConnectedOriginalJordanR50.inner_label_fixed, `Feit.B3ConnectedOriginalJordanR50.original_field_eq_bot, `Feit.B3ConnectedOriginalJordanR50.original_field_label_fixed, `Feit.B3ConnectedOriginalJordanR50.original_positive_field_fixed, `Feit.B3ConnectedOriginalResidualHCBindingR50.original_lambda_character, `Feit.B3ConnectedOriginalResidualHCBindingR50.original_induced_character, `Feit.B3ConnectedOriginalResidualHCBindingR50.original_HC_multiplicity] do
+    let info ← getConstInfo declaration
+    let some value := info.value? (allowOpaque := true)
+      | throwError "Missing selected value {declaration}"
+    let dependencies ← Lean.collectAxioms declaration
+    logInfo m!"FEIT_STRUCTURAL {declaration} typeSorry={info.type.hasSorry} typeSynthetic={info.type.hasSyntheticSorry} valueSorry={value.hasSorry} valueSynthetic={value.hasSyntheticSorry}"
+    logInfo m!"FEIT_EXPORTED_AXIOMS {declaration}: {dependencies}"
+    unless !info.type.hasSorry && !info.type.hasSyntheticSorry && !value.hasSorry && !value.hasSyntheticSorry do
+      throwError "Selected serialized expression contains a placeholder: {declaration}"
+
+feit_assert_module_axioms Feit.B3ConnectedOriginalLeviUpperR50
+feit_assert_module_axioms Feit.B3ConnectedOriginalLeviReturnR50
+feit_assert_module_axioms Feit.B3ConnectedOriginalResidualUpperR50
+feit_assert_module_axioms Feit.B3ConnectedOriginalResidualMultiplicityR50
+feit_assert_module_axioms Feit.B3ConnectedOriginalResidualReturnR50
+feit_assert_module_axioms Feit.B3ConnectedOriginalResidualMatchedR50
+feit_assert_module_axioms Feit.B3ConnectedOriginalJordanR50
+feit_assert_module_axioms Feit.B3ConnectedOriginalResidualHCBindingR50
+feit_assert_no_direct_conclusion_hypothesis Feit.B3ConnectedOriginalLeviUpperR50.original_covariance
+feit_assert_no_direct_conclusion_hypothesis Feit.B3ConnectedOriginalLeviUpperR50.original_period
+feit_assert_no_direct_conclusion_hypothesis Feit.B3ConnectedOriginalLeviUpperR50.originalLeviUpper_normal
+feit_assert_no_direct_conclusion_hypothesis Feit.B3ConnectedOriginalLeviUpperR50.originalLeviUpper_generator
+feit_assert_no_direct_conclusion_hypothesis Feit.B3ConnectedOriginalLeviReturnR50.fieldQuotient_generator
+feit_assert_no_direct_conclusion_hypothesis Feit.B3ConnectedOriginalLeviReturnR50.leviLine_generator
+feit_assert_no_direct_conclusion_hypothesis Feit.B3ConnectedOriginalLeviReturnR50.original_levis_same_return
+feit_assert_no_direct_conclusion_hypothesis Feit.B3ConnectedOriginalResidualUpperR50.originalSelected_normal
+feit_assert_no_direct_conclusion_hypothesis Feit.B3ConnectedOriginalResidualUpperR50.originalSelected_same_return
+feit_assert_no_direct_conclusion_hypothesis Feit.B3ConnectedOriginalResidualMultiplicityR50.original_normal_multiplicity
+feit_assert_no_direct_conclusion_hypothesis Feit.B3ConnectedOriginalResidualMultiplicityR50.original_normal_multiplicity_one
+feit_assert_no_direct_conclusion_hypothesis Feit.B3ConnectedOriginalResidualReturnR50.originalXi_normal
+feit_assert_no_direct_conclusion_hypothesis Feit.B3ConnectedOriginalResidualReturnR50.original_residual_upper_same_root
+feit_assert_no_direct_conclusion_hypothesis Feit.B3ConnectedOriginalResidualMatchedR50.original_residual_matched
+feit_assert_no_direct_conclusion_hypothesis Feit.B3ConnectedOriginalJordanR50.parameter_square
+feit_assert_no_direct_conclusion_hypothesis Feit.B3ConnectedOriginalJordanR50.original_order_two
+feit_assert_no_direct_conclusion_hypothesis Feit.B3ConnectedOriginalJordanR50.coefficient_label_fixed
+feit_assert_no_direct_conclusion_hypothesis Feit.B3ConnectedOriginalJordanR50.inner_label_fixed
+feit_assert_no_direct_conclusion_hypothesis Feit.B3ConnectedOriginalJordanR50.original_field_eq_bot
+feit_assert_no_direct_conclusion_hypothesis Feit.B3ConnectedOriginalJordanR50.original_field_label_fixed
+feit_assert_no_direct_conclusion_hypothesis Feit.B3ConnectedOriginalJordanR50.original_positive_field_fixed
+feit_assert_no_direct_conclusion_hypothesis Feit.B3ConnectedOriginalResidualHCBindingR50.original_lambda_character
+feit_assert_no_direct_conclusion_hypothesis Feit.B3ConnectedOriginalResidualHCBindingR50.original_induced_character
+feit_assert_no_direct_conclusion_hypothesis Feit.B3ConnectedOriginalResidualHCBindingR50.original_HC_multiplicity
+feit_report_type Feit.B3ConnectedOriginalLeviUpperR50.originalLeviUpper_generator
+feit_report_type Feit.B3ConnectedOriginalLeviReturnR50.original_levis_same_return
+feit_report_type Feit.B3ConnectedOriginalResidualUpperR50.originalSelected_same_return
+feit_report_type Feit.B3ConnectedOriginalResidualMultiplicityR50.original_normal_multiplicity_one
+feit_report_type Feit.B3ConnectedOriginalResidualReturnR50.original_residual_upper_same_root
+feit_report_type Feit.B3ConnectedOriginalResidualMatchedR50.original_residual_matched
+feit_report_type Feit.B3ConnectedOriginalJordanR50.original_positive_field_fixed
+feit_report_type Feit.B3ConnectedOriginalResidualHCBindingR50.original_HC_multiplicity
+run_cmd do
+  let environment ← getEnv
+  for moduleName in #[`Feit.B3ConnectedOriginalLeviUpperR50, `Feit.B3ConnectedOriginalLeviReturnR50, `Feit.B3ConnectedOriginalResidualUpperR50, `Feit.B3ConnectedOriginalResidualMultiplicityR50, `Feit.B3ConnectedOriginalResidualReturnR50, `Feit.B3ConnectedOriginalResidualMatchedR50, `Feit.B3ConnectedOriginalJordanR50, `Feit.B3ConnectedOriginalResidualHCBindingR50] do
+    let some moduleIndex := environment.getModuleIdx? moduleName
+      | throwError "Missing inventory module {moduleName}"
+    let some moduleData := environment.header.moduleData[moduleIndex.toNat]?
+      | throwError "Missing inventory data {moduleName}"
+    for declaration in moduleData.constNames do
+      let info ← getConstInfo declaration
+      let kind := match info with
+        | .thmInfo _ => "theorem"
+        | .axiomInfo _ => "axiom"
+        | _ => "type"
+      logInfo m!"FEIT_INVENTORY {moduleName} {declaration} {kind}"

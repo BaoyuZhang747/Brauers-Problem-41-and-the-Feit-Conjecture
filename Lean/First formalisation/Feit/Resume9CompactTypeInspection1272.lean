@@ -1,0 +1,12 @@
+import Feit.MatrixTensorChosenInterchangeR14
+
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms true
+set_option pp.universes true
+noncomputable section
+#check @Feit.MatrixTensorChosenInterchangeR14.tensorEquiv_tmul
+#check @Feit.MatrixTensorChosenInterchangeR14.interchangeUnit_sq
+#check @Feit.MatrixTensorChosenInterchangeR14.interchangeUnit_conjugate
+#check @Feit.MatrixTensorChosenInterchangeR14.interchangeUnit_fixed
+#check @Feit.MatrixTensorChosenInterchangeR14.tensorEquiv
+#check @Feit.MatrixTensorChosenInterchangeR14.interchangeUnit

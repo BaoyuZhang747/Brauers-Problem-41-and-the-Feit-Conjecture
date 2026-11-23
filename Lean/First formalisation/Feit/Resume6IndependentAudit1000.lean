@@ -1,0 +1,8 @@
+import Feit.AxiomGate
+import Feit.GroupSchemeProductPointSquareR10
+
+noncomputable section
+
+feit_assert_module_axioms Feit.GroupSchemeProductPointSquareR10
+feit_assert_no_direct_conclusion_hypothesis Feit.GroupSchemeProductPointSquareR10.pointProjection_groupMap
+feit_report_type Feit.GroupSchemeProductPointSquareR10.pointProjection_groupMap

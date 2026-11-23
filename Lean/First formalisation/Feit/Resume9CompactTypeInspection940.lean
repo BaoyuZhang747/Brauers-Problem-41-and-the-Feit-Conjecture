@@ -1,0 +1,15 @@
+import Feit.TypeATorusFieldMembershipR10
+
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms true
+set_option pp.universes true
+noncomputable section
+#check @Feit.TypeATorusFieldMembershipR10.ambient_diagonal_mem
+#check @Feit.TypeATorusFieldMembershipR10.automorphism_torus_mem
+#check @Feit.TypeATorusFieldMembershipR10.automorphism_projective_torus_mem
+#check @Feit.TypeATorusFieldMembershipR10.ambient_torus_mem
+#check @Feit.TypeATorusFieldMembershipR10.projective_torus_mem
+#check @Feit.TypeATorusFieldMembershipR10.ambient_power_torus_mem
+#check @Feit.TypeATorusFieldMembershipR10.inverse_power_torus_mem
+#check @Feit.TypeATorusFieldMembershipR10.projective_power_torus_mem
+#check @Feit.TypeATorusFieldMembershipR10.projective_inverse_power_torus_mem

@@ -1,0 +1,20 @@
+import Feit.OriginalParabolicCoefficientGlobalR13
+
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms true
+set_option pp.universes true
+noncomputable section
+#check @Feit.OriginalParabolicCoefficientGlobalR13.global_centralizer_scalar
+#check @Feit.OriginalParabolicCoefficientGlobalR13.global_mul
+#check @Feit.OriginalParabolicCoefficientGlobalR13.global_normal
+#check @Feit.OriginalParabolicCoefficientGlobalR13.global_normal_supplement
+#check @Feit.OriginalParabolicCoefficientGlobalR13.global_one
+#check @Feit.OriginalParabolicCoefficientGlobalR13.global_supplement
+#check @Feit.OriginalParabolicCoefficientGlobalR13.quotientCocycle_mk
+#check @Feit.OriginalParabolicCoefficientGlobalR13.quotientFactor_mk
+#check @Feit.OriginalParabolicCoefficientGlobalR13.quotientFactor_one_left
+#check @Feit.OriginalParabolicCoefficientGlobalR13.upper_normal_mul
+#check @Feit.OriginalParabolicCoefficientGlobalR13.globalUnit
+#check @Feit.OriginalParabolicCoefficientGlobalR13.quotientCocycle
+#check @Feit.OriginalParabolicCoefficientGlobalR13.quotientFactor
+#check @Feit.OriginalParabolicCoefficientGlobalR13.subgroupFintype

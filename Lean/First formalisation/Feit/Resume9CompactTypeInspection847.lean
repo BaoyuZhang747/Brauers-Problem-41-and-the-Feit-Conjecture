@@ -1,0 +1,12 @@
+import Feit.TypeAProductReturnExhaustionR9
+
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms true
+set_option pp.universes true
+noncomputable section
+#check @Feit.TypeAProductReturnExhaustionR9.forward_diagonal
+#check @Feit.TypeAProductReturnExhaustionR9.reversed_step_diagonal
+#check @Feit.TypeAProductReturnExhaustionR9.parameter_diagonal
+#check @Feit.TypeAProductReturnExhaustionR9.returnPoint_diagonal
+#check @Feit.TypeAProductReturnExhaustionR9.returnPoint_exhaustive
+#check @Feit.TypeAProductReturnExhaustionR9.returnFixedEquiv

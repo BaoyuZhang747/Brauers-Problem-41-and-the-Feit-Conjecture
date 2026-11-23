@@ -1,0 +1,8 @@
+import Feit.AxiomGate
+import Feit.TypeAOrderedToralEvaluationR10
+
+noncomputable section
+
+feit_assert_module_axioms Feit.TypeAOrderedToralEvaluationR10
+feit_assert_no_direct_conclusion_hypothesis Feit.TypeAOrderedToralEvaluationR10.dualCharacter_apply
+feit_report_type Feit.TypeAOrderedToralEvaluationR10.dualCharacter_apply

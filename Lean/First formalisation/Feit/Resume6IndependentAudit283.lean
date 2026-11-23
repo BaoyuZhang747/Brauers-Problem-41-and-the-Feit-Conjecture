@@ -1,0 +1,11 @@
+import Feit.AxiomGate
+import Feit.MarkedLinearConclusionsR6
+
+noncomputable section
+
+feit_assert_module_axioms Feit.MarkedLinearConclusionsR6
+feit_assert_no_direct_conclusion_hypothesis Feit.MarkedLinearConclusionsR6.betaSource_field
+feit_report_type Feit.MarkedLinearConclusionsR6.betaSource_field
+feit_assert_no_direct_conclusion_hypothesis Feit.MarkedLinearConclusionsR6.marked_conclusion
+feit_report_type Feit.MarkedLinearConclusionsR6.marked_conclusion
+feit_report_type Feit.MarkedLinearConclusionsR6.betaSource

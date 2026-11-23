@@ -1,0 +1,8 @@
+import Feit.AxiomGate
+import Feit.TypeAFiniteFramedWordPeriodR9
+
+noncomputable section
+
+feit_assert_module_axioms Feit.TypeAFiniteFramedWordPeriodR9
+feit_assert_no_direct_conclusion_hypothesis Feit.TypeAFiniteFramedWordPeriodR9.exists_positive_power
+feit_report_type Feit.TypeAFiniteFramedWordPeriodR9.exists_positive_power

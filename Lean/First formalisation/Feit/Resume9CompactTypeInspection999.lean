@@ -1,0 +1,10 @@
+import Feit.SourceChosenLeviSkewLinearInverseR10
+
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms true
+set_option pp.universes true
+noncomputable section
+#check @Feit.SourceChosenLeviSkewLinearInverseR10.fixedEquiv_inverse
+#check @Feit.SourceChosenLeviSkewLinearInverseR10.groupFiniteLimits
+#check @Feit.SourceChosenLeviSkewLinearInverseR10.overFiniteLimits
+#check @Feit.SourceChosenLeviSkewLinearInverseR10.torusFintype

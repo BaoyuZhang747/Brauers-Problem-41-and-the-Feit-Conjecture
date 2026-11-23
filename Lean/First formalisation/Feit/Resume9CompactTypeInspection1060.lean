@@ -1,0 +1,8 @@
+import Feit.TypeAOrderedNativeOriginalCoordinateR11
+
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms true
+set_option pp.universes true
+noncomputable section
+#check @Feit.TypeAOrderedNativeOriginalCoordinateR11.Linear.mapped_coordinate
+#check @Feit.TypeAOrderedNativeOriginalCoordinateR11.Unitary.mapped_coordinate

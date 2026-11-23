@@ -1,0 +1,9 @@
+import Feit.AxiomGate
+import Feit.ClassicalDiagonalToralEvaluationR7
+
+noncomputable section
+
+feit_assert_module_axioms Feit.ClassicalDiagonalToralEvaluationR7
+feit_assert_no_direct_conclusion_hypothesis Feit.ClassicalDiagonalToralEvaluationR7.exists_cycle_evaluation
+feit_report_type Feit.ClassicalDiagonalToralEvaluationR7.exists_cycle_evaluation
+feit_report_type Feit.ClassicalDiagonalToralEvaluationR7.orbitFintype

@@ -1,0 +1,9 @@
+import Feit.GroupSchemeCorrectionRationalityR12
+
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms true
+set_option pp.universes true
+noncomputable section
+#check @Feit.GroupSchemeCorrectionRationalityR12.point_commute
+#check @Feit.GroupSchemeCorrectionRationalityR12.inner_corrected_apply
+#check @Feit.GroupSchemeCorrectionRationalityR12.fixed_of_corrected_commute

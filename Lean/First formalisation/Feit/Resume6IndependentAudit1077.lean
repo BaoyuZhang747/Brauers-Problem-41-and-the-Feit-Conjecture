@@ -1,0 +1,8 @@
+import Feit.AxiomGate
+import Feit.TypeAOrderedCanonicalComparisonR11
+
+noncomputable section
+
+feit_assert_module_axioms Feit.TypeAOrderedCanonicalComparisonR11
+feit_assert_no_direct_conclusion_hypothesis Feit.TypeAOrderedCanonicalComparisonR11.dualCharacter_eq
+feit_report_type Feit.TypeAOrderedCanonicalComparisonR11.dualCharacter_eq

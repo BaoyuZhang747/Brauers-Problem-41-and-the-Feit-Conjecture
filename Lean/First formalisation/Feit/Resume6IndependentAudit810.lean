@@ -1,0 +1,8 @@
+import Feit.AxiomGate
+import Feit.HomogeneousLangExplicitComparisonIdentityR9
+
+noncomputable section
+
+feit_assert_module_axioms Feit.HomogeneousLangExplicitComparisonIdentityR9
+feit_assert_no_direct_conclusion_hypothesis Feit.HomogeneousLangExplicitComparisonIdentityR9.intersectionIso_comp
+feit_report_type Feit.HomogeneousLangExplicitComparisonIdentityR9.intersectionIso_comp

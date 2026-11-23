@@ -1,0 +1,42 @@
+import Feit.AxiomGate
+import Feit.AlgebraicSchemeActionR8
+import Feit.ReducedOrbitImmersionStatementR8
+import Feit.ReducedOrbitImmersionInputR8
+
+noncomputable section
+
+feit_assert_module_axioms Feit.AlgebraicSchemeActionR8
+feit_assert_module_axioms Feit.ReducedOrbitImmersionStatementR8
+feit_assert_module_axioms Feit.ReducedOrbitImmersionInputR8
+feit_report_type Feit.AlgebraicSchemeActionR8.base
+feit_report_type Feit.AlgebraicSchemeActionR8.baseMap
+feit_report_type Feit.AlgebraicSchemeActionR8.Action
+feit_report_type Feit.AlgebraicSchemeActionR8.Action.action
+feit_report_type Feit.AlgebraicSchemeActionR8.Action.one
+feit_report_type Feit.AlgebraicSchemeActionR8.Action.mul
+feit_report_type Feit.AlgebraicSchemeActionR8.orbitMap
+feit_report_type Feit.AlgebraicSchemeActionR8.IsFullStabilizer
+feit_report_type Feit.ReducedOrbitImmersionStatementR8.OrbitPresentation
+feit_report_type Feit.ReducedOrbitImmersionStatementR8.OrbitPresentation.immersion
+feit_report_type Feit.ReducedOrbitImmersionStatementR8.OrbitPresentation.quotient_square
+feit_report_type Feit.ReducedOrbitImmersionStatementR8.OrbitPresentation.locallyClosed
+feit_report_type Feit.ReducedOrbitImmersionStatementR8.Statement
+feit_report_type Feit.ReducedOrbitImmersionInputR8.Statement
+set_option pp.explicit true in
+set_option pp.universes true in
+#print Feit.AlgebraicSchemeActionR8.base
+set_option pp.explicit true in
+set_option pp.universes true in
+#print Feit.AlgebraicSchemeActionR8.baseMap
+set_option pp.explicit true in
+set_option pp.universes true in
+#print Feit.AlgebraicSchemeActionR8.orbitMap
+set_option pp.explicit true in
+set_option pp.universes true in
+#print Feit.AlgebraicSchemeActionR8.IsFullStabilizer
+set_option pp.explicit true in
+set_option pp.universes true in
+#print Feit.ReducedOrbitImmersionStatementR8.Statement
+set_option pp.explicit true in
+set_option pp.universes true in
+#print Feit.ReducedOrbitImmersionInputR8.Statement

@@ -1,0 +1,8 @@
+import Feit.AxiomGate
+import Feit.FiniteModelLangCarrierR11
+
+noncomputable section
+
+feit_assert_module_axioms Feit.FiniteModelLangCarrierR11
+feit_assert_no_direct_conclusion_hypothesis Feit.FiniteModelLangCarrierR11.exists_carrier
+feit_report_type Feit.FiniteModelLangCarrierR11.exists_carrier

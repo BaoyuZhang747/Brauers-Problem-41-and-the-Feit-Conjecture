@@ -1,0 +1,8 @@
+import Feit.SpecialLinearSelectedFrameRadicalsR10
+
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms true
+set_option pp.universes true
+noncomputable section
+#check @Feit.SpecialLinearSelectedFrameRadicalsR10.original_iterate_kernel
+#check @Feit.SpecialLinearSelectedFrameRadicalsR10.actual_family_kernel

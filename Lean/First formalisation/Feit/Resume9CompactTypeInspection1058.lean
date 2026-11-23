@@ -1,0 +1,13 @@
+import Feit.CyclicCoprimeVirtualExtensionR11
+import Feit.CyclicCoprimeVirtualCharactersR11
+
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms true
+set_option pp.universes true
+noncomputable section
+#check @Feit.CyclicCoprimeVirtualExtensionR11.multiplicity_degree
+#check @Feit.CyclicCoprimeVirtualExtensionR11.exists_scalar_return
+#check @Feit.CyclicCoprimeVirtualExtensionR11.exists_extension
+#check @Feit.CyclicCoprimeVirtualCharactersR11.line_apply
+#check @Feit.CyclicCoprimeVirtualCharactersR11.exists_extension
+#check @Feit.CyclicCoprimeVirtualCharactersR11.line

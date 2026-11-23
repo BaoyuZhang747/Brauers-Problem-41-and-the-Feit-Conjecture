@@ -1,0 +1,37 @@
+import Feit.AxiomGate
+import Feit.TypeAOldTorusFramesR10
+
+noncomputable section
+
+feit_assert_module_axioms Feit.TypeAOldTorusFramesR10
+feit_assert_no_direct_conclusion_hypothesis Feit.TypeAOldTorusFramesR10.forward_zero
+feit_report_type Feit.TypeAOldTorusFramesR10.forward_zero
+feit_assert_no_direct_conclusion_hypothesis Feit.TypeAOldTorusFramesR10.backward_zero
+feit_report_type Feit.TypeAOldTorusFramesR10.backward_zero
+feit_assert_no_direct_conclusion_hypothesis Feit.TypeAOldTorusFramesR10.forward_step
+feit_report_type Feit.TypeAOldTorusFramesR10.forward_step
+feit_assert_no_direct_conclusion_hypothesis Feit.TypeAOldTorusFramesR10.backward_step
+feit_report_type Feit.TypeAOldTorusFramesR10.backward_step
+feit_assert_no_direct_conclusion_hypothesis Feit.TypeAOldTorusFramesR10.forward_mem
+feit_report_type Feit.TypeAOldTorusFramesR10.forward_mem
+feit_assert_no_direct_conclusion_hypothesis Feit.TypeAOldTorusFramesR10.backward_mem
+feit_report_type Feit.TypeAOldTorusFramesR10.backward_mem
+run_cmd do
+  let declaration := Lean.mkPrivateNameCore `Feit.TypeAOldTorusFramesR10 `Feit.TypeAOldTorusFramesR10.image_chart
+  unless declaration.toString == "_private.Feit.TypeAOldTorusFramesR10.0.Feit.TypeAOldTorusFramesR10.image_chart" do
+    throwError "Exact private-name reconstruction mismatch"
+  unless (← Lean.getEnv).contains declaration do
+    throwError "Missing exact private declaration {declaration}"
+  let target := Lean.mkIdent declaration
+  Lean.Elab.Command.elabCommand (← `(feit_assert_no_direct_conclusion_hypothesis $target))
+  Lean.Elab.Command.elabCommand (← `(feit_report_type $target))
+feit_assert_no_direct_conclusion_hypothesis Feit.TypeAOldTorusFramesR10.forward_chart
+feit_report_type Feit.TypeAOldTorusFramesR10.forward_chart
+feit_assert_no_direct_conclusion_hypothesis Feit.TypeAOldTorusFramesR10.backward_chart
+feit_report_type Feit.TypeAOldTorusFramesR10.backward_chart
+feit_assert_no_direct_conclusion_hypothesis Feit.TypeAOldTorusFramesR10.primal_wrap_permutation
+feit_report_type Feit.TypeAOldTorusFramesR10.primal_wrap_permutation
+feit_assert_no_direct_conclusion_hypothesis Feit.TypeAOldTorusFramesR10.dual_wrap_permutation
+feit_report_type Feit.TypeAOldTorusFramesR10.dual_wrap_permutation
+feit_report_type Feit.TypeAOldTorusFramesR10.forward
+feit_report_type Feit.TypeAOldTorusFramesR10.backward

@@ -1,0 +1,56 @@
+import Feit.StandardKernelSchemeFinitePointsR8
+import Feit.StandardSpecialSchemeFixedPointsR8
+import Feit.StandardSpecialSchemeCoordinatesR8
+import Feit.EmbeddedNormalFiberCoordinatesR8
+
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms true
+set_option pp.universes true
+noncomputable section
+#check @Feit.StandardKernelSchemeFinitePointsR8.base_action
+#check @Feit.StandardKernelSchemeFinitePointsR8.Linear.finite_point
+#check @Feit.StandardKernelSchemeFinitePointsR8.Unitary.finite_point
+#check @Feit.StandardSpecialSchemeFixedPointsR8.matrixHom_injective
+#check @Feit.StandardSpecialSchemeFixedPointsR8.matrixHom_pointEquiv
+#check @Feit.StandardSpecialSchemeFixedPointsR8.fixedMatrixHom_bijective
+#check @Feit.StandardSpecialSchemeFixedPointsR8.fixedMatrixEquiv_value
+#check @Feit.StandardSpecialSchemeFixedPointsR8.power_toGL
+#check @Feit.StandardSpecialSchemeFixedPointsR8.operation_toGL
+#check @Feit.StandardSpecialSchemeFixedPointsR8.matrix_word_affine
+#check @Feit.StandardSpecialSchemeFixedPointsR8.matrix_word
+#check @Feit.StandardSpecialSchemeFixedPointsR8.Linear.originalEquiv_matrix
+#check @Feit.StandardSpecialSchemeFixedPointsR8.Unitary.fixed_square
+#check @Feit.StandardSpecialSchemeFixedPointsR8.Unitary.originalEquiv_matrix
+#check @Feit.StandardSpecialSchemeCoordinatesR8.matrixHom_pointEquiv
+#check @Feit.StandardSpecialSchemeCoordinatesR8.Linear.embedding_injective
+#check @Feit.StandardSpecialSchemeCoordinatesR8.Linear.embedding_point
+#check @Feit.StandardSpecialSchemeCoordinatesR8.Linear.embedding_range
+#check @Feit.StandardSpecialSchemeCoordinatesR8.Linear.embedding_fixed
+#check @Feit.StandardSpecialSchemeCoordinatesR8.Linear.kernel_point
+#check @Feit.StandardSpecialSchemeCoordinatesR8.Linear.prime_point
+#check @Feit.StandardSpecialSchemeCoordinatesR8.Unitary.embedding_injective
+#check @Feit.StandardSpecialSchemeCoordinatesR8.Unitary.embedding_point
+#check @Feit.StandardSpecialSchemeCoordinatesR8.Unitary.embedding_range
+#check @Feit.StandardSpecialSchemeCoordinatesR8.Unitary.embedding_fixed
+#check @Feit.StandardSpecialSchemeCoordinatesR8.Unitary.kernel_point
+#check @Feit.StandardSpecialSchemeCoordinatesR8.Unitary.prime_point
+#check @Feit.StandardSpecialSchemeFixedPointsR8.matrixEquiv
+#check @Feit.StandardSpecialSchemeFixedPointsR8.matrixHom
+#check @Feit.StandardSpecialSchemeFixedPointsR8.matrixFixed
+#check @Feit.StandardSpecialSchemeFixedPointsR8.fixedMatrixHom
+#check @Feit.StandardSpecialSchemeFixedPointsR8.fixedMatrixEquiv
+#check @Feit.StandardSpecialSchemeFixedPointsR8.Linear.originalEquiv
+#check @Feit.StandardSpecialSchemeFixedPointsR8.Unitary.originalEquiv
+#check @Feit.StandardSpecialSchemeCoordinatesR8.Linear.embedding
+#check @Feit.StandardSpecialSchemeCoordinatesR8.Unitary.embedding
+#check @Feit.EmbeddedNormalFiberCoordinatesR8.range_normal
+#check @Feit.EmbeddedNormalFiberCoordinatesR8.range_action
+#check @Feit.EmbeddedNormalFiberCoordinatesR8.fiberEquiv_value
+#check @Feit.EmbeddedNormalFiberCoordinatesR8.intersectionEquiv_value
+#check @Feit.EmbeddedNormalFiberCoordinatesR8.normal_coordinates
+#check @Feit.EmbeddedNormalFiberCoordinatesR8.diagonal_coordinates
+#check @Feit.EmbeddedNormalFiberCoordinatesR8.first_coordinate_mem_cover
+#check @Feit.EmbeddedNormalFiberCoordinatesR8.rangeEquiv
+#check @Feit.EmbeddedNormalFiberCoordinatesR8.semidirectEquiv
+#check @Feit.EmbeddedNormalFiberCoordinatesR8.fiberEquiv
+#check @Feit.EmbeddedNormalFiberCoordinatesR8.intersectionEquiv

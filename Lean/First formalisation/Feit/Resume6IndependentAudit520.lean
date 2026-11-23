@@ -1,0 +1,8 @@
+import Feit.AxiomGate
+import Feit.ClassicalDLSelectedStabilizersR7
+
+noncomputable section
+
+feit_assert_module_axioms Feit.ClassicalDLSelectedStabilizersR7
+feit_assert_no_direct_conclusion_hypothesis Feit.ClassicalDLSelectedStabilizersR7.exists_unique_beta
+feit_report_type Feit.ClassicalDLSelectedStabilizersR7.exists_unique_beta

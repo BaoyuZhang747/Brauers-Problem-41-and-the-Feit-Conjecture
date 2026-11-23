@@ -1,0 +1,8 @@
+import Feit.AxiomGate
+import Feit.FiniteModelSteinbergConjugateR11
+
+noncomputable section
+
+feit_assert_module_axioms Feit.FiniteModelSteinbergConjugateR11
+feit_assert_no_direct_conclusion_hypothesis Feit.FiniteModelSteinbergConjugateR11.domain_conjugate
+feit_report_type Feit.FiniteModelSteinbergConjugateR11.domain_conjugate

@@ -1,0 +1,10 @@
+import Feit.AxiomGate
+import Feit.TypeAOldTorusClosingChartsR10
+
+noncomputable section
+
+feit_assert_module_axioms Feit.TypeAOldTorusClosingChartsR10
+feit_assert_no_direct_conclusion_hypothesis Feit.TypeAOldTorusClosingChartsR10.primal_chart
+feit_report_type Feit.TypeAOldTorusClosingChartsR10.primal_chart
+feit_assert_no_direct_conclusion_hypothesis Feit.TypeAOldTorusClosingChartsR10.dual_chart
+feit_report_type Feit.TypeAOldTorusClosingChartsR10.dual_chart

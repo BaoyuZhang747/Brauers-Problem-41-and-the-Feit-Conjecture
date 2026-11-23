@@ -1,0 +1,17 @@
+import Feit.SpecialLinearFixedFrameStrictFamilyR10
+
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms true
+set_option pp.universes true
+noncomputable section
+#check @Feit.SpecialLinearFixedFrameStrictFamilyR10.weight_fibers
+#check @Feit.SpecialLinearFixedFrameStrictFamilyR10.ambient_square
+#check @Feit.SpecialLinearFixedFrameStrictFamilyR10.transition_square
+#check @Feit.SpecialLinearFixedFrameStrictFamilyR10.transition_appTop_injective
+#check @Feit.SpecialLinearFixedFrameStrictFamilyR10.cumulative_appTop_injective
+#check @Feit.SpecialLinearFixedFrameStrictFamilyR10.cumulative_square
+#check @Feit.SpecialLinearFixedFrameStrictFamilyR10.original_iterate_kernel
+#check @Feit.SpecialLinearFixedFrameStrictFamilyR10.residual
+#check @Feit.SpecialLinearFixedFrameStrictFamilyR10.inclusion
+#check @Feit.SpecialLinearFixedFrameStrictFamilyR10.transition
+#check @Feit.SpecialLinearFixedFrameStrictFamilyR10.cumulative

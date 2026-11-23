@@ -1,0 +1,7 @@
+import Feit.AxiomGate
+import Feit.RadicalAverageProductCompositionR14
+
+noncomputable section
+
+feit_assert_module_axioms Feit.RadicalAverageProductCompositionR14
+feit_report_type Feit.RadicalAverageProductCompositionR14.average

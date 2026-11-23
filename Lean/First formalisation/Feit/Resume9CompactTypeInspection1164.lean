@@ -1,0 +1,9 @@
+import Feit.CharacterFieldSimpleProjectorR12
+
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms true
+set_option pp.universes true
+noncomputable section
+#check @Feit.CharacterFieldSimpleProjectorR12.operator_natural
+#check @Feit.CharacterFieldSimpleProjectorR12.operator_eq_one_of_simple
+#check @Feit.CharacterFieldSimpleProjectorR12.exists_character_multiple

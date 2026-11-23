@@ -1,0 +1,8 @@
+import Feit.AxiomGate
+import Feit.CoinducedRadicalGlueFactorR13
+
+noncomputable section
+
+feit_assert_module_axioms Feit.CoinducedRadicalGlueFactorR13
+feit_assert_no_direct_conclusion_hypothesis Feit.CoinducedRadicalGlueFactorR13.upper_factor
+feit_report_type Feit.CoinducedRadicalGlueFactorR13.upper_factor

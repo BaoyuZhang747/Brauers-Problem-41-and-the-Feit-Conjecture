@@ -1,0 +1,11 @@
+import Feit.InvariantLowerCoefficientScalarR13
+
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms true
+set_option pp.universes true
+noncomputable section
+#check @Feit.InvariantLowerCoefficientScalarR13.exists_scalar_of_conjugation_fixed
+#check @Feit.InvariantLowerCoefficientScalarR13.exists_centralizer_scalar
+#check @Feit.InvariantLowerCoefficientScalarR13.centralizerScalar_projective
+#check @Feit.InvariantLowerCoefficientScalarR13.centralizerScalar_operator
+#check @Feit.InvariantLowerCoefficientScalarR13.centralizerScalar

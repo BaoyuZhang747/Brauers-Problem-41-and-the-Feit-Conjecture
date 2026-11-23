@@ -1,0 +1,10 @@
+import Feit.AxiomGate
+import Feit.TypeA4PrimeAnnihilatorR14
+
+noncomputable section
+
+feit_assert_module_axioms Feit.TypeA4PrimeAnnihilatorR14
+feit_assert_no_direct_conclusion_hypothesis Feit.TypeA4PrimeAnnihilatorR14.eq_zero_of_split
+feit_report_type Feit.TypeA4PrimeAnnihilatorR14.eq_zero_of_split
+feit_assert_no_direct_conclusion_hypothesis Feit.TypeA4PrimeAnnihilatorR14.prime_eq_zero
+feit_report_type Feit.TypeA4PrimeAnnihilatorR14.prime_eq_zero

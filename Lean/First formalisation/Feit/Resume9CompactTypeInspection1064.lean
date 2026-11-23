@@ -1,0 +1,9 @@
+import Feit.RationalExtensionTowerR11
+
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms true
+set_option pp.universes true
+noncomputable section
+#check @Feit.RationalExtensionTowerR11.rational_of_square_quotient
+#check @Feit.RationalExtensionTowerR11.exists_extension_rational_on_middle
+#check @Feit.RationalExtensionTowerR11.exists_rational_extension_of_local

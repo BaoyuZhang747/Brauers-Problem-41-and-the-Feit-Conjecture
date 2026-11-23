@@ -1,0 +1,10 @@
+import Feit.AxiomGate
+import Feit.OriginalParabolicCoefficientUpperR13
+
+noncomputable section
+
+feit_assert_module_axioms Feit.OriginalParabolicCoefficientUpperR13
+feit_assert_no_direct_conclusion_hypothesis Feit.OriginalParabolicCoefficientUpperR13.upper_one
+feit_report_type Feit.OriginalParabolicCoefficientUpperR13.upper_one
+feit_report_type Feit.OriginalParabolicCoefficientUpperR13.subgroupFintype
+feit_report_type Feit.OriginalParabolicCoefficientUpperR13.upperUnit

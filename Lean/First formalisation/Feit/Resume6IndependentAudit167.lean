@@ -1,0 +1,8 @@
+import Feit.AxiomGate
+import Feit.SourceUniformUnitaryConclusionsR6
+
+noncomputable section
+
+feit_assert_module_axioms Feit.SourceUniformUnitaryConclusionsR6
+feit_assert_no_direct_conclusion_hypothesis Feit.SourceUniformUnitaryConclusionsR6.uniform_conclusion
+feit_report_type Feit.SourceUniformUnitaryConclusionsR6.uniform_conclusion

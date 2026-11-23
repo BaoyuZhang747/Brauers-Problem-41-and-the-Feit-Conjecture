@@ -1,0 +1,9 @@
+import Feit.TypeAOrderedIntrinsicToralInputR11
+
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms true
+set_option pp.universes true
+noncomputable section
+#check @Feit.TypeAOrderedIntrinsicToralInputR11.ToralColumn
+#check @Feit.TypeAOrderedIntrinsicToralInputR11.CanonicalExistenceStatement
+#check @Feit.TypeAOrderedIntrinsicToralInputR11.TaylorColumnProjectionStatement

@@ -1,0 +1,15 @@
+import Feit.AxiomGate
+import Feit.E7OrderThreeOriginalMatchedR44
+
+set_option Elab.async false
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms false
+
+/-! Only the final NEW original all33 union. Prior Jordan/parent/source and
+geometry audits are reused. Direct-premise checks are limited controls;
+the printed original telescope may contain deep-term elisions. -/
+feit_assert_module_axioms Feit.E7OrderThreeOriginalMatchedR44
+feit_assert_no_direct_conclusion_hypothesis Feit.E7OrderThreeOriginalMatchedR44.coverInto_surjective
+feit_assert_no_direct_conclusion_hypothesis Feit.E7OrderThreeOriginalMatchedR44.center_le_coverInto_kernel
+feit_assert_no_direct_conclusion_hypothesis Feit.E7OrderThreeOriginalMatchedR44.original_all33_matched
+feit_report_type Feit.E7OrderThreeOriginalMatchedR44.original_all33_matched

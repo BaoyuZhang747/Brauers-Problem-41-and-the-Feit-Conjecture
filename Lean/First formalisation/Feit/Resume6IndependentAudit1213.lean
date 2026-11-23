@@ -1,0 +1,8 @@
+import Feit.AxiomGate
+import Feit.OriginalParabolicIntersectionR13
+
+noncomputable section
+
+feit_assert_module_axioms Feit.OriginalParabolicIntersectionR13
+feit_assert_no_direct_conclusion_hypothesis Feit.OriginalParabolicIntersectionR13.intersection_lt_of_le_proper
+feit_report_type Feit.OriginalParabolicIntersectionR13.intersection_lt_of_le_proper

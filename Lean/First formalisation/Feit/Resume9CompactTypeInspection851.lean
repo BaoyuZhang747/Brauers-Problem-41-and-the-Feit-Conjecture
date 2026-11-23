@@ -1,0 +1,14 @@
+import Feit.SourceMixedConstantVaryingJoinR9
+
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms true
+set_option pp.universes true
+noncomputable section
+#check @Feit.SourceMixedConstantVaryingJoinR9.Linear.exists_same_generator_guards_and_reduction
+#check @Feit.SourceMixedConstantVaryingJoinR9.Unitary.exists_same_generator_guards_and_reduction
+#check @Feit.SourceMixedConstantVaryingJoinR9.Linear.overFiniteLimits
+#check @Feit.SourceMixedConstantVaryingJoinR9.Linear.groupFiniteLimits
+#check @Feit.SourceMixedConstantVaryingJoinR9.Linear.torusFintype
+#check @Feit.SourceMixedConstantVaryingJoinR9.Unitary.overFiniteLimits
+#check @Feit.SourceMixedConstantVaryingJoinR9.Unitary.groupFiniteLimits
+#check @Feit.SourceMixedConstantVaryingJoinR9.Unitary.torusFintype

@@ -1,0 +1,9 @@
+import Feit.ActualProfileToralColumnInterfaceR8
+
+set_option pp.maxSteps 1000000
+set_option pp.universes true
+noncomputable section
+#check @Feit.ActualProfileToralColumnInterfaceR8.LinearColumnInput
+#check @Feit.ActualProfileToralColumnInterfaceR8.UnitaryColumnInput
+#print Feit.ActualProfileToralColumnInterfaceR8.LinearColumnInput
+#print Feit.ActualProfileToralColumnInterfaceR8.UnitaryColumnInput

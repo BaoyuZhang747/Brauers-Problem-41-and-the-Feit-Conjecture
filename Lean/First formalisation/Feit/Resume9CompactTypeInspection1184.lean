@@ -1,0 +1,11 @@
+import Feit.SourcePacketIncidencePermutationR13
+
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms true
+set_option pp.universes true
+noncomputable section
+#check @Feit.SourcePacketIncidencePermutationR13.projection_surjective
+#check @Feit.SourcePacketIncidencePermutationR13.lower_factorization
+#check @Feit.SourcePacketIncidencePermutationR13.pairing_eq_indicator
+#check @Feit.SourcePacketIncidencePermutationR13.exists_permutation
+#check @Feit.SourcePacketIncidencePermutationR13.permutation

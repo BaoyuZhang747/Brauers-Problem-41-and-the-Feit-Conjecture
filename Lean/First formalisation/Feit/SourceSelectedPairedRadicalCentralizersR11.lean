@@ -1,0 +1,214 @@
+import Feit.SourceSelectedPairedReturnR10
+import Feit.TypeASelectedRawRadicalCentralizersR10
+
+/-! WORK ONLY. The actual original-source selected matrix data give the two
+ordered dual radical inclusions for the SAME supplied return identification
+and parameter. No frame or return structure is selected again. -/
+noncomputable section
+open scoped Classical
+set_option backward.isDefEq.respectTransparency false
+set_option quotPrecheck false
+namespace Feit.SourceSelectedPairedRadicalCentralizersR11
+open TypeAPrimeGraphWrapChartsR9 TypeAOrderedFrameReturnR10
+open ClassicalBlockRationalDLInterfaceR7 TypeAOrderedDualRadicalsR10
+open TypeAOrderedRadicalCentralizersR10
+
+namespace Linear
+
+open Matrix FiniteTorusCharacterFourierR3 SourceScalarDualOrbitsR5
+open FiniteMatrixPrimaryOrbitsR3 FiniteUnitaryEigenKernelProfilesR3
+open ScalarLabelWeightedSupportR6 ScalarLabelProjectiveCentralizerR6
+open CenteredStandardUnitaryGroupR3 FiniteFieldFixedMatricesR3
+open SourceOptionalWordMatrixR8 StandardUnitaryMatrixActionsR7
+open MatrixPermutationConjugationR3
+variable (F L : Type) [Field F] [Finite F] [Field L]
+  [Algebra F L] [Algebra.IsAlgebraic F L] [IsAlgClosed L]
+  (p : ℕ) [Fact p.Prime] [CharP L p]
+  (d n : ℕ) [Finite (fixedTorus (scalarFrobenius F L) d)]
+local instance torusFintype : Fintype (fixedTorus (scalarFrobenius F L) d) := Fintype.ofFinite _
+variable (lam : ScalarLabels L (scalarFrobenius F L) d n) (hn : 0<n)
+  (hLang : FiniteClassicalLangStatementR6.LinearStatement F L)
+variable [Algebra (ZMod p) F]
+open SourceLinearFixedReindexR6
+
+variable (z : fixedTorus (scalarFrobenius F L) 1)
+  (hgraph : ∀x,weight L (scalarFrobenius F L) d n lam (z.val*x⁻¹)=weight L (scalarFrobenius F L) d n lam x)
+
+local notation "W" => ScalarLabelAllGraphWeightsR6.sourceWeights L (scalarFrobenius F L) d n lam z.val hgraph
+local notation "LL" => SourceLinearRationalWeightSubgroupR6.rationalL F L d n lam hn hLang W
+local notation "Ext" => StandardLinearRegularExtensionR8.Extension F n p
+local notation "reg" => StandardLinearRegularExtensionR8.regular F n p
+
+variable (hKL : StandardLinearQuotientGenerationInputR3.QuotientGenerationInput)
+  [hPerfect : Group.IsPerfect (SpecialLinearGroup (Fin n) F)]
+  [hSimple : IsSimpleGroup (StandardLinearQuotientGenerationInputR3.centralQuotient F (Fin n))]
+  (hn3 : 3≤n) (f : ℕ) (hq : Nat.card F=p^f)
+  (chi : Irr (SpecialLinearGroup (Fin n) F))
+local notation "E0" => StandardLinearGraphPresentArithmeticR7.fieldImage F (Fin n) p hKL (by simpa using hn3) chi
+local notation "r0" => Nat.card E0
+variable (k : ℕ)
+variable (c1 : fixedTorus (scalarFrobenius F L) 1)
+  (hc1 : ∀x,weight L (scalarFrobenius F L) d n lam
+    (c1.val*ScalarLabelOptionalFieldR7.unitAction L false (iterateFrobeniusEquiv L p k) x)=weight L (scalarFrobenius F L) d n lam x)
+  (c2 : fixedTorus (scalarFrobenius F L) 1)
+  (hc2 : ∀x,weight L (scalarFrobenius F L) d n lam
+    (c2.val*ScalarLabelOptionalFieldR7.unitAction L true (iterateFrobeniusEquiv L p 0) x)=weight L (scalarFrobenius F L) d n lam x)
+local notation "a" => (SourceLinearRegularSourceWordR8.sourceWord F L p d n lam hn false k c1 hc1 hLang : Ext)
+local notation "t" => (SourceLinearRegularSourceWordR8.sourceWord F L p d n lam hn true 0 c2 hc2 hLang : Ext)
+
+local notation "BB" => SourceLinearRegularCharacterCoverR8.B F L d n lam hn hLang W p chi a t
+
+local notation "Q" => (SourceLinearMixedRegularFieldImageR8.fieldImage F L p d n lam hn hLang z hgraph k c1 hc1 c2 hc2 chi : Subgroup (F≃ₐ[ZMod p]F))
+
+local notation "r" => Nat.card Q
+
+
+
+local notation "WF" => W ∘ (SourceLinearFixedReindexR6.indexEquiv F L d n lam).symm
+local notation "C0" => SourceLinearLangChoiceR6.conjugator F L d n lam hn hLang
+local notation "J" => unitEmbedding (algebraMap F L)
+
+local notation "E" => SourceStandardFrobeniusIndexR7.Linear.standardIndex F L d n lam
+local notation "D0" => ClassicalBlockConcreteDatumR7.blockDatum F L n hn E false WF
+  (SourceReferenceTorusFullFFibersR9.Linear.standardIndex_fibers F L d n lam z hgraph)
+
+
+include hq in
+theorem selected_radical_centralizers
+    (H : ℕ → GeneralLinearWeightCentralizerR6.centralizer (Fin n) WF L)
+    (m : ℕ) (hpositive : 0<f/r) (b : Bool) (v : Equiv.Perm (Fin n))
+    (hv : ∀i j, WF (v i)=WF (v j) ↔ WF i=WF j)
+    (hdegree : (f/r)*(m+1)=f) (hH0 : H 0=1)
+    (D : PairedCyclicProductToralDomainR9.PairedWordDatum L p m n)
+    (hD : D.raw.toMatrixData=TypeANormalizedPairedMatrixR10.matrixData L p m n hn
+      (f/r) hpositive (arrowGraph m b false) (arrowPermutation m v E)
+      (fun j=>(H j.val).val) WF)
+    (R : PairedCyclicProductToralDomainR9.ReturnIdentification L p F m D0 D.raw)
+    (s : PairedCyclicProductToralDomainR9.rationalDual L p D.raw true)
+    (hC : fullAlgebraicCentralizerContained F L D0 (R.dualEquiv true s)) :
+    (∀g : Fin (m+1) → PGL L n, Commute g s.val →
+      g∈productLevi (Fin n) L (Fin (m+1)) WF) ∧
+    ((∀g : Fin (m+1) → PGL L n,
+      g∈productStrict (Fin n) L (Fin (m+1)) (fun _=>WF) →
+      g∈(productStrict (Fin n) L (Fin (m+1)) (fun _=>WF)).map D.raw.dual.toMonoidHom →
+      Commute g s.val →
+      g∈productStrict (Fin n) L (Fin (m+1)) (varyingWeights F L D0 m b v)) ∧
+    (∀g : Fin (m+1) → PGL L n,
+      g∈productStrict (Fin n) L (Fin (m+1)) (varyingWeights F L D0 m b v) →
+      g∈(productStrict (Fin n) L (Fin (m+1)) (varyingWeights F L D0 m b v)).map D.raw.dual.toMonoidHom →
+      Commute g s.val →
+      g∈(productStrict (Fin n) L (Fin (m+1)) (fun _=>WF)).map D.raw.dual.toMonoidHom)) := by
+  let Hfin : Fin (m+1) → GeneralLinearGroup (Fin n) L := fun j=>(H j.val).val
+  have hHfin : ∀j, Hfin j ∈ GeneralLinearWeightCentralizerR6.centralizer (Fin n) WF L :=
+    fun j=>(H j.val).property
+  have hzero : Hfin 0=1 := congrArg Subtype.val hH0
+  have hcard : Nat.card F=p^((f/r)*(m+1)) := by simpa only [hdegree] using hq
+  have hmat : D.raw.toMatrixData=
+      (TypeAOrderedReturnIdentificationR10.ordered F L p D0 m (f/r) hpositive b v hv Hfin hHfin).raw.toMatrixData := hD
+  exact ⟨TypeASelectedRawRadicalCentralizersR10.full_product_centralizer
+      F L p D0 m (f/r) hpositive b v hv Hfin hHfin hcard hzero D.raw hmat R s hC,
+    TypeASelectedRawRadicalCentralizersR10.two_centralizer_inclusions
+      F L p D0 m (f/r) hpositive b v hv Hfin hHfin hcard hzero D.raw hmat R s hC⟩
+
+end Linear
+
+namespace Unitary
+
+open Matrix FiniteTorusCharacterFourierR3 SourceScalarDualOrbitsR5
+open FiniteMatrixPrimaryOrbitsR3 FiniteUnitaryEigenKernelProfilesR3
+open ScalarLabelWeightedSupportR6 ScalarLabelProjectiveCentralizerR6
+open CenteredStandardUnitaryGroupR3 CenteredStandardSpecialUnitaryR3 FiniteFieldFixedMatricesR3
+open SourceOptionalWordMatrixR8 StandardUnitaryMatrixActionsR7
+open MatrixPermutationConjugationR3
+variable (F L : Type) [Field F] [Finite F] [Field L]
+  [Algebra F L] [Algebra.IsAlgebraic F L] [IsAlgClosed L]
+  (p : ℕ) [Fact p.Prime] [CharP L p]
+  (d n : ℕ) [Finite (fixedTorus (inverseFrobenius F L) d)]
+local instance torusFintype : Fintype (fixedTorus (inverseFrobenius F L) d) := Fintype.ofFinite _
+variable (lam : ScalarLabels L (inverseFrobenius F L) d n) (hn : 0<n)
+  (hLang : FiniteClassicalLangStatementR6.UnitaryStatement F L)
+variable (K : Type) [Field K] [Algebra F K] (hquad : Module.finrank F K=2) (e : K→ₐ[F]L)
+variable [Algebra (ZMod p) K]
+variable (f : ℕ) (hq : Nat.card F=p^f)
+open SourceUnitaryFixedReindexR6
+
+variable (z : fixedTorus (inverseFrobenius F L) 1)
+  (hgraph : ∀x,weight L (inverseFrobenius F L) d n lam (z.val*x⁻¹)=weight L (inverseFrobenius F L) d n lam x)
+
+local notation "W" => ScalarLabelAllGraphWeightsR6.sourceWeights L (inverseFrobenius F L) d n lam z.val hgraph
+local notation "LL" => SourceUnitaryRationalSubgroupR6.rationalL F L d n lam hn hLang K hquad e W
+local notation "Ext" => StandardUnitaryRegularExtensionR8.Extension F K hquad n p
+local notation "reg" => StandardUnitaryRegularExtensionR8.regular F K hquad n p
+
+variable (hKL : StandardUnitaryQuotientGenerationInputR3.QuotientGenerationInput)
+  [hPerfect : Group.IsPerfect (standardSU F K hquad n)]
+  [hSimple : IsSimpleGroup (StandardUnitaryQuotientGenerationInputR3.centralQuotient F K hquad n)]
+  (hn3 : 3≤n) (chi : Irr (standardSU F K hquad n))
+  (hgraphE : SourceUnitaryActionOuterR7.projection F K hquad n (StandardSpecialUnitaryAutomorphismsR3.graph F K hquad n)∈StandardUnitaryStabilizerImageR7.image F K hquad n chi)
+local notation "r0" => Nat.card (StandardUnitaryGraphPresentArithmeticR7.fieldQuotient F K hquad n chi hgraphE)
+variable (k : ℕ)
+variable (c1 : fixedTorus (inverseFrobenius F L) 1)
+  (hc1 : ∀x,weight L (inverseFrobenius F L) d n lam
+    (c1.val*ScalarLabelOptionalFieldR7.unitAction L false (iterateFrobeniusEquiv L p k) x)=weight L (inverseFrobenius F L) d n lam x)
+  (c2 : fixedTorus (inverseFrobenius F L) 1)
+  (hc2 : ∀x,weight L (inverseFrobenius F L) d n lam
+    (c2.val*ScalarLabelOptionalFieldR7.unitAction L true (iterateFrobeniusEquiv L p 0) x)=weight L (inverseFrobenius F L) d n lam x)
+local notation "a" => (SourceUnitaryRegularSourceWordR8.sourceWord F L p d n lam hn false k c1 hc1 hLang K hquad e f : Ext)
+local notation "t" => (SourceUnitaryRegularSourceWordR8.sourceWord F L p d n lam hn true 0 c2 hc2 hLang K hquad e f : Ext)
+
+local notation "BB" => SourceUnitaryRegularCharacterCoverR8.B F L d n lam hn hLang K hquad e W p chi a t
+
+local notation "Q" => (SourceUnitaryMixedRegularFieldImageR8.fieldImage F L p d n lam hn hLang K hquad e f z hgraph k c1 hc1 c2 hc2 chi : Subgroup (UnitaryPreferredFieldQuotientR8.FieldGroup F K hquad p f))
+
+local notation "r" => Nat.card Q
+
+
+local notation "WF" => W ∘ (SourceUnitaryFixedReindexR6.indexEquiv F L d n lam).symm
+local notation "C0" => SourceUnitaryLangDescentR6.solution F L d n lam hn hLang
+local notation "J" => (unitEmbedding e.toRingHom).comp (standardGU F K hquad n).subtype
+
+local notation "E" => SourceStandardFrobeniusIndexR7.Unitary.standardIndex F L d n lam
+local notation "D0" => ClassicalBlockConcreteDatumR7.blockDatum F L n hn E true WF
+  (SourceReferenceTorusFullFFibersR9.Unitary.standardIndex_fibers F L d n lam z hgraph)
+
+
+include hq in
+theorem selected_radical_centralizers
+    (H : ℕ → GeneralLinearWeightCentralizerR6.centralizer (Fin n) WF L)
+    (m : ℕ) (hpositive : 0<f/r) (b : Bool) (v : Equiv.Perm (Fin n))
+    (hv : ∀i j, WF (v i)=WF (v j) ↔ WF i=WF j)
+    (hdegree : (f/r)*(m+1)=f) (hH0 : H 0=1)
+    (D : PairedCyclicProductToralDomainR9.PairedWordDatum L p m n)
+    (hD : D.raw.toMatrixData=TypeANormalizedPairedMatrixR10.matrixData L p m n hn
+      (f/r) hpositive (arrowGraph m b true) (arrowPermutation m v E)
+      (fun j=>(H j.val).val) WF)
+    (R : PairedCyclicProductToralDomainR9.ReturnIdentification L p F m D0 D.raw)
+    (s : PairedCyclicProductToralDomainR9.rationalDual L p D.raw true)
+    (hC : fullAlgebraicCentralizerContained F L D0 (R.dualEquiv true s)) :
+    (∀g : Fin (m+1) → PGL L n, Commute g s.val →
+      g∈productLevi (Fin n) L (Fin (m+1)) WF) ∧
+    ((∀g : Fin (m+1) → PGL L n,
+      g∈productStrict (Fin n) L (Fin (m+1)) (fun _=>WF) →
+      g∈(productStrict (Fin n) L (Fin (m+1)) (fun _=>WF)).map D.raw.dual.toMonoidHom →
+      Commute g s.val →
+      g∈productStrict (Fin n) L (Fin (m+1)) (varyingWeights F L D0 m b v)) ∧
+    (∀g : Fin (m+1) → PGL L n,
+      g∈productStrict (Fin n) L (Fin (m+1)) (varyingWeights F L D0 m b v) →
+      g∈(productStrict (Fin n) L (Fin (m+1)) (varyingWeights F L D0 m b v)).map D.raw.dual.toMonoidHom →
+      Commute g s.val →
+      g∈(productStrict (Fin n) L (Fin (m+1)) (fun _=>WF)).map D.raw.dual.toMonoidHom)) := by
+  let Hfin : Fin (m+1) → GeneralLinearGroup (Fin n) L := fun j=>(H j.val).val
+  have hHfin : ∀j, Hfin j ∈ GeneralLinearWeightCentralizerR6.centralizer (Fin n) WF L :=
+    fun j=>(H j.val).property
+  have hzero : Hfin 0=1 := congrArg Subtype.val hH0
+  have hcard : Nat.card F=p^((f/r)*(m+1)) := by simpa only [hdegree] using hq
+  have hmat : D.raw.toMatrixData=
+      (TypeAOrderedReturnIdentificationR10.ordered F L p D0 m (f/r) hpositive b v hv Hfin hHfin).raw.toMatrixData := hD
+  exact ⟨TypeASelectedRawRadicalCentralizersR10.full_product_centralizer
+      F L p D0 m (f/r) hpositive b v hv Hfin hHfin hcard hzero D.raw hmat R s hC,
+    TypeASelectedRawRadicalCentralizersR10.two_centralizer_inclusions
+      F L p D0 m (f/r) hpositive b v hv Hfin hHfin hcard hzero D.raw hmat R s hC⟩
+
+end Unitary
+
+end Feit.SourceSelectedPairedRadicalCentralizersR11

@@ -1,0 +1,10 @@
+import Feit.TypeALatticeSourceInjectivityR9
+
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms true
+set_option pp.universes true
+noncomputable section
+#check @Feit.TypeALatticeSourceInjectivityR9.characterValue_injective
+#check @Feit.TypeALatticeSourceInjectivityR9.torusPoint_injective
+#check @Feit.TypeALatticeSourceInjectivityR9.projectivePoint_injective
+#check @Feit.TypeALatticeSourceInjectivityR9.fixedPointHom_injective

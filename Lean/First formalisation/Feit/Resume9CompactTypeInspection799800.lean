@@ -1,0 +1,57 @@
+import Feit.SourceMixedCompactSupportR8
+import Feit.VaryingSkewSpecialLinearLangR8
+
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms true
+set_option pp.universes true
+noncomputable section
+#check @Feit.SourceMixedCompactSupportR8.Linear.lowerEquiv_toN
+#check @Feit.SourceMixedCompactSupportR8.Linear.original_tuple
+#check @Feit.SourceMixedCompactSupportR8.Linear.exists_quotient_virtual
+#check @Feit.SourceMixedCompactSupportR8.Unitary.lowerEquiv_toN
+#check @Feit.SourceMixedCompactSupportR8.Unitary.original_tuple
+#check @Feit.SourceMixedCompactSupportR8.Unitary.exists_quotient_virtual
+#check @Feit.SourceMixedCompactSupportR8.Linear.overFiniteLimits
+#check @Feit.SourceMixedCompactSupportR8.Linear.groupFiniteLimits
+#check @Feit.SourceMixedCompactSupportR8.Linear.torusFintype
+#check @Feit.SourceMixedCompactSupportR8.Linear.specialNormal
+#check @Feit.SourceMixedCompactSupportR8.Linear.lowerEquiv
+#check @Feit.SourceMixedCompactSupportR8.Unitary.overFiniteLimits
+#check @Feit.SourceMixedCompactSupportR8.Unitary.groupFiniteLimits
+#check @Feit.SourceMixedCompactSupportR8.Unitary.torusFintype
+#check @Feit.SourceMixedCompactSupportR8.Unitary.specialNormal
+#check @Feit.SourceMixedCompactSupportR8.Unitary.lowerEquiv
+#check @Feit.VaryingSkewSpecialLinearLangR8.radical_square
+#check @Feit.VaryingSkewSpecialLinearLangR8.radicalInclusion_closed
+#check @Feit.VaryingSkewSpecialLinearLangR8.targetInclusion_closed
+#check @Feit.VaryingSkewSpecialLinearLangR8.orbit_square
+#check @Feit.VaryingSkewSpecialLinearLangR8.action_on_lift
+#check @Feit.VaryingSkewSpecialLinearLangR8.tuple_coordinate
+#check @Feit.VaryingSkewSpecialLinearLangR8.tuple_zero
+#check @Feit.VaryingSkewSpecialLinearLangR8.ambient
+#check @Feit.VaryingSkewSpecialLinearLangR8.ambientFactors
+#check @Feit.VaryingSkewSpecialLinearLangR8.radicals
+#check @Feit.VaryingSkewSpecialLinearLangR8.inclusions
+#check @Feit.VaryingSkewSpecialLinearLangR8.head
+#check @Feit.VaryingSkewSpecialLinearLangR8.headInclusion
+#check @Feit.VaryingSkewSpecialLinearLangR8.targets
+#check @Feit.VaryingSkewSpecialLinearLangR8.targetInclusions
+#check @Feit.VaryingSkewSpecialLinearLangR8.psi
+#check @Feit.VaryingSkewSpecialLinearLangR8.F
+#check @Feit.VaryingSkewSpecialLinearLangR8.radicalInclusion
+#check @Feit.VaryingSkewSpecialLinearLangR8.targetInclusion
+#check @Feit.VaryingSkewSpecialLinearLangR8.wrap
+#check @Feit.VaryingSkewSpecialLinearLangR8.steps
+#check @Feit.VaryingSkewSpecialLinearLangR8.skewWord
+#check @Feit.VaryingSkewSpecialLinearLangR8.radicalStep
+#check @Feit.VaryingSkewSpecialLinearLangR8.sourceQuotient
+#check @Feit.VaryingSkewSpecialLinearLangR8.targetQuotient
+#check @Feit.VaryingSkewSpecialLinearLangR8.intersectionQuotient
+#check @Feit.VaryingSkewSpecialLinearLangR8.orbit
+#check @Feit.VaryingSkewSpecialLinearLangR8.locus
+#check @Feit.VaryingSkewSpecialLinearLangR8.toQuotient
+#check @Feit.VaryingSkewSpecialLinearLangR8.geometry
+#check @Feit.VaryingSkewSpecialLinearLangR8.tuple
+#check @Feit.VaryingSkewSpecialLinearLangR8.action
+#check @Feit.VaryingSkewSpecialLinearLangR8.overFiniteLimits
+#check @Feit.VaryingSkewSpecialLinearLangR8.groupFiniteLimits

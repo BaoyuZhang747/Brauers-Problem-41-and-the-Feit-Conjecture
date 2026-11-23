@@ -1,0 +1,12 @@
+import Feit.OriginalParabolicCoefficientCovarianceR13
+
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms true
+set_option pp.universes true
+noncomputable section
+#check @Feit.OriginalParabolicCoefficientCovarianceR13.conjugation_mem
+#check @Feit.OriginalParabolicCoefficientCovarianceR13.intersection_conjugation
+#check @Feit.OriginalParabolicCoefficientCovarianceR13.lower_covariance
+#check @Feit.OriginalParabolicCoefficientCovarianceR13.projective_inflate_covariance
+#check @Feit.OriginalParabolicCoefficientCovarianceR13.leviRepresentation
+#check @Feit.OriginalParabolicCoefficientCovarianceR13.subgroupFintype

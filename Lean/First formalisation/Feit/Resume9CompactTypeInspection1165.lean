@@ -1,0 +1,9 @@
+import Feit.SimpleCoordinateDecompositionR12
+
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms true
+set_option pp.universes true
+noncomputable section
+#check @Feit.SimpleCoordinateDecompositionR12.character_sum_of_moduleEquiv
+#check @Feit.SimpleCoordinateDecompositionR12.coordinates_irreducible
+#check @Feit.SimpleCoordinateDecompositionR12.exists_simple_coordinate_sum

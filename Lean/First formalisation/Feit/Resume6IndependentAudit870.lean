@@ -1,0 +1,8 @@
+import Feit.AxiomGate
+import Feit.TwoProjectionTransportR9
+
+noncomputable section
+
+feit_assert_module_axioms Feit.TwoProjectionTransportR9
+feit_report_type Feit.TwoProjectionTransportR9.Result
+feit_report_type Feit.TwoProjectionTransportR9.transport

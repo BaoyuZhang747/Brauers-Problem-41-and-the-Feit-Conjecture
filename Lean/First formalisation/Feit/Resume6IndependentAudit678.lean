@@ -1,0 +1,10 @@
+import Feit.AxiomGate
+import Feit.ClassicalConcreteToralNaturalityR8
+
+noncomputable section
+
+feit_assert_module_axioms Feit.ClassicalConcreteToralNaturalityR8
+feit_report_type Feit.ClassicalConcreteToralNaturalityR8.ToralColumnNaturalityInput
+set_option pp.explicit true in
+set_option pp.universes true in
+#print Feit.ClassicalConcreteToralNaturalityR8.ToralColumnNaturalityInput

@@ -1,0 +1,8 @@
+import Feit.AxiomGate
+import Feit.LangCarrierSourceR11
+
+noncomputable section
+
+feit_assert_module_axioms Feit.LangCarrierSourceR11
+feit_assert_no_direct_conclusion_hypothesis Feit.LangCarrierSourceR11.source_carrier
+feit_report_type Feit.LangCarrierSourceR11.source_carrier

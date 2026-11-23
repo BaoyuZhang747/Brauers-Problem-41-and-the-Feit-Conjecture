@@ -1,0 +1,12 @@
+import Feit.UniversalCentralQuotientLiteralR12
+
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms true
+set_option pp.universes true
+noncomputable section
+#check @Feit.UniversalCentralQuotientLiteralR12.centralNormal
+#check @Feit.UniversalCentralQuotientLiteralR12.mem_stabilizer_iff
+#check @Feit.UniversalCentralQuotientLiteralR12.quotientAutEquiv_projection
+#check @Feit.UniversalCentralQuotientLiteralR12.quotient_center
+#check @Feit.UniversalCentralQuotientLiteralR12.stabilizer
+#check @Feit.UniversalCentralQuotientLiteralR12.quotientAutEquiv

@@ -1,0 +1,11 @@
+import Feit.OriginalParabolicCoefficientCharacterR13
+
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms true
+set_option pp.universes true
+noncomputable section
+#check @Feit.OriginalParabolicCoefficientCharacterR13.mapped_coind_character
+#check @Feit.OriginalParabolicCoefficientCharacterR13.mapped_coind_irreducible
+#check @Feit.OriginalParabolicCoefficientCharacterR13.mapped_inflated_character
+#check @Feit.OriginalParabolicCoefficientCharacterR13.tensor_coind_character
+#check @Feit.OriginalParabolicCoefficientCharacterR13.subgroupFintype

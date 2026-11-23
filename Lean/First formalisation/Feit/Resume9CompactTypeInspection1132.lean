@@ -1,0 +1,8 @@
+import Feit.SourceChosenLeviLinearAlignedNamedInclusionR12
+
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms true
+set_option pp.universes true
+noncomputable section
+#check @Feit.SourceChosenLeviLinearAlignedNamedInclusionR12.raw_fixedEquiv_inclusion
+#check @Feit.SourceChosenLeviLinearAlignedNamedInclusionR12.torusFintype

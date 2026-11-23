@@ -1,0 +1,26 @@
+import Feit.AxiomGate
+import Feit.ClassicalAmbientDLEquivarianceInterfaceR8
+
+set_option pp.maxSteps 1000000
+set_option pp.width 140
+noncomputable section
+feit_report_type Feit.ClassicalAmbientDLEquivarianceInterfaceR8.PairedAmbientAction.dual_square
+
+set_option pp.explicit false
+set_option pp.universes true
+#check @Feit.ClassicalAmbientDLEquivarianceInterfaceR8.PairedAmbientAction
+#check @Feit.ClassicalAmbientDLEquivarianceInterfaceR8.AmbientSeriesEquivarianceInput
+#check @Feit.ClassicalAmbientDLEquivarianceInterfaceR8.PairedAmbientAction.exponent
+#check @Feit.ClassicalAmbientDLEquivarianceInterfaceR8.PairedAmbientAction.coefficient
+#check @Feit.ClassicalAmbientDLEquivarianceInterfaceR8.PairedAmbientAction.powerEquation
+#check @Feit.ClassicalAmbientDLEquivarianceInterfaceR8.PairedAmbientAction.permutation
+#check @Feit.ClassicalAmbientDLEquivarianceInterfaceR8.PairedAmbientAction.graph
+#check @Feit.ClassicalAmbientDLEquivarianceInterfaceR8.PairedAmbientAction.primalInner
+#check @Feit.ClassicalAmbientDLEquivarianceInterfaceR8.PairedAmbientAction.dualInner
+#check @Feit.ClassicalAmbientDLEquivarianceInterfaceR8.PairedAmbientAction.primal_commutes
+#check @Feit.ClassicalAmbientDLEquivarianceInterfaceR8.PairedAmbientAction.dual_commutes
+#check @Feit.ClassicalAmbientDLEquivarianceInterfaceR8.PairedAmbientAction.primalAction
+#check @Feit.ClassicalAmbientDLEquivarianceInterfaceR8.PairedAmbientAction.primal_square
+#check @Feit.ClassicalAmbientDLEquivarianceInterfaceR8.PairedAmbientAction.dualAction
+#check @Feit.ClassicalAmbientDLEquivarianceInterfaceR8.PairedAmbientAction.dual_square
+#print Feit.ClassicalAmbientDLEquivarianceInterfaceR8.AmbientSeriesEquivarianceInput

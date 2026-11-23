@@ -1,0 +1,9 @@
+import Feit.VirtualMultiplicityDeterminantR12
+
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms true
+set_option pp.universes true
+noncomputable section
+#check @Feit.VirtualMultiplicityDeterminantR12.isCoboundary_of_integer_combination
+#check @Feit.VirtualMultiplicityDeterminantR12.factor_isCoboundary
+#check @Feit.VirtualMultiplicityDeterminantR12.exists_extension

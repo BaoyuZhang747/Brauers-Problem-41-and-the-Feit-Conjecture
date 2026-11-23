@@ -1,0 +1,20 @@
+import Feit.AxiomGate
+import Feit.E7RationalOriginalCoverR44
+
+set_option Elab.async false
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms false
+
+/-! Only the two NEW rational-source modules. Prior geometry and all
+retained parents are reused, not re-audited. Direct-premise checks are
+limited syntactic controls; printed types may contain deep-term elisions. -/
+feit_assert_module_axioms Feit.E7RationalSeriesBasicSetR44
+feit_assert_module_axioms Feit.E7RationalOriginalCoverR44
+feit_assert_no_direct_conclusion_hypothesis Feit.E7RationalSeriesBasicSetR44.parameter_fixed
+feit_assert_no_direct_conclusion_hypothesis Feit.E7RationalSeriesBasicSetR44.series_stable
+feit_assert_no_direct_conclusion_hypothesis Feit.E7RationalSeriesBasicSetR44.seriesBlocks_stable
+feit_assert_no_direct_conclusion_hypothesis Feit.E7RationalSeriesBasicSetR44.exists_same_extension_from_series
+feit_assert_no_direct_conclusion_hypothesis Feit.E7RationalOriginalCoverR44.outside_radius
+feit_assert_no_direct_conclusion_hypothesis Feit.E7RationalOriginalCoverR44.exists_original_cover_pair_from_series
+feit_report_type Feit.E7RationalSeriesBasicSetR44.exists_same_extension_from_series
+feit_report_type Feit.E7RationalOriginalCoverR44.exists_original_cover_pair_from_series

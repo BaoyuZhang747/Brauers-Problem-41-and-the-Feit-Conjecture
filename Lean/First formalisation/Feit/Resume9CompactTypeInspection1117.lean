@@ -1,0 +1,10 @@
+import Feit.CenterFreeEndomorphismRationalityR12
+
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms true
+set_option pp.universes true
+noncomputable section
+#check @Feit.CenterFreeEndomorphismRationalityR12.central_defect
+#check @Feit.CenterFreeEndomorphismRationalityR12.fixed_of_corrected_commute
+#check @Feit.CenterFreeEndomorphismRationalityR12.fixed_of_inner_commute
+#check @Feit.CenterFreeEndomorphismRationalityR12.fixed_conjugator_of_equal_iterates

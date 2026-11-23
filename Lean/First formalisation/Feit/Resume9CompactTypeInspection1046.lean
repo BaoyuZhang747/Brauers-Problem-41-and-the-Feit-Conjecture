@@ -1,0 +1,8 @@
+import Feit.FiniteGeneratedPowerImageR11
+
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms true
+set_option pp.universes true
+noncomputable section
+#check @Feit.FiniteGeneratedPowerImageR11.uniqueProds_powerRange_of_equiv
+#check @Feit.FiniteGeneratedPowerImageR11.exists_uniqueProds_powerRange

@@ -1,0 +1,12 @@
+import Feit.AxiomGate
+import Feit.LaurentPrimeZeroR13
+
+noncomputable section
+
+feit_assert_module_axioms Feit.LaurentPrimeZeroR13
+feit_assert_no_direct_conclusion_hypothesis Feit.LaurentPrimeZeroR13.primeEval_T
+feit_report_type Feit.LaurentPrimeZeroR13.primeEval_T
+feit_assert_no_direct_conclusion_hypothesis Feit.LaurentPrimeZeroR13.eq_zero_of_prime_evaluations
+feit_report_type Feit.LaurentPrimeZeroR13.eq_zero_of_prime_evaluations
+feit_report_type Feit.LaurentPrimeZeroR13.primeUnit
+feit_report_type Feit.LaurentPrimeZeroR13.primeEval

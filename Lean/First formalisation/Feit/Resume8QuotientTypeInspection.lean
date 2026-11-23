@@ -1,0 +1,28 @@
+import Feit.AlgebraicHomogeneousQuotientStatementR8
+
+set_option pp.maxSteps 1000000
+set_option pp.universes true
+noncomputable section
+#check @Feit.AlgebraicHomogeneousQuotientStatementR8.StalkFlat
+#check @Feit.AlgebraicHomogeneousQuotientStatementR8.rightMultiply
+#check @Feit.AlgebraicHomogeneousQuotientStatementR8.QuotientData
+#check @Feit.AlgebraicHomogeneousQuotientStatementR8.Statement
+#check @Feit.AlgebraicHomogeneousQuotientStatementR8.QuotientData.quotient
+#check @Feit.AlgebraicHomogeneousQuotientStatementR8.QuotientData.quotient_locallyOfFiniteType
+#check @Feit.AlgebraicHomogeneousQuotientStatementR8.QuotientData.quotient_quasiCompact
+#check @Feit.AlgebraicHomogeneousQuotientStatementR8.QuotientData.quotient_closedDiagonal
+#check @Feit.AlgebraicHomogeneousQuotientStatementR8.QuotientData.quotientMap
+#check @Feit.AlgebraicHomogeneousQuotientStatementR8.QuotientData.quotientMap_surjective
+#check @Feit.AlgebraicHomogeneousQuotientStatementR8.QuotientData.quotientMap_stalkFlat
+#check @Feit.AlgebraicHomogeneousQuotientStatementR8.QuotientData.action
+#check @Feit.AlgebraicHomogeneousQuotientStatementR8.QuotientData.action_one
+#check @Feit.AlgebraicHomogeneousQuotientStatementR8.QuotientData.action_mul
+#check @Feit.AlgebraicHomogeneousQuotientStatementR8.QuotientData.action_quotientMap
+#check @Feit.AlgebraicHomogeneousQuotientStatementR8.QuotientData.right_invariant
+#check @Feit.AlgebraicHomogeneousQuotientStatementR8.QuotientData.torsorIso
+#check @Feit.AlgebraicHomogeneousQuotientStatementR8.QuotientData.torsor_fst
+#check @Feit.AlgebraicHomogeneousQuotientStatementR8.QuotientData.torsor_snd
+#check @Feit.AlgebraicHomogeneousQuotientStatementR8.QuotientData.descent
+#print Feit.AlgebraicHomogeneousQuotientStatementR8.StalkFlat
+#print Feit.AlgebraicHomogeneousQuotientStatementR8.rightMultiply
+#print Feit.AlgebraicHomogeneousQuotientStatementR8.Statement

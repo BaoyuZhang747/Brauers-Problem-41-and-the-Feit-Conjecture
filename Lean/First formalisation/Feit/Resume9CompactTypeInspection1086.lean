@@ -1,0 +1,11 @@
+import Feit.ConvolutionInterpolationSetR11
+
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms true
+set_option pp.universes true
+noncomputable section
+#check @Feit.ConvolutionInterpolationSetR11.finite_of_nonzero_pairings
+#check @Feit.ConvolutionInterpolationSetR11.interpolant_formula
+#check @Feit.ConvolutionInterpolationSetR11.interpolant_constant_zero
+#check @Feit.ConvolutionInterpolationSetR11.convolution_interpolation
+#check @Feit.ConvolutionInterpolationSetR11.interpolant

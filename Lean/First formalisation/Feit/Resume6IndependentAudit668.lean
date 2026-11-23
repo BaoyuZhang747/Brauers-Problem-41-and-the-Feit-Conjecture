@@ -1,0 +1,16 @@
+import Feit.AxiomGate
+import Feit.ConcreteSpecialLinearLangReducednessR8
+import Feit.ConcreteSpecialLinearLangInputR8
+
+noncomputable section
+
+feit_assert_module_axioms Feit.ConcreteSpecialLinearLangReducednessR8
+feit_assert_module_axioms Feit.ConcreteSpecialLinearLangInputR8
+feit_report_type Feit.ConcreteSpecialLinearLangReducednessR8.Statement
+feit_report_type Feit.ConcreteSpecialLinearLangInputR8.Statement
+set_option pp.explicit true in
+set_option pp.universes true in
+#print Feit.ConcreteSpecialLinearLangReducednessR8.Statement
+set_option pp.explicit true in
+set_option pp.universes true in
+#print Feit.ConcreteSpecialLinearLangInputR8.Statement

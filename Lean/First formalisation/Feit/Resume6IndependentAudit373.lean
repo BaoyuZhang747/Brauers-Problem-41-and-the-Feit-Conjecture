@@ -1,0 +1,30 @@
+import Feit.AxiomGate
+import Feit.FiniteClassicalLangStatementR6
+
+noncomputable section
+
+feit_assert_module_axioms Feit.FiniteClassicalLangStatementR6
+feit_assert_no_direct_conclusion_hypothesis Feit.FiniteClassicalLangStatementR6.linear_value
+feit_report_type Feit.FiniteClassicalLangStatementR6.linear_value
+feit_assert_no_direct_conclusion_hypothesis Feit.FiniteClassicalLangStatementR6.unitary_value
+feit_report_type Feit.FiniteClassicalLangStatementR6.unitary_value
+feit_assert_no_direct_conclusion_hypothesis Feit.FiniteClassicalLangStatementR6.unitary_square
+feit_report_type Feit.FiniteClassicalLangStatementR6.unitary_square
+feit_assert_no_direct_conclusion_hypothesis Feit.FiniteClassicalLangStatementR6.unitary_square_value
+feit_report_type Feit.FiniteClassicalLangStatementR6.unitary_square_value
+feit_report_type Feit.FiniteClassicalLangStatementR6.linearFrobenius
+feit_report_type Feit.FiniteClassicalLangStatementR6.unitaryFrobenius
+feit_report_type Feit.FiniteClassicalLangStatementR6.LinearStatement
+feit_report_type Feit.FiniteClassicalLangStatementR6.UnitaryStatement
+set_option pp.explicit true in
+set_option pp.universes true in
+#print Feit.FiniteClassicalLangStatementR6.linearFrobenius
+set_option pp.explicit true in
+set_option pp.universes true in
+#print Feit.FiniteClassicalLangStatementR6.unitaryFrobenius
+set_option pp.explicit true in
+set_option pp.universes true in
+#print Feit.FiniteClassicalLangStatementR6.LinearStatement
+set_option pp.explicit true in
+set_option pp.universes true in
+#print Feit.FiniteClassicalLangStatementR6.UnitaryStatement

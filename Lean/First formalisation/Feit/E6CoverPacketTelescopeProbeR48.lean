@@ -1,0 +1,7 @@
+import Feit.E6OriginalCoverPacketTransportR46
+set_option pp.explicit true
+set_option pp.universes true
+#check @Feit.E6OriginalCoverPacketTransportR46.sourceOf
+#print Feit.E6OriginalCoverPacketTransportR46.sourceOf
+#check @Feit.E6OriginalCoverPacketTransportR46.sourceOf_character
+#check @Feit.E6OriginalCoverPacketTransportR46.sourceOf_subpacket_card

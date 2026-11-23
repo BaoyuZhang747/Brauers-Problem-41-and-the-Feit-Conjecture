@@ -1,0 +1,8 @@
+import Feit.AxiomGate
+import Feit.PositiveRationalPrimePowerR13
+
+noncomputable section
+
+feit_assert_module_axioms Feit.PositiveRationalPrimePowerR13
+feit_assert_no_direct_conclusion_hypothesis Feit.PositiveRationalPrimePowerR13.exists_bounded_exponent
+feit_report_type Feit.PositiveRationalPrimePowerR13.exists_bounded_exponent

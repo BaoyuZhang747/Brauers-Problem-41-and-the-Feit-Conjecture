@@ -1,0 +1,14 @@
+import Feit.AxiomGate
+import Feit.ActualProfileToralColumnInterfaceR8
+
+noncomputable section
+
+feit_assert_module_axioms Feit.ActualProfileToralColumnInterfaceR8
+feit_report_type Feit.ActualProfileToralColumnInterfaceR8.LinearColumnInput
+feit_report_type Feit.ActualProfileToralColumnInterfaceR8.UnitaryColumnInput
+set_option pp.explicit true in
+set_option pp.universes true in
+#print Feit.ActualProfileToralColumnInterfaceR8.LinearColumnInput
+set_option pp.explicit true in
+set_option pp.universes true in
+#print Feit.ActualProfileToralColumnInterfaceR8.UnitaryColumnInput

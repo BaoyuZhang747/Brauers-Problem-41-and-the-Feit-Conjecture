@@ -1,0 +1,18 @@
+import Feit.AxiomGate
+import Feit.TypeAOrderedIntrinsicToralInputR11
+
+noncomputable section
+
+feit_assert_module_axioms Feit.TypeAOrderedIntrinsicToralInputR11
+feit_report_type Feit.TypeAOrderedIntrinsicToralInputR11.ToralColumn
+feit_report_type Feit.TypeAOrderedIntrinsicToralInputR11.CanonicalExistenceStatement
+feit_report_type Feit.TypeAOrderedIntrinsicToralInputR11.TaylorColumnProjectionStatement
+set_option pp.explicit true in
+set_option pp.universes true in
+#print Feit.TypeAOrderedIntrinsicToralInputR11.ToralColumn
+set_option pp.explicit true in
+set_option pp.universes true in
+#print Feit.TypeAOrderedIntrinsicToralInputR11.CanonicalExistenceStatement
+set_option pp.explicit true in
+set_option pp.universes true in
+#print Feit.TypeAOrderedIntrinsicToralInputR11.TaylorColumnProjectionStatement

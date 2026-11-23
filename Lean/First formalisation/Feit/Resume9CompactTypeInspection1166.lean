@@ -1,0 +1,14 @@
+import Feit.CharacterFieldMultiplicityR12
+
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms true
+set_option pp.universes true
+noncomputable section
+#check @Feit.CharacterFieldMultiplicityR12.irreducible_of_equiv
+#check @Feit.CharacterFieldMultiplicityR12.irreducible_of_irr_character
+#check @Feit.CharacterFieldMultiplicityR12.pairing_eq_multiplicity
+#check @Feit.CharacterFieldMultiplicityR12.pairing_multiple
+#check @Feit.CharacterFieldMultiplicityR12.multiplicity_zero_of_operator_zero
+#check @Feit.CharacterFieldMultiplicityR12.character_multiple_of_simple
+#check @Feit.CharacterFieldMultiplicityR12.character_eq_of_multiplicity_one
+#check @Feit.CharacterFieldMultiplicityR12.multiplicity

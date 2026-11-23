@@ -1,0 +1,8 @@
+import Feit.AxiomGate
+import Feit.SpecialLinearConjugateLangRawQuotientR11
+
+noncomputable section
+
+feit_assert_module_axioms Feit.SpecialLinearConjugateLangRawQuotientR11
+feit_assert_no_direct_conclusion_hypothesis Feit.SpecialLinearConjugateLangRawQuotientR11.raw_quotient
+feit_report_type Feit.SpecialLinearConjugateLangRawQuotientR11.raw_quotient

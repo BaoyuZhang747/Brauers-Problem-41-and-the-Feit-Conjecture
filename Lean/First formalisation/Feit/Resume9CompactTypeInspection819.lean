@@ -1,0 +1,13 @@
+import Feit.RationalLatticeDifferenceSquareR9
+
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms true
+set_option pp.universes true
+noncomputable section
+#check @Feit.RationalLatticeDifferenceSquareR9.rational_square
+#check @Feit.RationalLatticeDifferenceSquareR9.inverse_square
+#check @Feit.RationalLatticeDifferenceSquareR9.cokernelMap_mk
+#check @Feit.RationalLatticeDifferenceSquareR9.rational_pairing_square
+#check @Feit.RationalLatticeDifferenceSquareR9.quotient_pairing_square
+#check @Feit.RationalLatticeDifferenceSquareR9.points_square
+#check @Feit.RationalLatticeDifferenceSquareR9.cokernelMap

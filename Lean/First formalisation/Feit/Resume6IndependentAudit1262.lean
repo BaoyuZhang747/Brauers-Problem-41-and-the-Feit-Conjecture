@@ -1,0 +1,10 @@
+import Feit.AxiomGate
+import Feit.PositiveRegularSquareR13
+
+noncomputable section
+
+feit_assert_module_axioms Feit.PositiveRegularSquareR13
+feit_assert_no_direct_conclusion_hypothesis Feit.PositiveRegularSquareR13.scalar_pos
+feit_report_type Feit.PositiveRegularSquareR13.scalar_pos
+feit_assert_no_direct_conclusion_hypothesis Feit.PositiveRegularSquareR13.rational_scalar_pos
+feit_report_type Feit.PositiveRegularSquareR13.rational_scalar_pos

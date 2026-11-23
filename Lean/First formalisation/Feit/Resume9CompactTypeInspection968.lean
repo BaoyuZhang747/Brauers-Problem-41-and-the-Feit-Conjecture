@@ -1,0 +1,16 @@
+import Feit.SourceChosenLeviSkewLinearEquivR10
+import Feit.SourceChosenLeviSkewLinearPowerR10
+
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms true
+set_option pp.universes true
+noncomputable section
+#check @Feit.SourceChosenLeviSkewLinearPowerR10.power
+#check @Feit.SourceChosenLeviSkewLinearPowerR10.commutation
+#check @Feit.SourceChosenLeviSkewLinearEquivR10.overFiniteLimits
+#check @Feit.SourceChosenLeviSkewLinearEquivR10.groupFiniteLimits
+#check @Feit.SourceChosenLeviSkewLinearEquivR10.torusFintype
+#check @Feit.SourceChosenLeviSkewLinearEquivR10.fixedEquiv
+#check @Feit.SourceChosenLeviSkewLinearPowerR10.overFiniteLimits
+#check @Feit.SourceChosenLeviSkewLinearPowerR10.groupFiniteLimits
+#check @Feit.SourceChosenLeviSkewLinearPowerR10.torusFintype

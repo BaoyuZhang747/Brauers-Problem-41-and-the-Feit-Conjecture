@@ -1,0 +1,8 @@
+import Feit.GroupSchemeDomainRationalNormalizationR12
+
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms true
+set_option pp.universes true
+noncomputable section
+#check @Feit.GroupSchemeDomainRationalNormalizationR12.return_point_bijective
+#check @Feit.GroupSchemeDomainRationalNormalizationR12.same_rational_normalization

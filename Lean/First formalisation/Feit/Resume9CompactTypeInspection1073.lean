@@ -1,0 +1,11 @@
+import Feit.ConvolutionEigenvalueSeparationR11
+
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms true
+set_option pp.universes true
+noncomputable section
+#check @Feit.ConvolutionEigenvalueSeparationR11.weightedValue_ne_zero
+#check @Feit.ConvolutionEigenvalueSeparationR11.proportional_of_weightedValue_eq
+#check @Feit.ConvolutionEigenvalueSeparationR11.separated
+#check @Feit.ConvolutionEigenvalueSeparationR11.weightedValue_complex
+#check @Feit.ConvolutionEigenvalueSeparationR11.weightedValue

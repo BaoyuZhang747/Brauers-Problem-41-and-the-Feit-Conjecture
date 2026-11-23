@@ -1,0 +1,10 @@
+import Feit.AxiomGate
+import Feit.TypeARecursiveLeviChartsR9
+
+noncomputable section
+
+feit_assert_module_axioms Feit.TypeARecursiveLeviChartsR9
+feit_assert_no_direct_conclusion_hypothesis Feit.TypeARecursiveLeviChartsR9.internal_chart
+feit_report_type Feit.TypeARecursiveLeviChartsR9.internal_chart
+feit_assert_no_direct_conclusion_hypothesis Feit.TypeARecursiveLeviChartsR9.selected_chart
+feit_report_type Feit.TypeARecursiveLeviChartsR9.selected_chart

@@ -1,0 +1,31 @@
+import Feit.AxiomGate
+import Feit.TypeAOriginalLeviProductSquareR9
+
+noncomputable section
+
+feit_assert_module_axioms Feit.TypeAOriginalLeviProductSquareR9
+run_cmd do
+  let declaration := Lean.mkPrivateNameCore `Feit.TypeAOriginalLeviProductSquareR9 `Feit.TypeAOriginalLeviProductSquareR9.forward_equation
+  unless declaration.toString == "_private.Feit.TypeAOriginalLeviProductSquareR9.0.Feit.TypeAOriginalLeviProductSquareR9.forward_equation" do
+    throwError "Exact private-name reconstruction mismatch"
+  unless (← Lean.getEnv).contains declaration do
+    throwError "Missing exact private declaration {declaration}"
+  let target := Lean.mkIdent declaration
+  Lean.Elab.Command.elabCommand (← `(feit_assert_no_direct_conclusion_hypothesis $target))
+  Lean.Elab.Command.elabCommand (← `(feit_report_type $target))
+feit_assert_no_direct_conclusion_hypothesis Feit.TypeAOriginalLeviProductSquareR9.component_scheme_square
+feit_report_type Feit.TypeAOriginalLeviProductSquareR9.component_scheme_square
+feit_assert_no_direct_conclusion_hypothesis Feit.TypeAOriginalLeviProductSquareR9.componentLower_square
+feit_report_type Feit.TypeAOriginalLeviProductSquareR9.componentLower_square
+feit_assert_no_direct_conclusion_hypothesis Feit.TypeAOriginalLeviProductSquareR9.componentLower_point
+feit_report_type Feit.TypeAOriginalLeviProductSquareR9.componentLower_point
+feit_assert_no_direct_conclusion_hypothesis Feit.TypeAOriginalLeviProductSquareR9.product_all_algebra_square
+feit_report_type Feit.TypeAOriginalLeviProductSquareR9.product_all_algebra_square
+feit_assert_no_direct_conclusion_hypothesis Feit.TypeAOriginalLeviProductSquareR9.chart_conjugation
+feit_report_type Feit.TypeAOriginalLeviProductSquareR9.chart_conjugation
+feit_assert_no_direct_conclusion_hypothesis Feit.TypeAOriginalLeviProductSquareR9.product_scheme_square
+feit_report_type Feit.TypeAOriginalLeviProductSquareR9.product_scheme_square
+feit_assert_no_direct_conclusion_hypothesis Feit.TypeAOriginalLeviProductSquareR9.product_lower_square
+feit_report_type Feit.TypeAOriginalLeviProductSquareR9.product_lower_square
+feit_report_type Feit.TypeAOriginalLeviProductSquareR9.componentLower
+feit_report_type Feit.TypeAOriginalLeviProductSquareR9.matrixProduct

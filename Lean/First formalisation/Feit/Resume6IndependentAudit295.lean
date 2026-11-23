@@ -1,0 +1,8 @@
+import Feit.AxiomGate
+import Feit.MarkedLinearNonstaircaseInflatedR6
+
+noncomputable section
+
+feit_assert_module_axioms Feit.MarkedLinearNonstaircaseInflatedR6
+feit_assert_no_direct_conclusion_hypothesis Feit.MarkedLinearNonstaircaseInflatedR6.nonstaircase_inflated_conclusion
+feit_report_type Feit.MarkedLinearNonstaircaseInflatedR6.nonstaircase_inflated_conclusion

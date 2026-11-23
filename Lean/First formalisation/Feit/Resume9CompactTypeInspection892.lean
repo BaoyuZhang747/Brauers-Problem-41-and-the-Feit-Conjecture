@@ -1,0 +1,11 @@
+import Feit.TypeAWrapLeviNormalizationR9
+
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms true
+set_option pp.universes true
+noncomputable section
+#check @Feit.TypeAWrapLeviNormalizationR9.normalizedInner_mul_permutation
+#check @Feit.TypeAWrapLeviNormalizationR9.normalized_residual
+#check @Feit.TypeAWrapLeviNormalizationR9.normalized_frame_residual
+#check @Feit.TypeAWrapLeviNormalizationR9.normalized_wrap_chart
+#check @Feit.TypeAWrapLeviNormalizationR9.normalizedInner

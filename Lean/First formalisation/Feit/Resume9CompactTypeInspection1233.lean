@@ -1,0 +1,9 @@
+import Feit.OriginalParabolicCoefficientReturnR13
+
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms true
+set_option pp.universes true
+noncomputable section
+#check @Feit.OriginalParabolicCoefficientReturnR13.exists_original_return
+#check @Feit.OriginalParabolicCoefficientReturnR13.upperUnit_return
+#check @Feit.OriginalParabolicCoefficientReturnR13.subgroupFintype

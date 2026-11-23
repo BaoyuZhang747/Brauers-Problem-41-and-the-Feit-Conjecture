@@ -1,0 +1,18 @@
+import Feit.SpecialLinearConjugateLangContextWitnessesR9
+
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms true
+set_option pp.universes true
+noncomputable section
+#check @Feit.SpecialLinearConjugateLangContextWitnessesR9.source_object_eq
+#check @Feit.SpecialLinearConjugateLangContextWitnessesR9.target_object_eq
+#check @Feit.SpecialLinearConjugateLangContextWitnessesR9.source_quotient_eq
+#check @Feit.SpecialLinearConjugateLangContextWitnessesR9.target_quotient_eq
+#check @Feit.SpecialLinearConjugateLangContextWitnessesR9.source_orbit_eq
+#check @Feit.SpecialLinearConjugateLangContextWitnessesR9.target_orbit_eq
+#check @Feit.SpecialLinearConjugateLangContextWitnessesR9.source_quotient_heq
+#check @Feit.SpecialLinearConjugateLangContextWitnessesR9.target_quotient_heq
+#check @Feit.SpecialLinearConjugateLangContextWitnessesR9.source_orbit_heq
+#check @Feit.SpecialLinearConjugateLangContextWitnessesR9.target_orbit_heq
+#check @Feit.SpecialLinearConjugateLangContextWitnessesR9.quotient_iso_heq
+#check @Feit.SpecialLinearConjugateLangContextWitnessesR9.orbit_iso_heq

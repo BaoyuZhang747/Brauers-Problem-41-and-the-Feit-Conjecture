@@ -1,0 +1,10 @@
+import Feit.SourceChosenLeviLinearUpperValueR11
+
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms true
+set_option pp.universes true
+noncomputable section
+#check @Feit.SourceChosenLeviLinearUpperValueR11.raw_upper_value
+#check @Feit.SourceChosenLeviLinearUpperValueR11.overFiniteLimits
+#check @Feit.SourceChosenLeviLinearUpperValueR11.groupFiniteLimits
+#check @Feit.SourceChosenLeviLinearUpperValueR11.torusFintype

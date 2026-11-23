@@ -1,0 +1,7 @@
+import Feit.AxiomGate
+import Feit.SpecialLinearConjugateLangTransportInferredR9
+
+noncomputable section
+
+feit_assert_module_axioms Feit.SpecialLinearConjugateLangTransportInferredR9
+feit_report_type Feit.SpecialLinearConjugateLangTransportInferredR9.comparison

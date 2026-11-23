@@ -1,0 +1,10 @@
+import Feit.CyclicCentreInnerMatchedPairR12
+
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms true
+set_option pp.universes true
+noncomputable section
+#check @Feit.CyclicCentreInnerMatchedPairR12.carrier_proper
+#check @Feit.CyclicCentreInnerMatchedPairR12.exists_compatible_primitive
+#check @Feit.CyclicCentreInnerMatchedPairR12.compatible_valueField
+#check @Feit.CyclicCentreInnerMatchedPairR12.exists_realization

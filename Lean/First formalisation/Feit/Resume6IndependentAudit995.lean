@@ -1,0 +1,9 @@
+import Feit.AxiomGate
+import Feit.TypeASubgroupIntersectionEquivR10
+
+noncomputable section
+
+feit_assert_module_axioms Feit.TypeASubgroupIntersectionEquivR10
+feit_assert_no_direct_conclusion_hypothesis Feit.TypeASubgroupIntersectionEquivR10.intersectionEquiv_value
+feit_report_type Feit.TypeASubgroupIntersectionEquivR10.intersectionEquiv_value
+feit_report_type Feit.TypeASubgroupIntersectionEquivR10.intersectionEquiv

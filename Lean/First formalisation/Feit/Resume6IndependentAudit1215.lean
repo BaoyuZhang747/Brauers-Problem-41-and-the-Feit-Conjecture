@@ -1,0 +1,10 @@
+import Feit.AxiomGate
+import Feit.CoefficientBasisTraceR13
+
+noncomputable section
+
+feit_assert_module_axioms Feit.CoefficientBasisTraceR13
+feit_assert_no_direct_conclusion_hypothesis Feit.CoefficientBasisTraceR13.matrix_trace
+feit_report_type Feit.CoefficientBasisTraceR13.matrix_trace
+feit_assert_no_direct_conclusion_hypothesis Feit.CoefficientBasisTraceR13.unit_trace
+feit_report_type Feit.CoefficientBasisTraceR13.unit_trace

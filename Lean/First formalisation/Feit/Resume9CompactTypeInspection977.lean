@@ -1,0 +1,15 @@
+import Feit.SourceChosenLeviSkewUnitaryResultTypeR10
+import Feit.SourceChosenLeviSkewUnitaryNamedR10
+
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms true
+set_option pp.universes true
+noncomputable section
+#check @Feit.SourceChosenLeviSkewUnitaryNamedR10.chosen_fixed_group_named
+#check @Feit.SourceChosenLeviSkewUnitaryResultTypeR10.overFiniteLimits
+#check @Feit.SourceChosenLeviSkewUnitaryResultTypeR10.groupFiniteLimits
+#check @Feit.SourceChosenLeviSkewUnitaryResultTypeR10.torusFintype
+#check @Feit.SourceChosenLeviSkewUnitaryResultTypeR10.Conclusion
+#check @Feit.SourceChosenLeviSkewUnitaryNamedR10.overFiniteLimits
+#check @Feit.SourceChosenLeviSkewUnitaryNamedR10.groupFiniteLimits
+#check @Feit.SourceChosenLeviSkewUnitaryNamedR10.torusFintype

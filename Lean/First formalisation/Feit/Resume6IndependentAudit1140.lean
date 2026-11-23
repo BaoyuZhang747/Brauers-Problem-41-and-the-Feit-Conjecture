@@ -1,0 +1,8 @@
+import Feit.AxiomGate
+import Feit.GroupSchemeLeviFixedNormalizationR12
+
+noncomputable section
+
+feit_assert_module_axioms Feit.GroupSchemeLeviFixedNormalizationR12
+feit_assert_no_direct_conclusion_hypothesis Feit.GroupSchemeLeviFixedNormalizationR12.exists_fixed_normalization
+feit_report_type Feit.GroupSchemeLeviFixedNormalizationR12.exists_fixed_normalization

@@ -1,0 +1,8 @@
+import Feit.AxiomGate
+import Feit.FiniteModelSteinbergPowerR11
+
+noncomputable section
+
+feit_assert_module_axioms Feit.FiniteModelSteinbergPowerR11
+feit_assert_no_direct_conclusion_hypothesis Feit.FiniteModelSteinbergPowerR11.domain_power
+feit_report_type Feit.FiniteModelSteinbergPowerR11.domain_power

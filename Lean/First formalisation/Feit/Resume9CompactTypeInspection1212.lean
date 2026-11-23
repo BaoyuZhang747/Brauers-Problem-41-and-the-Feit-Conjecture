@@ -1,0 +1,17 @@
+import Feit.SupplementProjectiveExtensionR13
+
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms true
+set_option pp.universes true
+noncomputable section
+#check @Feit.SupplementProjectiveExtensionR13.decomposition_independent
+#check @Feit.SupplementProjectiveExtensionR13.extend_intertwines
+#check @Feit.SupplementProjectiveExtensionR13.extend_mul
+#check @Feit.SupplementProjectiveExtensionR13.extend_mul_normal
+#check @Feit.SupplementProjectiveExtensionR13.extend_normal
+#check @Feit.SupplementProjectiveExtensionR13.extend_normal_mul
+#check @Feit.SupplementProjectiveExtensionR13.extend_normal_supplement
+#check @Feit.SupplementProjectiveExtensionR13.extend_one
+#check @Feit.SupplementProjectiveExtensionR13.extend_supplement
+#check @Feit.SupplementProjectiveExtensionR13.supplement_normal_mul
+#check @Feit.SupplementProjectiveExtensionR13.extend

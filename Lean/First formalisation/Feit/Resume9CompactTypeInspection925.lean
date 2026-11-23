@@ -1,0 +1,14 @@
+import Feit.TypeAOldToralCharacterInjectivityR9
+import Feit.TypeAOldToralDualityR9
+
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms true
+set_option pp.universes true
+noncomputable section
+#check @Feit.TypeAOldToralCharacterInjectivityR9.class_eq_of_complexCharacter_eq
+#check @Feit.TypeAOldToralCharacterInjectivityR9.dualCharacter_injective
+#check @Feit.TypeAOldToralCharacterInjectivityR9.dualCharacter_bijective
+#check @Feit.TypeAOldToralDualityR9.dualCharacter_mul
+#check @Feit.TypeAOldToralCharacterInjectivityR9.characterEquiv
+#check @Feit.TypeAOldToralDualityR9.dualCharacterHom
+#check @Feit.TypeAOldToralDualityR9.dualCharacterEquiv

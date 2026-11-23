@@ -1,0 +1,12 @@
+import Feit.GeneralLinearDiagonalClosedImmersionR12
+
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms true
+set_option pp.universes true
+noncomputable section
+#check @Feit.GeneralLinearDiagonalClosedImmersionR12.coordinate_mem_range
+#check @Feit.GeneralLinearDiagonalClosedImmersionR12.inverseCoordinate_mem_range
+#check @Feit.GeneralLinearDiagonalClosedImmersionR12.coordinate_integer_mem_range
+#check @Feit.GeneralLinearDiagonalClosedImmersionR12.monomial_mem_range
+#check @Feit.GeneralLinearDiagonalClosedImmersionR12.diagonalPullback_surjective
+#check @Feit.GeneralLinearDiagonalClosedImmersionR12.diagonalEmbedding_isClosedImmersion

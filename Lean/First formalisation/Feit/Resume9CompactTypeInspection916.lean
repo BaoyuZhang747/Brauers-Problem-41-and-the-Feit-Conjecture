@@ -1,0 +1,23 @@
+import Feit.SourceMixedExplicitNormalActionR10
+
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms true
+set_option pp.universes true
+noncomputable section
+#check @Feit.SourceMixedExplicitNormalActionR10.Linear.fullAction_diagonal
+#check @Feit.SourceMixedExplicitNormalActionR10.Linear.fullAction_original_normal
+#check @Feit.SourceMixedExplicitNormalActionR10.Linear.eulerTrace_original_normal
+#check @Feit.SourceMixedExplicitNormalActionR10.Linear.original_finite_common_cover
+#check @Feit.SourceMixedExplicitNormalActionR10.Unitary.fullAction_diagonal
+#check @Feit.SourceMixedExplicitNormalActionR10.Unitary.fullAction_original_normal
+#check @Feit.SourceMixedExplicitNormalActionR10.Unitary.eulerTrace_original_normal
+#check @Feit.SourceMixedExplicitNormalActionR10.Unitary.original_finite_common_cover
+#check @Feit.SourceMixedExplicitNormalActionR10.Linear.overFiniteLimits
+#check @Feit.SourceMixedExplicitNormalActionR10.Linear.groupFiniteLimits
+#check @Feit.SourceMixedExplicitNormalActionR10.Linear.torusFintype
+#check @Feit.SourceMixedExplicitNormalActionR10.Linear.specialNormal
+#check @Feit.SourceMixedExplicitNormalActionR10.Unitary.overFiniteLimits
+#check @Feit.SourceMixedExplicitNormalActionR10.Unitary.groupFiniteLimits
+#check @Feit.SourceMixedExplicitNormalActionR10.Unitary.torusFintype
+#check @Feit.SourceMixedExplicitNormalActionR10.Unitary.finiteSpecial
+#check @Feit.SourceMixedExplicitNormalActionR10.Unitary.specialNormal

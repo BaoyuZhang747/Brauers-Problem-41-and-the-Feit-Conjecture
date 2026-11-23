@@ -1,0 +1,10 @@
+import Feit.AxiomGate
+import Feit.TypeAOldPrimeWordR10
+
+noncomputable section
+
+feit_assert_module_axioms Feit.TypeAOldPrimeWordR10
+feit_assert_no_direct_conclusion_hypothesis Feit.TypeAOldPrimeWordR10.matrixWord_eq
+feit_report_type Feit.TypeAOldPrimeWordR10.matrixWord_eq
+feit_assert_no_direct_conclusion_hypothesis Feit.TypeAOldPrimeWordR10.diagonalFrobenius_eq
+feit_report_type Feit.TypeAOldPrimeWordR10.diagonalFrobenius_eq

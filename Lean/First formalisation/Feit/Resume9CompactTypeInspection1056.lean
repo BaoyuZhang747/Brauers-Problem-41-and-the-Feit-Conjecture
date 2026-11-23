@@ -1,0 +1,11 @@
+import Feit.VirtualMultiplicityTargetTwistR11
+
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms true
+set_option pp.universes true
+noncomputable section
+#check @Feit.VirtualMultiplicityTargetTwistR11.normal_scalar
+#check @Feit.VirtualMultiplicityTargetTwistR11.spaceEquiv_intertwines
+#check @Feit.VirtualMultiplicityTargetTwistR11.character_targetTwist
+#check @Feit.VirtualMultiplicityTargetTwistR11.spaceEquiv
+#check @Feit.VirtualMultiplicityTargetTwistR11.representationEquiv

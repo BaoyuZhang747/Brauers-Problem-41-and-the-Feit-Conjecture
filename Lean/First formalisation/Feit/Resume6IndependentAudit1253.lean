@@ -1,0 +1,10 @@
+import Feit.AxiomGate
+import Feit.TypeA4UniversalAnnihilatorR14
+
+noncomputable section
+
+feit_assert_module_axioms Feit.TypeA4UniversalAnnihilatorR14
+feit_assert_no_direct_conclusion_hypothesis Feit.TypeA4UniversalAnnihilatorR14.universal_eq_zero
+feit_report_type Feit.TypeA4UniversalAnnihilatorR14.universal_eq_zero
+feit_assert_no_direct_conclusion_hypothesis Feit.TypeA4UniversalAnnihilatorR14.rational_eq_zero
+feit_report_type Feit.TypeA4UniversalAnnihilatorR14.rational_eq_zero

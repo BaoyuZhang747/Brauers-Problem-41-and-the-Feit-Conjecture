@@ -1,0 +1,16 @@
+import Feit.InvariantLowerCoefficientOperatorsR13
+
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms true
+set_option pp.universes true
+noncomputable section
+#check @Feit.InvariantLowerCoefficientOperatorsR13.operator_matrix
+#check @Feit.InvariantLowerCoefficientOperatorsR13.matrix_action
+#check @Feit.InvariantLowerCoefficientOperatorsR13.operator_one
+#check @Feit.InvariantLowerCoefficientOperatorsR13.operator_normal
+#check @Feit.InvariantLowerCoefficientOperatorsR13.operator_mul
+#check @Feit.InvariantLowerCoefficientOperatorsR13.operator_covariance
+#check @Feit.InvariantLowerCoefficientOperatorsR13.operatorEquiv_apply
+#check @Feit.InvariantLowerCoefficientOperatorsR13.operatorEquiv_covariance
+#check @Feit.InvariantLowerCoefficientOperatorsR13.operator
+#check @Feit.InvariantLowerCoefficientOperatorsR13.operatorEquiv

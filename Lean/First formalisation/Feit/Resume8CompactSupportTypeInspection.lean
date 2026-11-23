@@ -1,0 +1,28 @@
+import Feit.ClassicalCompactSupportInterfaceR8
+
+set_option pp.maxSteps 1000000
+set_option pp.universes true
+noncomputable section
+#check @Feit.ClassicalCompactSupportInterfaceR8.Geometry
+#check @Feit.ClassicalCompactSupportInterfaceR8.Geometry.obj
+#check @Feit.ClassicalCompactSupportInterfaceR8.Geometry.locallyOfFiniteType
+#check @Feit.ClassicalCompactSupportInterfaceR8.Geometry.quasiCompact
+#check @Feit.ClassicalCompactSupportInterfaceR8.Geometry.closedDiagonal
+#check @Feit.ClassicalCompactSupportInterfaceR8.CoefficientPrime
+#check @Feit.ClassicalCompactSupportInterfaceR8.PublishedCompactSupport
+#check @Feit.ClassicalCompactSupportInterfaceR8.PublishedCompactSupport.dimension
+#check @Feit.ClassicalCompactSupportInterfaceR8.PublishedCompactSupport.lastDegree
+#check @Feit.ClassicalCompactSupportInterfaceR8.PublishedCompactSupport.automorphismRepresentation
+#check @Feit.ClassicalCompactSupportInterfaceR8.representation
+#check @Feit.ClassicalCompactSupportInterfaceR8.eulerTrace
+#check @Feit.ClassicalCompactSupportInterfaceR8.SupportInput
+#check @Feit.ClassicalCompactSupportInterfaceR8.IsomorphismTransportInput
+#check @Feit.ClassicalCompactSupportInterfaceR8.IntegerTraceInput
+#check @Feit.ClassicalCompactSupportInterfaceR8.CoefficientIndependenceInput
+#print Feit.ClassicalCompactSupportInterfaceR8.CoefficientPrime
+#print Feit.ClassicalCompactSupportInterfaceR8.representation
+#print Feit.ClassicalCompactSupportInterfaceR8.eulerTrace
+#print Feit.ClassicalCompactSupportInterfaceR8.SupportInput
+#print Feit.ClassicalCompactSupportInterfaceR8.IsomorphismTransportInput
+#print Feit.ClassicalCompactSupportInterfaceR8.IntegerTraceInput
+#print Feit.ClassicalCompactSupportInterfaceR8.CoefficientIndependenceInput

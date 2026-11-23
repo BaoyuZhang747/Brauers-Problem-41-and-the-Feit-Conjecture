@@ -1,0 +1,8 @@
+import Feit.AxiomGate
+import Feit.GroupSchemeLeviRationalCorrectionR12
+
+noncomputable section
+
+feit_assert_module_axioms Feit.GroupSchemeLeviRationalCorrectionR12
+feit_assert_no_direct_conclusion_hypothesis Feit.GroupSchemeLeviRationalCorrectionR12.exists_same_levi_correction
+feit_report_type Feit.GroupSchemeLeviRationalCorrectionR12.exists_same_levi_correction

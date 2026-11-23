@@ -1,0 +1,8 @@
+import Feit.AxiomGate
+import Feit.SourceUniformScalarChoiceR6
+
+noncomputable section
+
+feit_assert_module_axioms Feit.SourceUniformScalarChoiceR6
+feit_assert_no_direct_conclusion_hypothesis Feit.SourceUniformScalarChoiceR6.exists_gcd_scalar
+feit_report_type Feit.SourceUniformScalarChoiceR6.exists_gcd_scalar

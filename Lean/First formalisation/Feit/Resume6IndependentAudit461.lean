@@ -1,0 +1,134 @@
+import Feit.AxiomGate
+import Feit.ClassicalBlockRationalDLInterfaceR7
+
+noncomputable section
+
+feit_assert_module_axioms Feit.ClassicalBlockRationalDLInterfaceR7
+feit_report_type Feit.ClassicalBlockRationalDLInterfaceR7.MatrixGL
+feit_report_type Feit.ClassicalBlockRationalDLInterfaceR7.PGL
+feit_report_type Feit.ClassicalBlockRationalDLInterfaceR7.matrixFrobenius
+feit_report_type Feit.ClassicalBlockRationalDLInterfaceR7.primal
+feit_report_type Feit.ClassicalBlockRationalDLInterfaceR7.dual
+feit_report_type Feit.ClassicalBlockRationalDLInterfaceR7.primalLevi
+feit_report_type Feit.ClassicalBlockRationalDLInterfaceR7.dualLevi
+feit_report_type Feit.ClassicalBlockRationalDLInterfaceR7.rationalGroup
+feit_report_type Feit.ClassicalBlockRationalDLInterfaceR7.rationalDual
+feit_report_type Feit.ClassicalBlockRationalDLInterfaceR7.diagonalTorus
+feit_report_type Feit.ClassicalBlockRationalDLInterfaceR7.torusConjugate
+feit_report_type Feit.ClassicalBlockRationalDLInterfaceR7.diagonalFrobenius
+feit_report_type Feit.ClassicalBlockRationalDLInterfaceR7.torusPoints
+feit_report_type Feit.ClassicalBlockRationalDLInterfaceR7.dualTorusPoints
+feit_report_type Feit.ClassicalBlockRationalDLInterfaceR7.semisimple
+feit_report_type Feit.ClassicalBlockRationalDLInterfaceR7.fullCentralizerContained
+feit_report_type Feit.ClassicalBlockRationalDLInterfaceR7.fullAlgebraicCentralizerContained
+feit_report_type Feit.ClassicalBlockRationalDLInterfaceR7.series
+feit_report_type Feit.ClassicalBlockRationalDLInterfaceR7.sign
+feit_report_type Feit.ClassicalBlockRationalDLInterfaceR7.lowerToUpperDual
+feit_report_type Feit.ClassicalBlockRationalDLInterfaceR7.RationalSeriesPartitionInput
+feit_report_type Feit.ClassicalBlockRationalDLInterfaceR7.SignedSeriesBijectionInput
+feit_report_type Feit.ClassicalBlockRationalDLInterfaceR7.DLGaloisCommutationInput
+feit_report_type Feit.ClassicalBlockRationalDLInterfaceR7.algebraicallyNormalizes
+feit_report_type Feit.ClassicalBlockRationalDLInterfaceR7.OrdinarySeriesNormalizerInput
+feit_report_type Feit.ClassicalBlockRationalDLInterfaceR7.FrobeniusDatum
+feit_report_type Feit.ClassicalBlockRationalDLInterfaceR7.BlockDatum
+feit_report_type Feit.ClassicalBlockRationalDLInterfaceR7.TorusPair
+feit_report_type Feit.ClassicalBlockRationalDLInterfaceR7.PublishedSource
+feit_report_type Feit.ClassicalBlockRationalDLInterfaceR7.rationalGroup_finite
+feit_report_type Feit.ClassicalBlockRationalDLInterfaceR7.rationalDual_finite
+feit_report_type Feit.ClassicalBlockRationalDLInterfaceR7.FrobeniusDatum.n
+feit_report_type Feit.ClassicalBlockRationalDLInterfaceR7.FrobeniusDatum.positive
+feit_report_type Feit.ClassicalBlockRationalDLInterfaceR7.FrobeniusDatum.permutation
+feit_report_type Feit.ClassicalBlockRationalDLInterfaceR7.FrobeniusDatum.graph
+feit_report_type Feit.ClassicalBlockRationalDLInterfaceR7.FrobeniusDatum.projective
+feit_report_type Feit.ClassicalBlockRationalDLInterfaceR7.FrobeniusDatum.projective_square
+feit_report_type Feit.ClassicalBlockRationalDLInterfaceR7.BlockDatum.toFrobeniusDatum
+feit_report_type Feit.ClassicalBlockRationalDLInterfaceR7.BlockDatum.weight
+feit_report_type Feit.ClassicalBlockRationalDLInterfaceR7.BlockDatum.fibers
+feit_report_type Feit.ClassicalBlockRationalDLInterfaceR7.BlockDatum.finite_primal
+feit_report_type Feit.ClassicalBlockRationalDLInterfaceR7.BlockDatum.finite_dual
+feit_report_type Feit.ClassicalBlockRationalDLInterfaceR7.TorusPair.primalConjugator
+feit_report_type Feit.ClassicalBlockRationalDLInterfaceR7.TorusPair.dualConjugator
+feit_report_type Feit.ClassicalBlockRationalDLInterfaceR7.TorusPair.permutation
+feit_report_type Feit.ClassicalBlockRationalDLInterfaceR7.TorusPair.primal_equation
+feit_report_type Feit.ClassicalBlockRationalDLInterfaceR7.TorusPair.dual_equation
+feit_report_type Feit.ClassicalBlockRationalDLInterfaceR7.TorusPair.lower_primal
+feit_report_type Feit.ClassicalBlockRationalDLInterfaceR7.TorusPair.lower_dual
+feit_report_type Feit.ClassicalBlockRationalDLInterfaceR7.PublishedSource.dualCharacter
+feit_report_type Feit.ClassicalBlockRationalDLInterfaceR7.PublishedSource.toralColumn
+feit_report_type Feit.ClassicalBlockRationalDLInterfaceR7.PublishedSource.induction
+feit_report_type Feit.ClassicalBlockRationalDLInterfaceR7.PublishedSource.splitRank
+set_option pp.explicit true in
+set_option pp.universes true in
+#print Feit.ClassicalBlockRationalDLInterfaceR7.MatrixGL
+set_option pp.explicit true in
+set_option pp.universes true in
+#print Feit.ClassicalBlockRationalDLInterfaceR7.PGL
+set_option pp.explicit true in
+set_option pp.universes true in
+#print Feit.ClassicalBlockRationalDLInterfaceR7.matrixFrobenius
+set_option pp.explicit true in
+set_option pp.universes true in
+#print Feit.ClassicalBlockRationalDLInterfaceR7.primal
+set_option pp.explicit true in
+set_option pp.universes true in
+#print Feit.ClassicalBlockRationalDLInterfaceR7.dual
+set_option pp.explicit true in
+set_option pp.universes true in
+#print Feit.ClassicalBlockRationalDLInterfaceR7.primalLevi
+set_option pp.explicit true in
+set_option pp.universes true in
+#print Feit.ClassicalBlockRationalDLInterfaceR7.dualLevi
+set_option pp.explicit true in
+set_option pp.universes true in
+#print Feit.ClassicalBlockRationalDLInterfaceR7.rationalGroup
+set_option pp.explicit true in
+set_option pp.universes true in
+#print Feit.ClassicalBlockRationalDLInterfaceR7.rationalDual
+set_option pp.explicit true in
+set_option pp.universes true in
+#print Feit.ClassicalBlockRationalDLInterfaceR7.diagonalTorus
+set_option pp.explicit true in
+set_option pp.universes true in
+#print Feit.ClassicalBlockRationalDLInterfaceR7.torusConjugate
+set_option pp.explicit true in
+set_option pp.universes true in
+#print Feit.ClassicalBlockRationalDLInterfaceR7.diagonalFrobenius
+set_option pp.explicit true in
+set_option pp.universes true in
+#print Feit.ClassicalBlockRationalDLInterfaceR7.torusPoints
+set_option pp.explicit true in
+set_option pp.universes true in
+#print Feit.ClassicalBlockRationalDLInterfaceR7.dualTorusPoints
+set_option pp.explicit true in
+set_option pp.universes true in
+#print Feit.ClassicalBlockRationalDLInterfaceR7.semisimple
+set_option pp.explicit true in
+set_option pp.universes true in
+#print Feit.ClassicalBlockRationalDLInterfaceR7.fullCentralizerContained
+set_option pp.explicit true in
+set_option pp.universes true in
+#print Feit.ClassicalBlockRationalDLInterfaceR7.fullAlgebraicCentralizerContained
+set_option pp.explicit true in
+set_option pp.universes true in
+#print Feit.ClassicalBlockRationalDLInterfaceR7.series
+set_option pp.explicit true in
+set_option pp.universes true in
+#print Feit.ClassicalBlockRationalDLInterfaceR7.sign
+set_option pp.explicit true in
+set_option pp.universes true in
+#print Feit.ClassicalBlockRationalDLInterfaceR7.lowerToUpperDual
+set_option pp.explicit true in
+set_option pp.universes true in
+#print Feit.ClassicalBlockRationalDLInterfaceR7.RationalSeriesPartitionInput
+set_option pp.explicit true in
+set_option pp.universes true in
+#print Feit.ClassicalBlockRationalDLInterfaceR7.SignedSeriesBijectionInput
+set_option pp.explicit true in
+set_option pp.universes true in
+#print Feit.ClassicalBlockRationalDLInterfaceR7.DLGaloisCommutationInput
+set_option pp.explicit true in
+set_option pp.universes true in
+#print Feit.ClassicalBlockRationalDLInterfaceR7.algebraicallyNormalizes
+set_option pp.explicit true in
+set_option pp.universes true in
+#print Feit.ClassicalBlockRationalDLInterfaceR7.OrdinarySeriesNormalizerInput

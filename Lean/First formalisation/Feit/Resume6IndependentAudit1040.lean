@@ -1,0 +1,8 @@
+import Feit.AxiomGate
+import Feit.FiniteWeylPowersCongruenceR11
+
+noncomputable section
+
+feit_assert_module_axioms Feit.FiniteWeylPowersCongruenceR11
+feit_assert_no_direct_conclusion_hypothesis Feit.FiniteWeylPowersCongruenceR11.finite_weyl_powers
+feit_report_type Feit.FiniteWeylPowersCongruenceR11.finite_weyl_powers

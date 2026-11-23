@@ -1,0 +1,11 @@
+import Feit.AxiomGate
+import Feit.GroupSchemePointEndPowerR11
+
+noncomputable section
+
+feit_assert_module_axioms Feit.GroupSchemePointEndPowerR11
+feit_assert_no_direct_conclusion_hypothesis Feit.GroupSchemePointEndPowerR11.pointEnd_power
+feit_report_type Feit.GroupSchemePointEndPowerR11.pointEnd_power
+feit_assert_no_direct_conclusion_hypothesis Feit.GroupSchemePointEndPowerR11.iterate_apply
+feit_report_type Feit.GroupSchemePointEndPowerR11.iterate_apply
+feit_report_type Feit.GroupSchemePointEndPowerR11.pointEndHom

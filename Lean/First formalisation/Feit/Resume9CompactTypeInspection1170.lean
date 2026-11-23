@@ -1,0 +1,9 @@
+import Feit.ScalarCommutantDimensionR12
+
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms true
+set_option pp.universes true
+noncomputable section
+#check @Feit.ScalarCommutantDimensionR12.scalar_linearMap_of_finrank_one
+#check @Feit.ScalarCommutantDimensionR12.scalar_unit_of_finrank_one
+#check @Feit.ScalarCommutantDimensionR12.finrank_self_intertwiner

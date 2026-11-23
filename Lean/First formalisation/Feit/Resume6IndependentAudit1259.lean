@@ -1,0 +1,8 @@
+import Feit.AxiomGate
+import Feit.TypeA4PrimeComponentR13
+
+noncomputable section
+
+feit_assert_module_axioms Feit.TypeA4PrimeComponentR13
+feit_assert_no_direct_conclusion_hypothesis Feit.TypeA4PrimeComponentR13.exists_component_exponent
+feit_report_type Feit.TypeA4PrimeComponentR13.exists_component_exponent

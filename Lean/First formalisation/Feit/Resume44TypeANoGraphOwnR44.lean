@@ -1,0 +1,28 @@
+import Feit.AxiomGate
+import Feit.TypeAUnitaryNoGraphMatchedR44
+
+set_option Elab.async false
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms false
+
+/-! One bounded audit of the five NEW Type-A no-graph modules only.
+The selected-data records and exact generic alias receive no independent
+mathematical credit. Earlier R43 and retained parents are not re-audited.
+Direct-premise controls are syntactic checks, not a source-applicability proof;
+printed theorem types may elide deep terms. Original concrete source dictionaries
+and finite-model application obligations remain separately recorded. -/
+
+feit_assert_module_axioms Feit.TypeALinearNoGraphSelectedGeometryR44
+feit_assert_module_axioms Feit.TypeALinearNoGraphMatchedR44
+feit_assert_module_axioms Feit.TypeAOriginalContractionReuseR44
+feit_assert_module_axioms Feit.TypeAUnitaryNoGraphSelectedGeometryR44
+feit_assert_module_axioms Feit.TypeAUnitaryNoGraphMatchedR44
+
+feit_assert_no_direct_conclusion_hypothesis Feit.TypeALinearNoGraphSelectedGeometryR44.selected_right_order
+feit_assert_no_direct_conclusion_hypothesis Feit.TypeALinearNoGraphMatchedR44.exists_original_matched
+feit_assert_no_direct_conclusion_hypothesis Feit.TypeAOriginalContractionReuseR44.matched_from_original_contraction
+feit_assert_no_direct_conclusion_hypothesis Feit.TypeAUnitaryNoGraphSelectedGeometryR44.selected_right_order
+feit_assert_no_direct_conclusion_hypothesis Feit.TypeAUnitaryNoGraphMatchedR44.exists_original_matched
+
+feit_report_type Feit.TypeALinearNoGraphMatchedR44.exists_original_matched
+feit_report_type Feit.TypeAUnitaryNoGraphMatchedR44.exists_original_matched

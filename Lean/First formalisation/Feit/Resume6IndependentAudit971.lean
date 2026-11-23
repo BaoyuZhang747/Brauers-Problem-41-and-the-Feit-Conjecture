@@ -1,0 +1,10 @@
+import Feit.AxiomGate
+import Feit.TypeAOrderedExponentTelescopeR10
+
+noncomputable section
+
+feit_assert_module_axioms Feit.TypeAOrderedExponentTelescopeR10
+feit_assert_no_direct_conclusion_hypothesis Feit.TypeAOrderedExponentTelescopeR10.prefix_relation
+feit_report_type Feit.TypeAOrderedExponentTelescopeR10.prefix_relation
+feit_assert_no_direct_conclusion_hypothesis Feit.TypeAOrderedExponentTelescopeR10.terminal
+feit_report_type Feit.TypeAOrderedExponentTelescopeR10.terminal

@@ -1,0 +1,11 @@
+import Feit.TypeAConjugateDiagonalSLR12
+
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms true
+set_option pp.universes true
+noncomputable section
+#check @Feit.TypeAConjugateDiagonalSLR12.conjugatedDiagonal_hom
+#check @Feit.TypeAConjugateDiagonalSLR12.conjugatedDiagonal_isClosedImmersion
+#check @Feit.TypeAConjugateDiagonalSLR12.diagonalScheme_point
+#check @Feit.TypeAConjugateDiagonalSLR12.conjugatedDiagonal_point_toGL
+#check @Feit.TypeAConjugateDiagonalSLR12.conjugatedDiagonal

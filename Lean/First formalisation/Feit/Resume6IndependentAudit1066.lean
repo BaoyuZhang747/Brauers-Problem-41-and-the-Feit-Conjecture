@@ -1,0 +1,8 @@
+import Feit.AxiomGate
+import Feit.TypeAOldTorusFractionDataR11
+
+noncomputable section
+
+feit_assert_module_axioms Feit.TypeAOldTorusFractionDataR11
+feit_assert_no_direct_conclusion_hypothesis Feit.TypeAOldTorusFractionDataR11.exists_representative
+feit_report_type Feit.TypeAOldTorusFractionDataR11.exists_representative

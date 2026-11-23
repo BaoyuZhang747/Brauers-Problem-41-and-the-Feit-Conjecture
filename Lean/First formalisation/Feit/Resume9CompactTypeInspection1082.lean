@@ -1,0 +1,20 @@
+import Feit.SourceSelectedLinearOriginalWitnessR11
+
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms true
+set_option pp.universes true
+noncomputable section
+#check @Feit.SourceSelectedLinearOriginalWitnessR11.Linear.selected_return
+#check @Feit.SourceSelectedLinearOriginalWitnessR11.Linear.positive_step
+#check @Feit.SourceSelectedLinearOriginalWitnessR11.Linear.selection_properties
+#check @Feit.SourceSelectedLinearOriginalWitnessR11.Linear.frame_zero
+#check @Feit.SourceSelectedLinearOriginalWitnessR11.Linear.mapped_coordinate
+#check @Feit.SourceSelectedLinearOriginalWitnessR11.Linear.internal_matrix
+#check @Feit.SourceSelectedLinearOriginalWitnessR11.Linear.wrap_matrix
+#check @Feit.SourceSelectedLinearOriginalWitnessR11.Linear.frames
+#check @Feit.SourceSelectedLinearOriginalWitnessR11.Linear.matrices
+#check @Feit.SourceSelectedLinearOriginalWitnessR11.Linear.factorPermutation
+#check @Feit.SourceSelectedLinearOriginalWitnessR11.Linear.cycleLength
+#check @Feit.SourceSelectedLinearOriginalWitnessR11.Linear.pairedDatum
+#check @Feit.SourceSelectedLinearOriginalWitnessR11.Linear.originalEquiv
+#check @Feit.SourceSelectedLinearOriginalWitnessR11.Linear.torusFintype

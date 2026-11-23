@@ -1,0 +1,9 @@
+import Feit.TrialityUnipotentOddCoordinatesR33
+set_option Elab.async false
+set_option pp.all true
+#print Feit.TrialityUnipotentOddCoordinatesR33.realPart
+#print axioms Feit.TrialityUnipotentOddCoordinatesR33.realPart
+#check Feit.TrialityUnipotentOddCoordinatesR33.realPart
+#print Feit.TrialityUnipotentOddCoordinatesR33.imagPart
+#print axioms Feit.TrialityUnipotentOddCoordinatesR33.imagPart
+#check Feit.TrialityUnipotentOddCoordinatesR33.imagPart

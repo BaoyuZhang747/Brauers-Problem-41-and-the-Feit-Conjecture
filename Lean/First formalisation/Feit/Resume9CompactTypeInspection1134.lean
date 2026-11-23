@@ -1,0 +1,7 @@
+import Feit.GroupSchemeLeviRationalCorrectionR12
+
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms true
+set_option pp.universes true
+noncomputable section
+#check @Feit.GroupSchemeLeviRationalCorrectionR12.exists_same_levi_correction

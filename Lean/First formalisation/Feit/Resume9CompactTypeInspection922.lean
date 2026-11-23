@@ -1,0 +1,21 @@
+import Feit.SourceMixedVaryingCompactSupportR9
+
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms true
+set_option pp.universes true
+noncomputable section
+#check @Feit.SourceMixedVaryingCompactSupportR9.Linear.eulerTrace_reduction
+#check @Feit.SourceMixedVaryingCompactSupportR9.Linear.contract_reduction
+#check @Feit.SourceMixedVaryingCompactSupportR9.Unitary.eulerTrace_reduction
+#check @Feit.SourceMixedVaryingCompactSupportR9.Unitary.contract_reduction
+#check @Feit.SourceMixedVaryingCompactSupportR9.Linear.torusFintype
+#check @Feit.SourceMixedVaryingCompactSupportR9.Linear.overFiniteLimits
+#check @Feit.SourceMixedVaryingCompactSupportR9.Linear.groupFiniteLimits
+#check @Feit.SourceMixedVaryingCompactSupportR9.Linear.varyingGeometry
+#check @Feit.SourceMixedVaryingCompactSupportR9.Linear.originalGeometry
+#check @Feit.SourceMixedVaryingCompactSupportR9.Unitary.torusFintype
+#check @Feit.SourceMixedVaryingCompactSupportR9.Unitary.finiteSpecial
+#check @Feit.SourceMixedVaryingCompactSupportR9.Unitary.overFiniteLimits
+#check @Feit.SourceMixedVaryingCompactSupportR9.Unitary.groupFiniteLimits
+#check @Feit.SourceMixedVaryingCompactSupportR9.Unitary.varyingGeometry
+#check @Feit.SourceMixedVaryingCompactSupportR9.Unitary.originalGeometry

@@ -1,0 +1,10 @@
+import Feit.AxiomGate
+import Feit.TwoAlphabetPatternFilterR6
+
+noncomputable section
+
+feit_assert_module_axioms Feit.TwoAlphabetPatternFilterR6
+feit_assert_no_direct_conclusion_hypothesis Feit.TwoAlphabetPatternFilterR6.target_total
+feit_report_type Feit.TwoAlphabetPatternFilterR6.target_total
+feit_assert_no_direct_conclusion_hypothesis Feit.TwoAlphabetPatternFilterR6.pattern_eq_iff
+feit_report_type Feit.TwoAlphabetPatternFilterR6.pattern_eq_iff

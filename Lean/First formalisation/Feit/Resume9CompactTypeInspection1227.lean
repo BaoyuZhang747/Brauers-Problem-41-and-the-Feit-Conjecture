@@ -1,0 +1,10 @@
+import Feit.CoinducedCoefficientGlueComparisonR13
+
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms true
+set_option pp.universes true
+noncomputable section
+#check @Feit.CoinducedCoefficientGlueComparisonR13.embed_smul
+#check @Feit.CoinducedCoefficientGlueComparisonR13.raw_upper_embed
+#check @Feit.CoinducedCoefficientGlueComparisonR13.upper_embed
+#check @Feit.CoinducedCoefficientGlueComparisonR13.subgroupFintype

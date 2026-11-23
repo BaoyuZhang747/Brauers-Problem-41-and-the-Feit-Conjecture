@@ -1,0 +1,10 @@
+import Feit.TypeAProjectiveRootCharacterR10
+
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms true
+set_option pp.universes true
+noncomputable section
+#check @Feit.TypeAProjectiveRootCharacterR10.diagonal_root_commute
+#check @Feit.TypeAProjectiveRootCharacterR10.diagonal_conjugates_root
+#check @Feit.TypeAProjectiveRootCharacterR10.projective_diagonal_conjugates_root
+#check @Feit.TypeAProjectiveRootCharacterR10.projective_root_character

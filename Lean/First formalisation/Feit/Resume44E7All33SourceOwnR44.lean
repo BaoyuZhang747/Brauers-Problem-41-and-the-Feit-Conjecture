@@ -1,0 +1,16 @@
+import Feit.AxiomGate
+import Feit.E7OrderThreeOriginalParentsR44
+
+set_option Elab.async false
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms false
+
+/-! Two NEW all33 source connections only. Prior geometry, rational-source
+modules and their completed audits are reused. Direct-premise controls are
+limited; printed declarations may elide deep terms. -/
+feit_assert_module_axioms Feit.E7OrderThreeOriginalJordanR44
+feit_assert_module_axioms Feit.E7OrderThreeOriginalParentsR44
+feit_assert_no_direct_conclusion_hypothesis Feit.E7OrderThreeOriginalJordanR44.original_series_fields
+feit_assert_no_direct_conclusion_hypothesis Feit.E7OrderThreeOriginalParentsR44.original_all33_parents
+feit_report_type Feit.E7OrderThreeOriginalJordanR44.original_series_fields
+feit_report_type Feit.E7OrderThreeOriginalParentsR44.original_all33_parents

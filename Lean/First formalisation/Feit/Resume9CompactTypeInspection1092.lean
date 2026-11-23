@@ -1,0 +1,15 @@
+import Feit.CentralInflationCharactersR11
+
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms true
+set_option pp.universes true
+noncomputable section
+#check @Feit.CentralInflationCharactersR11.inflatedCharacter_apply
+#check @Feit.CentralInflationCharactersR11.inflatedCharacter_field
+#check @Feit.CentralInflationCharactersR11.intersectionCharacter_apply
+#check @Feit.CentralInflationCharactersR11.intersectionCharacter_field
+#check @Feit.CentralInflationCharactersR11.normal_character_apply
+#check @Feit.CentralInflationCharactersR11.upperRestriction
+#check @Feit.CentralInflationCharactersR11.lowerRestriction
+#check @Feit.CentralInflationCharactersR11.inflatedCharacter
+#check @Feit.CentralInflationCharactersR11.intersectionCharacter

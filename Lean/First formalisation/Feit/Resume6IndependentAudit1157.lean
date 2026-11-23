@@ -1,0 +1,8 @@
+import Feit.AxiomGate
+import Feit.VirtualMultiplicityFieldModelR12
+
+noncomputable section
+
+feit_assert_module_axioms Feit.VirtualMultiplicityFieldModelR12
+feit_assert_no_direct_conclusion_hypothesis Feit.VirtualMultiplicityFieldModelR12.exists_model
+feit_report_type Feit.VirtualMultiplicityFieldModelR12.exists_model

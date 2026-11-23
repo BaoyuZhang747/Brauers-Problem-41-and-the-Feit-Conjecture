@@ -1,0 +1,11 @@
+import Feit.TypeAOldTorusFixedMembershipR10
+
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms true
+set_option pp.universes true
+noncomputable section
+#check @Feit.TypeAOldTorusFixedMembershipR10.frame_torus_mem
+#check @Feit.TypeAOldTorusFixedMembershipR10.right_coordinate_torus_mem
+#check @Feit.TypeAOldTorusFixedMembershipR10.right_all_torus_mem
+#check @Feit.TypeAOldTorusFixedMembershipR10.left_coordinate_torus_mem
+#check @Feit.TypeAOldTorusFixedMembershipR10.left_all_torus_mem

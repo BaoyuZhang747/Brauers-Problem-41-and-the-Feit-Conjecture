@@ -1,0 +1,10 @@
+import Feit.AxiomGate
+import Feit.TwoHeckeComponentSupportR14
+
+noncomputable section
+
+feit_assert_module_axioms Feit.TwoHeckeComponentSupportR14
+feit_assert_no_direct_conclusion_hypothesis Feit.TwoHeckeComponentSupportR14.tensor_fixed
+feit_report_type Feit.TwoHeckeComponentSupportR14.tensor_fixed
+feit_assert_no_direct_conclusion_hypothesis Feit.TwoHeckeComponentSupportR14.interchange_fixed
+feit_report_type Feit.TwoHeckeComponentSupportR14.interchange_fixed

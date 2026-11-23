@@ -1,0 +1,11 @@
+import Feit.OriginalParabolicCoefficientUpperLawsR13
+
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms true
+set_option pp.universes true
+noncomputable section
+#check @Feit.OriginalParabolicCoefficientUpperLawsR13.upper_centralizer_scalar
+#check @Feit.OriginalParabolicCoefficientUpperLawsR13.upper_intertwines
+#check @Feit.OriginalParabolicCoefficientUpperLawsR13.upper_mul
+#check @Feit.OriginalParabolicCoefficientUpperLawsR13.upper_normal
+#check @Feit.OriginalParabolicCoefficientUpperLawsR13.subgroupFintype

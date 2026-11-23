@@ -1,0 +1,28 @@
+import Feit.AxiomGate
+import Feit.SourceMixedOriginalSignedPairingR8
+
+noncomputable section
+
+feit_assert_module_axioms Feit.SourceMixedOriginalSignedPairingR8
+run_cmd do
+  let declaration := Lean.mkPrivateNameCore `Feit.SourceMixedOriginalSignedPairingR8 `Feit.SourceMixedOriginalSignedPairingR8.pairing_transport
+  unless declaration.toString == "_private.Feit.SourceMixedOriginalSignedPairingR8.0.Feit.SourceMixedOriginalSignedPairingR8.pairing_transport" do
+    throwError "Exact private-name reconstruction mismatch"
+  unless (← Lean.getEnv).contains declaration do
+    throwError "Missing exact private declaration {declaration}"
+  let target := Lean.mkIdent declaration
+  Lean.Elab.Command.elabCommand (← `(feit_assert_no_direct_conclusion_hypothesis $target))
+  Lean.Elab.Command.elabCommand (← `(feit_report_type $target))
+feit_assert_no_direct_conclusion_hypothesis Feit.SourceMixedOriginalSignedPairingR8.Linear.original_normal_pairing_one
+feit_report_type Feit.SourceMixedOriginalSignedPairingR8.Linear.original_normal_pairing_one
+feit_assert_no_direct_conclusion_hypothesis Feit.SourceMixedOriginalSignedPairingR8.Unitary.original_normal_pairing_one
+feit_report_type Feit.SourceMixedOriginalSignedPairingR8.Unitary.original_normal_pairing_one
+feit_report_type Feit.SourceMixedOriginalSignedPairingR8.Linear.overFiniteLimits
+feit_report_type Feit.SourceMixedOriginalSignedPairingR8.Linear.groupFiniteLimits
+feit_report_type Feit.SourceMixedOriginalSignedPairingR8.Linear.torusFintype
+feit_report_type Feit.SourceMixedOriginalSignedPairingR8.Linear.specialNormal
+feit_report_type Feit.SourceMixedOriginalSignedPairingR8.Unitary.overFiniteLimits
+feit_report_type Feit.SourceMixedOriginalSignedPairingR8.Unitary.groupFiniteLimits
+feit_report_type Feit.SourceMixedOriginalSignedPairingR8.Unitary.torusFintype
+feit_report_type Feit.SourceMixedOriginalSignedPairingR8.Unitary.finiteSpecial
+feit_report_type Feit.SourceMixedOriginalSignedPairingR8.Unitary.specialNormal

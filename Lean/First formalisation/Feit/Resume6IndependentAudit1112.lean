@@ -1,0 +1,8 @@
+import Feit.AxiomGate
+import Feit.FiniteModelLangGeneralNormR11
+
+noncomputable section
+
+feit_assert_module_axioms Feit.FiniteModelLangGeneralNormR11
+feit_assert_no_direct_conclusion_hypothesis Feit.FiniteModelLangGeneralNormR11.norm_surjective_of_domain
+feit_report_type Feit.FiniteModelLangGeneralNormR11.norm_surjective_of_domain

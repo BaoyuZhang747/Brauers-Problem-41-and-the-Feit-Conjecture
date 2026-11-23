@@ -1,0 +1,10 @@
+import Feit.OrdinaryRestrictionPacketEnumerationR12
+
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms true
+set_option pp.universes true
+noncomputable section
+#check @Feit.OrdinaryRestrictionPacketEnumerationR12.pairing_restriction
+#check @Feit.OrdinaryRestrictionPacketEnumerationR12.liesAbove_iff
+#check @Feit.OrdinaryRestrictionPacketEnumerationR12.enumeration_val
+#check @Feit.OrdinaryRestrictionPacketEnumerationR12.enumeration

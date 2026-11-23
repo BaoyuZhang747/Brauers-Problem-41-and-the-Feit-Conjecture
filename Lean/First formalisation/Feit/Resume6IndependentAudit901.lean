@@ -1,0 +1,8 @@
+import Feit.AxiomGate
+import Feit.HomogeneousLangTwoProjectionResultR10
+
+noncomputable section
+
+feit_assert_module_axioms Feit.HomogeneousLangTwoProjectionResultR10
+feit_assert_no_direct_conclusion_hypothesis Feit.HomogeneousLangTwoProjectionResultR10.result_eq
+feit_report_type Feit.HomogeneousLangTwoProjectionResultR10.result_eq

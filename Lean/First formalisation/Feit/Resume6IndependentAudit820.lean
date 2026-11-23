@@ -1,0 +1,8 @@
+import Feit.AxiomGate
+import Feit.SkewLeviGeneratedCoverEndpointR9
+
+noncomputable section
+
+feit_assert_module_axioms Feit.SkewLeviGeneratedCoverEndpointR9
+feit_assert_no_direct_conclusion_hypothesis Feit.SkewLeviGeneratedCoverEndpointR9.exists_finite_central_cover
+feit_report_type Feit.SkewLeviGeneratedCoverEndpointR9.exists_finite_central_cover

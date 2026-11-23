@@ -1,0 +1,15 @@
+import Feit.TypeA4NormalizedComponentR14
+
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms true
+set_option pp.universes true
+noncomputable section
+#check @Feit.TypeA4NormalizedComponentR14.normalized_sq
+#check @Feit.TypeA4NormalizedComponentR14.normalized_mul_simple
+#check @Feit.TypeA4NormalizedComponentR14.normalized_conjugates_simple
+#check @Feit.TypeA4NormalizedComponentR14.normalized_fixed
+#check @Feit.TypeA4NormalizedComponentR14.normalizedUnit_sq
+#check @Feit.TypeA4NormalizedComponentR14.normalizedUnit_conjugates_simple
+#check @Feit.TypeA4NormalizedComponentR14.conjugates_of_generator_action
+#check @Feit.TypeA4NormalizedComponentR14.normalized
+#check @Feit.TypeA4NormalizedComponentR14.normalizedUnit

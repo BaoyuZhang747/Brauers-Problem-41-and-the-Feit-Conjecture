@@ -1,0 +1,10 @@
+import Feit.AxiomGate
+import Feit.ClassicalDLSignedEquivarianceR7
+
+noncomputable section
+
+feit_assert_module_axioms Feit.ClassicalDLSignedEquivarianceR7
+feit_assert_no_direct_conclusion_hypothesis Feit.ClassicalDLSignedEquivarianceR7.signed_transport
+feit_report_type Feit.ClassicalDLSignedEquivarianceR7.signed_transport
+feit_assert_no_direct_conclusion_hypothesis Feit.ClassicalDLSignedEquivarianceR7.fixed_iff
+feit_report_type Feit.ClassicalDLSignedEquivarianceR7.fixed_iff

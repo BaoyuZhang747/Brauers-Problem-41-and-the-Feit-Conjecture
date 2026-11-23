@@ -1,0 +1,8 @@
+import Feit.AxiomGate
+import Feit.TypeATorusExponentReturnR10
+
+noncomputable section
+
+feit_assert_module_axioms Feit.TypeATorusExponentReturnR10
+feit_assert_no_direct_conclusion_hypothesis Feit.TypeATorusExponentReturnR10.return_relation
+feit_report_type Feit.TypeATorusExponentReturnR10.return_relation

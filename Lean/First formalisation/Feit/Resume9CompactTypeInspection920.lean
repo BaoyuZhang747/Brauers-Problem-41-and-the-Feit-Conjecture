@@ -1,0 +1,9 @@
+import Feit.TypeAOriginalFramePolynomialSquareR10
+
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms true
+set_option pp.universes true
+noncomputable section
+#check @Feit.TypeAOriginalFramePolynomialSquareR10.frame_residual
+#check @Feit.TypeAOriginalFramePolynomialSquareR10.polynomial_frame_residual
+#check @Feit.TypeAOriginalFramePolynomialSquareR10.product_square

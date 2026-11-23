@@ -1,0 +1,9 @@
+import Feit.AxiomGate
+import Feit.SpecialLinearConjugateLangRawResultR9
+
+noncomputable section
+
+feit_assert_module_axioms Feit.SpecialLinearConjugateLangRawResultR9
+feit_assert_no_direct_conclusion_hypothesis Feit.SpecialLinearConjugateLangRawResultR9.comparison
+feit_report_type Feit.SpecialLinearConjugateLangRawResultR9.comparison
+feit_report_type Feit.SpecialLinearConjugateLangRawResultR9.RawResult

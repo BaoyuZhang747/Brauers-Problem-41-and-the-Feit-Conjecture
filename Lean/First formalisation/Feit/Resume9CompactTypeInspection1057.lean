@@ -1,0 +1,9 @@
+import Feit.VirtualMultiplicityTwistedInputR11
+
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms true
+set_option pp.universes true
+noncomputable section
+#check @Feit.VirtualMultiplicityTwistedInputR11.irreducible_target_character
+#check @Feit.VirtualMultiplicityTwistedInputR11.characterMap_twist_input
+#check @Feit.VirtualMultiplicityTwistedInputR11.characterMap_return

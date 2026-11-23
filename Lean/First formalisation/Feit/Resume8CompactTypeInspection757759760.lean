@@ -1,0 +1,35 @@
+import Feit.SpecialLinearSkewProductImageR8
+import Feit.SourceOriginalTypeACaseConclusionsR8
+import Feit.SpecialLinearSchemeInnerTranslationR8
+
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms true
+set_option pp.universes true
+noncomputable section
+#check @Feit.SpecialLinearSkewProductImageR8.transition_groupMap
+#check @Feit.SpecialLinearSkewProductImageR8.transition_square
+#check @Feit.SpecialLinearSkewProductImageR8.diagonal_appTop_injective
+#check @Feit.SpecialLinearSkewProductImageR8.transition_appTop_injective
+#check @Feit.SpecialLinearSkewProductImageR8.target_closed
+#check @Feit.SpecialLinearSkewProductImageR8.image_kernel
+#check @Feit.SpecialLinearSkewProductImageR8.firstImageAutomorphism_square
+#check @Feit.SpecialLinearSkewProductImageR8.head_square
+#check @Feit.SpecialLinearSkewProductImageR8.overFiniteLimits
+#check @Feit.SpecialLinearSkewProductImageR8.groupFiniteLimits
+#check @Feit.SpecialLinearSkewProductImageR8.sourceInclusion
+#check @Feit.SpecialLinearSkewProductImageR8.targetFactor
+#check @Feit.SpecialLinearSkewProductImageR8.targetInclusion
+#check @Feit.SpecialLinearSkewProductImageR8.productTransition
+#check @Feit.SpecialLinearSkewProductImageR8.imageIso
+#check @Feit.SpecialLinearSkewProductImageR8.firstImageAutomorphism
+#check @Feit.SourceOriginalTypeACaseConclusionsR8.Linear.all_constituents
+#check @Feit.SourceOriginalTypeACaseConclusionsR8.Unitary.all_constituents
+#check @Feit.SourceOriginalTypeACaseConclusionsR8.Linear.torusFintype
+#check @Feit.SourceOriginalTypeACaseConclusionsR8.Unitary.torusFintype
+#check @Feit.SourceOriginalTypeACaseConclusionsR8.Unitary.finiteSU
+#check @Feit.SourceOriginalTypeACaseConclusionsR8.Unitary.finiteGU
+#check @Feit.SourceOriginalTypeACaseConclusionsR8.Unitary.finiteLevi
+#check @Feit.SpecialLinearSchemeInnerTranslationR8.base_map
+#check @Feit.SpecialLinearSchemeInnerTranslationR8.point_base_change
+#check @Feit.SpecialLinearSchemeInnerTranslationR8.inner_translation
+#check @Feit.SpecialLinearSchemeInnerTranslationR8.point

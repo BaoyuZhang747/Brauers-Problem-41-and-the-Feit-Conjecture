@@ -1,0 +1,51 @@
+import Feit.TypeADiagonalLatticesR8
+import Feit.SpecialLinearFiniteProductIntegralR8
+import Feit.ConstantSkewLangAmbientR8
+
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms true
+set_option pp.universes true
+noncomputable section
+#check @Feit.TypeADiagonalLatticesR8.constant_annihilates
+#check @Feit.TypeADiagonalLatticesR8.pairing_class
+#check @Feit.TypeADiagonalLatticesR8.pairing_coroot
+#check @Feit.TypeADiagonalLatticesR8.pairing_root_self
+#check @Feit.TypeADiagonalLatticesR8.block_pairing
+#check @Feit.TypeADiagonalLatticesR8.pairing_zero_iff
+#check @Feit.TypeADiagonalLatticesR8.pairing_injective
+#check @Feit.TypeADiagonalLatticesR8.coroot_expansion
+#check @Feit.TypeADiagonalLatticesR8.pairing_surjective
+#check @Feit.TypeADiagonalLatticesR8.evaluate_class
+#check @Feit.TypeADiagonalLatticesR8.evaluate_parameter
+#check @Feit.TypeADiagonalLatticesR8.constant
+#check @Feit.TypeADiagonalLatticesR8.total
+#check @Feit.TypeADiagonalLatticesR8.Character
+#check @Feit.TypeADiagonalLatticesR8.Cocharacter
+#check @Feit.TypeADiagonalLatticesR8.ProjectiveCharacter
+#check @Feit.TypeADiagonalLatticesR8.ProjectiveCocharacter
+#check @Feit.TypeADiagonalLatticesR8.classOf
+#check @Feit.TypeADiagonalLatticesR8.coordinatePair
+#check @Feit.TypeADiagonalLatticesR8.pairing
+#check @Feit.TypeADiagonalLatticesR8.coroot
+#check @Feit.TypeADiagonalLatticesR8.root
+#check @Feit.TypeADiagonalLatticesR8.BlockRoot
+#check @Feit.TypeADiagonalLatticesR8.blockRoot
+#check @Feit.TypeADiagonalLatticesR8.blockCoroot
+#check @Feit.TypeADiagonalLatticesR8.perfectPairing
+#check @Feit.TypeADiagonalLatticesR8.determinant
+#check @Feit.TypeADiagonalLatticesR8.DiagonalSL
+#check @Feit.TypeADiagonalLatticesR8.monomialRaw
+#check @Feit.TypeADiagonalLatticesR8.evaluate
+#check @Feit.TypeADiagonalLatticesR8.parameter
+#check @Feit.SpecialLinearFiniteProductIntegralR8.tensor_domain
+#check @Feit.SpecialLinearFiniteProductIntegralR8.coordinateProduct_domain
+#check @Feit.SpecialLinearFiniteProductIntegralR8.product_integral
+#check @Feit.SpecialLinearFiniteProductIntegralR8.product_reduced
+#check @Feit.ConstantSkewLangAmbientR8.ambient_integral
+#check @Feit.ConstantSkewLangAmbientR8.ambient_reduced
+#check @Feit.ConstantSkewLangAmbientR8.geometry_obj
+#check @Feit.SpecialLinearFiniteProductIntegralR8.specialCommRing
+#check @Feit.SpecialLinearFiniteProductIntegralR8.specialAlgebra
+#check @Feit.SpecialLinearFiniteProductIntegralR8.coordinateObject
+#check @Feit.SpecialLinearFiniteProductIntegralR8.productCoordinate
+#check @Feit.ConstantSkewLangAmbientR8.geometry

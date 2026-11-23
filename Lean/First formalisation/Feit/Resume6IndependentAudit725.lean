@@ -1,0 +1,11 @@
+import Feit.AxiomGate
+import Feit.HomogeneousLangIdentityR8
+
+noncomputable section
+
+feit_assert_module_axioms Feit.HomogeneousLangIdentityR8
+feit_assert_no_direct_conclusion_hypothesis Feit.HomogeneousLangIdentityR8.identityPoint_toQuotient
+feit_report_type Feit.HomogeneousLangIdentityR8.identityPoint_toQuotient
+feit_assert_no_direct_conclusion_hypothesis Feit.HomogeneousLangIdentityR8.nonempty_locus
+feit_report_type Feit.HomogeneousLangIdentityR8.nonempty_locus
+feit_report_type Feit.HomogeneousLangIdentityR8.identityPoint

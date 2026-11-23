@@ -1,0 +1,57 @@
+import Feit.HomogeneousFixedLangSemidirectR8
+import Feit.HomogeneousSkewFixedSemidirectR8
+import Feit.StandardRegularMixedWordR8
+import Feit.SourcePrimeSkewSchemeR8
+import Feit.SourceMixedQuotientGeneratorR8
+
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms true
+set_option pp.universes true
+noncomputable section
+#check @Feit.HomogeneousFixedLangSemidirectR8.action_on_lift
+#check @Feit.HomogeneousSkewFixedSemidirectR8.action_on_lift
+#check @Feit.HomogeneousFixedLangSemidirectR8.Delta
+#check @Feit.HomogeneousFixedLangSemidirectR8.action
+#check @Feit.HomogeneousSkewFixedSemidirectR8.overFiniteLimits
+#check @Feit.HomogeneousSkewFixedSemidirectR8.groupFiniteLimits
+#check @Feit.HomogeneousSkewFixedSemidirectR8.Delta
+#check @Feit.HomogeneousSkewFixedSemidirectR8.action
+#check @Feit.StandardRegularMixedWordR8.Linear.mixed_right
+#check @Feit.StandardRegularMixedWordR8.Linear.mixed_word
+#check @Feit.StandardRegularMixedWordR8.Unitary.mixed_right
+#check @Feit.StandardRegularMixedWordR8.Unitary.mixed_word
+#check @Feit.StandardRegularMixedWordR8.smaller_step
+#check @Feit.SourcePrimeSkewSchemeR8.Linear.subgroup_eq_old
+#check @Feit.SourcePrimeSkewSchemeR8.Linear.field_normalizes
+#check @Feit.SourcePrimeSkewSchemeR8.Linear.conjugateAction_val
+#check @Feit.SourcePrimeSkewSchemeR8.Linear.intertwines
+#check @Feit.SourcePrimeSkewSchemeR8.Linear.conjugateAction_power
+#check @Feit.SourcePrimeSkewSchemeR8.Linear.conjugateAction_sigma
+#check @Feit.SourcePrimeSkewSchemeR8.Linear.psi_sigma_commutes
+#check @Feit.SourcePrimeSkewSchemeR8.Linear.coefficient_positive
+#check @Feit.SourcePrimeSkewSchemeR8.Unitary.subgroup_eq_old
+#check @Feit.SourcePrimeSkewSchemeR8.Unitary.field_normalizes
+#check @Feit.SourcePrimeSkewSchemeR8.Unitary.conjugateAction_val
+#check @Feit.SourcePrimeSkewSchemeR8.Unitary.intertwines
+#check @Feit.SourcePrimeSkewSchemeR8.Unitary.conjugateAction_power
+#check @Feit.SourcePrimeSkewSchemeR8.Unitary.conjugateAction_sigma
+#check @Feit.SourcePrimeSkewSchemeR8.Unitary.psi_sigma_commutes
+#check @Feit.SourcePrimeSkewSchemeR8.Unitary.coefficient_positive
+#check @Feit.SourceMixedQuotientGeneratorR8.Linear.quotientField_injective
+#check @Feit.SourceMixedQuotientGeneratorR8.Linear.quotientField_mk
+#check @Feit.SourceMixedQuotientGeneratorR8.Linear.quotient_order
+#check @Feit.SourceMixedQuotientGeneratorR8.Linear.quotient_generates
+#check @Feit.SourceMixedQuotientGeneratorR8.Linear.powerElement_value
+#check @Feit.SourceMixedQuotientGeneratorR8.Unitary.quotientField_injective
+#check @Feit.SourceMixedQuotientGeneratorR8.Unitary.quotientField_mk
+#check @Feit.SourceMixedQuotientGeneratorR8.Unitary.quotient_order
+#check @Feit.SourceMixedQuotientGeneratorR8.Unitary.quotient_generates
+#check @Feit.SourceMixedQuotientGeneratorR8.Unitary.powerElement_value
+#check @Feit.SourcePrimeSkewSchemeR8.Linear.torusFintype
+#check @Feit.SourcePrimeSkewSchemeR8.Linear.conjugateAction
+#check @Feit.SourcePrimeSkewSchemeR8.Unitary.torusFintype
+#check @Feit.SourcePrimeSkewSchemeR8.Unitary.conjugateAction
+#check @Feit.SourceMixedQuotientGeneratorR8.Linear.torusFintype
+#check @Feit.SourceMixedQuotientGeneratorR8.Linear.quotientField
+#check @Feit.SourceMixedQuotientGeneratorR8.Unitary.torusFintype
+#check @Feit.SourceMixedQuotientGeneratorR8.Unitary.quotientField

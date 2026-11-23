@@ -1,0 +1,8 @@
+import Feit.SpecialLinearSelectedOrderedRadicalsR10
+
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms true
+set_option pp.universes true
+noncomputable section
+#check @Feit.SpecialLinearSelectedOrderedRadicalsR10.constant_kernel
+#check @Feit.SpecialLinearSelectedOrderedRadicalsR10.varying_kernel

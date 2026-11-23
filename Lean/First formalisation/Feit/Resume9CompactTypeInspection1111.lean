@@ -1,0 +1,8 @@
+import Feit.SourceChosenLeviLinearAlignedMappedValueR11
+
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms true
+set_option pp.universes true
+noncomputable section
+#check @Feit.SourceChosenLeviLinearAlignedMappedValueR11.raw_mapped_value
+#check @Feit.SourceChosenLeviLinearAlignedMappedValueR11.torusFintype

@@ -1,0 +1,7 @@
+import Feit.HomogeneousQuotientFiniteProductInputR8
+
+set_option pp.maxSteps 1000000
+set_option pp.universes true
+noncomputable section
+#check @Feit.HomogeneousQuotientFiniteProductInputR8.Statement
+#print Feit.HomogeneousQuotientFiniteProductInputR8.Statement

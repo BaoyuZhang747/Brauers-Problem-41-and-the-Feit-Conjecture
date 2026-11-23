@@ -1,0 +1,8 @@
+import Feit.AxiomGate
+import Feit.CharacterFieldAbsoluteModelR12
+
+noncomputable section
+
+feit_assert_module_axioms Feit.CharacterFieldAbsoluteModelR12
+feit_assert_no_direct_conclusion_hypothesis Feit.CharacterFieldMultiplicityR12.absolutely_irreducible_of_multiplicity_one
+feit_report_type Feit.CharacterFieldMultiplicityR12.absolutely_irreducible_of_multiplicity_one

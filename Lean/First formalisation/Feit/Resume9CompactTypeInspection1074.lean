@@ -1,0 +1,19 @@
+import Feit.OrthogonalPolynomialEvaluationR11
+import Feit.ZeroConstantInterpolationR11
+import Feit.OrthogonalSpectralInterpolationR11
+
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms true
+set_option pp.universes true
+noncomputable section
+#check @Feit.OrthogonalPolynomialEvaluationR11.mul_spectralSum
+#check @Feit.OrthogonalPolynomialEvaluationR11.mul_pow
+#check @Feit.OrthogonalPolynomialEvaluationR11.mul_aeval
+#check @Feit.OrthogonalPolynomialEvaluationR11.aeval_of_constant_zero
+#check @Feit.ZeroConstantInterpolationR11.selector_eval_zero
+#check @Feit.ZeroConstantInterpolationR11.selector_eval_self
+#check @Feit.ZeroConstantInterpolationR11.selector_eval_other
+#check @Feit.ZeroConstantInterpolationR11.selector_eval
+#check @Feit.OrthogonalSpectralInterpolationR11.selector_aeval
+#check @Feit.OrthogonalPolynomialEvaluationR11.spectralSum
+#check @Feit.ZeroConstantInterpolationR11.selector

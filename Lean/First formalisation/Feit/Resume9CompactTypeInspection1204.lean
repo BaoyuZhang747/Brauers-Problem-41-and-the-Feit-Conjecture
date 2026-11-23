@@ -1,0 +1,8 @@
+import Feit.InvariantLowerCharacterFieldReturnR13
+
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms true
+set_option pp.universes true
+noncomputable section
+#check @Feit.InvariantLowerCharacterFieldReturnR13.normal_character_fixed
+#check @Feit.InvariantLowerCharacterFieldReturnR13.exists_operator_return_of_characterField_le

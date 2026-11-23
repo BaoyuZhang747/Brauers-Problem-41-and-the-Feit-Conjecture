@@ -1,0 +1,11 @@
+import Feit.OriginalOppositeParabolicRealizationR13
+
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms true
+set_option pp.universes true
+noncomputable section
+#check @Feit.OriginalOppositeParabolicRealizationR13.realization_invariant
+#check @Feit.OriginalOppositeParabolicRealizationR13.exists_realization_with_original_intersection
+#check @Feit.OriginalOppositeParabolicRealizationR13.realizationIrreducible
+#check @Feit.OriginalOppositeParabolicRealizationR13.realizationNonempty
+#check @Feit.OriginalOppositeParabolicRealizationR13.subgroupFintype

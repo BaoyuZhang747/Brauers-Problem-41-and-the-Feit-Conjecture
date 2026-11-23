@@ -1,0 +1,11 @@
+import Feit.IrreducibleRestrictionCosetNormR12
+
+set_option pp.maxSteps 1000000
+set_option pp.deepTerms true
+set_option pp.universes true
+noncomputable section
+#check @Feit.IrreducibleRestrictionCosetNormR12.average_scalar
+#check @Feit.IrreducibleRestrictionCosetNormR12.ambient_fixes_average
+#check @Feit.IrreducibleRestrictionCosetNormR12.coset_inverse_sum
+#check @Feit.IrreducibleRestrictionCosetNormR12.coset_norm_sum
+#check @Feit.IrreducibleRestrictionCosetNormR12.conjugationAverage

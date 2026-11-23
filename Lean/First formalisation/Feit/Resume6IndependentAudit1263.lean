@@ -1,0 +1,8 @@
+import Feit.AxiomGate
+import Feit.RationalWeightedAdjointR13
+
+noncomputable section
+
+feit_assert_module_axioms Feit.RationalWeightedAdjointR13
+feit_assert_no_direct_conclusion_hypothesis Feit.RationalWeightedAdjointR13.selfAdjoint
+feit_report_type Feit.RationalWeightedAdjointR13.selfAdjoint
